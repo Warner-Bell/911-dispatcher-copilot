@@ -1,0 +1,339 @@
+{"t": 3.4580007195472717e-06, "kind": "start", "payload": {"clip": "tests/fixtures/real/real_call_01.mp3", "provenance": "REAL", "layout": "mono", "incident_type": "cardiac_arrest", "catalog": {"incident_type": "cardiac_arrest", "fields": [{"field_id": "street_number", "display_name": "Street number", "dispatch_priority": 1, "alphanumeric_bearing": true, "normalization_profile": "default"}, {"field_id": "street_name", "display_name": "Street name", "dispatch_priority": 2, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "callback_phone", "display_name": "Callback phone", "dispatch_priority": 3, "alphanumeric_bearing": true, "normalization_profile": "default"}, {"field_id": "caller_name", "display_name": "Caller name", "dispatch_priority": 4, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "patient_age", "display_name": "Patient age", "dispatch_priority": 5, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "breathing", "display_name": "Breathing", "dispatch_priority": 6, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "aed_available", "display_name": "AED available", "dispatch_priority": 7, "alphanumeric_bearing": false, "normalization_profile": "default"}]}, "config": {"veto_threshold": 0.7, "alphanumeric_bearing": ["callback_phone", "street_number"]}, "region": "us-east-1", "session_epoch": "2026-09-16T17:05:21.620123+00:00", "headless": true, "autopilot": false}}
+{"t": 1.1621489000099245, "kind": "clock", "payload": {"audio_pos_s": 0.5}}
+{"t": 1.6686380309984088, "kind": "clock", "payload": {"audio_pos_s": 1.0}}
+{"t": 2.1741260340058943, "kind": "clock", "payload": {"audio_pos_s": 1.5}}
+{"t": 2.6808498650061665, "kind": "clock", "payload": {"audio_pos_s": 2.0}}
+{"t": 3.188264352007536, "kind": "clock", "payload": {"audio_pos_s": 2.5}}
+{"t": 3.6945241619978333, "kind": "clock", "payload": {"audio_pos_s": 3.0}}
+{"t": 4.200530660004006, "kind": "clock", "payload": {"audio_pos_s": 3.5}}
+{"t": 4.7076022700057365, "kind": "clock", "payload": {"audio_pos_s": 4.0}}
+{"t": 5.2140779470064444, "kind": "clock", "payload": {"audio_pos_s": 4.5}}
+{"t": 5.719541653001215, "kind": "clock", "payload": {"audio_pos_s": 5.0}}
+{"t": 6.224357557002804, "kind": "clock", "payload": {"audio_pos_s": 5.5}}
+{"t": 6.446758716003387, "kind": "final", "payload": {"item_id": "7787eebd09ea4c74a3d9ac9d3abb87e4", "lane": "ch_0", "speaker": "0", "text": "I", "min_conf": 0.0403, "item_confidences": [0.0403], "attribution": "diarization-derived", "start_s": 3.976, "end_s": 5.066}}
+{"t": 6.7349942040018504, "kind": "clock", "payload": {"audio_pos_s": 6.0}}
+{"t": 7.241100728002493, "kind": "clock", "payload": {"audio_pos_s": 6.5}}
+{"t": 7.523050408010022, "kind": "final", "payload": {"item_id": "517103eec7f54e88964fa526a0f3c595", "lane": "ch_0", "speaker": "0", "text": "OK.", "min_conf": 0.0481, "item_confidences": [0.0481], "attribution": "diarization-derived", "start_s": 5.566, "end_s": 6.266}}
+{"t": 7.746368274005363, "kind": "clock", "payload": {"audio_pos_s": 7.0}}
+{"t": 8.174670070002321, "kind": "turn", "payload": {"turn_id": "t1", "result": "COMPLETE", "latency_ms": 1727.0, "line_text": "What is the street number?", "line_form": "question", "addressed_field": "street_number", "faults": []}}
+{"t": 8.175368380005239, "kind": "state", "payload": {"street_number": "never-asked", "street_name": "never-asked", "callback_phone": "never-asked", "caller_name": "never-asked", "patient_age": "never-asked", "breathing": "never-asked", "aed_available": "never-asked"}}
+{"t": 8.17589245000272, "kind": "open_fields", "payload": ["street_number", "street_name", "callback_phone", "caller_name", "patient_age", "breathing", "aed_available"]}
+{"t": 8.252556934006861, "kind": "clock", "payload": {"audio_pos_s": 7.5}}
+{"t": 8.43341876899649, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom"}}
+{"t": 8.758095703000436, "kind": "clock", "payload": {"audio_pos_s": 8.0}}
+{"t": 8.94219267500739, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 91"}}
+{"t": 9.262337131003733, "kind": "clock", "payload": {"audio_pos_s": 8.5}}
+{"t": 9.445657275005942, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the"}}
+{"t": 9.76998099400953, "kind": "clock", "payload": {"audio_pos_s": 9.0}}
+{"t": 9.954981101996964, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the"}}
+{"t": 10.274090403996524, "kind": "clock", "payload": {"audio_pos_s": 9.5}}
+{"t": 10.386807115006377, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency"}}
+{"t": 10.778733396000462, "kind": "clock", "payload": {"audio_pos_s": 10.0}}
+{"t": 10.861889837004128, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency"}}
+{"t": 11.2836339790083, "kind": "clock", "payload": {"audio_pos_s": 10.5}}
+{"t": 11.471897666997393, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um"}}
+{"t": 11.790008074996877, "kind": "clock", "payload": {"audio_pos_s": 11.0}}
+{"t": 11.893985928007169, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God"}}
+{"t": 12.296528296996257, "kind": "clock", "payload": {"audio_pos_s": 11.5}}
+{"t": 12.387455335003324, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don'"}}
+{"t": 12.790978887001984, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the"}}
+{"t": 12.803451004001545, "kind": "clock", "payload": {"audio_pos_s": 12.0}}
+{"t": 13.288940705999266, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um"}}
+{"t": 13.310222744999919, "kind": "clock", "payload": {"audio_pos_s": 12.5}}
+{"t": 13.786686663996079, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um,"}}
+{"t": 13.817035305997706, "kind": "clock", "payload": {"audio_pos_s": 13.0}}
+{"t": 14.306141337001463, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's"}}
+{"t": 14.32309904199792, "kind": "clock", "payload": {"audio_pos_s": 13.5}}
+{"t": 14.812504971007002, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it"}}
+{"t": 14.829049959997064, "kind": "clock", "payload": {"audio_pos_s": 14.0}}
+{"t": 15.238399919006042, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 85"}}
+{"t": 15.336634495004546, "kind": "clock", "payload": {"audio_pos_s": 14.5}}
+{"t": 15.738290515000699, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505"}}
+{"t": 15.842500419006683, "kind": "clock", "payload": {"audio_pos_s": 15.0}}
+{"t": 16.263790027005598, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boul"}}
+{"t": 16.34822778700618, "kind": "clock", "payload": {"audio_pos_s": 15.5}}
+{"t": 16.752825386996847, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boulevard"}}
+{"t": 16.853723399006412, "kind": "clock", "payload": {"audio_pos_s": 16.0}}
+{"t": 17.2635185370018, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boulevard. OK"}}
+{"t": 17.360324786001, "kind": "clock", "payload": {"audio_pos_s": 16.5}}
+{"t": 17.699935151002137, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boulevard. OK, OK."}}
+{"t": 17.869389889005106, "kind": "clock", "payload": {"audio_pos_s": 17.0}}
+{"t": 18.155334039998706, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boulevard. OK, OK. Are you at"}}
+{"t": 18.380539140009205, "kind": "clock", "payload": {"audio_pos_s": 17.5}}
+{"t": 18.663694857998053, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boulevard. OK, OK. Are you at the public"}}
+{"t": 18.88594544499938, "kind": "clock", "payload": {"audio_pos_s": 18.0}}
+{"t": 19.187231504998636, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boulevard. OK, OK. Are you at the public library"}}
+{"t": 19.39273631600372, "kind": "clock", "payload": {"audio_pos_s": 18.5}}
+{"t": 19.904303489005542, "kind": "clock", "payload": {"audio_pos_s": 19.0}}
+{"t": 20.039722678004182, "kind": "final", "payload": {"item_id": "691f418c6d454290a5eed5589177b16b", "lane": "ch_1", "speaker": "1", "text": "Westcom 911. What's the address of the emergency? Um, oh God, I don't, I don't know the address. Um, it's, it's, it's 8505 Harbbock Boulevard. OK, OK. Are you at the public library there?", "min_conf": 0.3987, "item_confidences": [0.9752, 0.9932, 0.6639, 0.9997, 0.9999, 0.9998, 0.9997, 0.9996, 0.9656, 0.9966, 0.9477, 0.9962, 0.4797, 0.9973, 0.9981, 0.999, 0.9994, 0.9999, 0.9622, 0.9933, 0.9909, 0.9925, 0.9921, 0.3987, 0.9981, 0.9972, 0.9972, 0.7571, 0.9995, 0.9995, 0.9998, 0.9996, 0.9995, 0.9999], "attribution": "diarization-derived", "start_s": 6.366, "end_s": 18.346}}
+{"t": 20.41283641800692, "kind": "clock", "payload": {"audio_pos_s": 19.5}}
+{"t": 20.73822762000782, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah"}}
+{"t": 20.9216858639993, "kind": "clock", "payload": {"audio_pos_s": 20.0}}
+{"t": 21.11130803100241, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Har"}}
+{"t": 21.460076426999876, "kind": "clock", "payload": {"audio_pos_s": 20.5}}
+{"t": 21.657778370004962, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center"}}
+{"t": 21.89620532799745, "kind": "turn", "payload": {"turn_id": "t3", "result": "COMPLETE", "latency_ms": 1854.3, "line_text": "What is your callback phone number?", "line_form": "question", "addressed_field": "callback_phone", "faults": []}}
+{"t": 21.89781222800957, "kind": "candidate", "payload": {"candidate_id": "t3-c0", "turn_id": "t3", "field": "street_number", "classification": "vetoed", "value": "8505", "readings": [], "conf": [0.3987], "cites": ["691f418c6d454290a5eed5589177b16b"], "read_back_required": true, "writable": false, "presentation": {"field_id": "street_number", "classification": "vetoed", "covering_confidences": [0.3987], "source_text": "8505", "readings": [], "read_back_pending": true}}}
+{"t": 21.903298699005973, "kind": "candidate", "payload": {"candidate_id": "t3-c1", "turn_id": "t3", "field": "street_name", "classification": "vetoed", "value": "Harbbock Boulevard", "readings": [], "conf": [0.3987], "cites": ["691f418c6d454290a5eed5589177b16b"], "read_back_required": false, "writable": false, "presentation": {"field_id": "street_name", "classification": "vetoed", "covering_confidences": [0.3987], "source_text": "Harbbock Boulevard", "readings": [], "read_back_pending": false}}}
+{"t": 21.9099768820015, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "never-asked", "caller_name": "never-asked", "patient_age": "never-asked", "breathing": "never-asked", "aed_available": "never-asked"}}
+{"t": 21.91198976400483, "kind": "open_fields", "payload": ["callback_phone", "caller_name", "patient_age", "breathing", "aed_available"]}
+{"t": 21.97066107399587, "kind": "clock", "payload": {"audio_pos_s": 21.0}}
+{"t": 22.173547824000707, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK"}}
+{"t": 22.4813160670019, "kind": "clock", "payload": {"audio_pos_s": 21.5}}
+{"t": 22.606086116997176, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell"}}
+{"t": 22.992606494997744, "kind": "clock", "payload": {"audio_pos_s": 22.0}}
+{"t": 23.072905995009933, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly"}}
+{"t": 23.525788337996346, "kind": "clock", "payload": {"audio_pos_s": 22.5}}
+{"t": 23.605239423995954, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened"}}
+{"t": 24.037101691996213, "kind": "clock", "payload": {"audio_pos_s": 23.0}}
+{"t": 24.13707334100036, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened"}}
+{"t": 24.551610456008348, "kind": "clock", "payload": {"audio_pos_s": 23.5}}
+{"t": 24.63955112399708, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened."}}
+{"t": 25.062255451004603, "kind": "clock", "payload": {"audio_pos_s": 24.0}}
+{"t": 25.122591940002167, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy,"}}
+{"t": 25.57028008600173, "kind": "clock", "payload": {"audio_pos_s": 24.5}}
+{"t": 25.574840422006673, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on"}}
+{"t": 26.078647814996657, "kind": "clock", "payload": {"audio_pos_s": 25.0}}
+{"t": 26.095631625998067, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground, he"}}
+{"t": 26.57770196099591, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breath"}}
+{"t": 26.58556898900133, "kind": "clock", "payload": {"audio_pos_s": 25.5}}
+{"t": 27.085099584001, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breathing"}}
+{"t": 27.090875435998896, "kind": "clock", "payload": {"audio_pos_s": 26.0}}
+{"t": 27.48907766000775, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breathing."}}
+{"t": 27.602709582002717, "kind": "clock", "payload": {"audio_pos_s": 26.5}}
+{"t": 28.005185539004742, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breathing. OK,"}}
+{"t": 28.111586158003774, "kind": "clock", "payload": {"audio_pos_s": 27.0}}
+{"t": 28.567451779003022, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breathing. OK, you saw"}}
+{"t": 28.619410327009973, "kind": "clock", "payload": {"audio_pos_s": 27.5}}
+{"t": 29.053798820998054, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breathing. OK, you saw him"}}
+{"t": 29.12586865099729, "kind": "clock", "payload": {"audio_pos_s": 28.0}}
+{"t": 29.504531265003607, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breathing. OK, you saw him go down"}}
+{"t": 29.631443724996643, "kind": "clock", "payload": {"audio_pos_s": 28.5}}
+{"t": 30.137989073002245, "kind": "clock", "payload": {"audio_pos_s": 29.0}}
+{"t": 30.177706793008838, "kind": "final", "payload": {"item_id": "ae921320256443f8a64daabcba2255d9", "lane": "ch_1", "speaker": "1", "text": "I, yeah, I'm at the Harbach Center. OK, tell me exactly what happened. This guy, he, he's on the ground. He's not breathing. OK, you saw him go down.", "min_conf": 0.4647, "item_confidences": [0.679, 0.9847, 0.99, 0.9981, 0.9981, 0.4647, 0.9856, 0.9965, 0.9715, 0.9998, 0.9997, 0.9996, 0.9997, 0.8732, 0.9995, 0.7939, 0.9937, 0.9995, 0.9983, 0.997, 0.7695, 0.9998, 0.9997, 0.9973, 0.9943, 0.9991, 0.9996, 0.9992, 0.9998], "attribution": "diarization-derived", "start_s": 18.366, "end_s": 28.266}}
+{"t": 30.6452659600036, "kind": "clock", "payload": {"audio_pos_s": 29.5}}
+{"t": 30.953488334998838, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I"}}
+{"t": 31.15176603900909, "kind": "clock", "payload": {"audio_pos_s": 30.0}}
+{"t": 31.323791672999505, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He"}}
+{"t": 31.665046506008366, "kind": "clock", "payload": {"audio_pos_s": 30.5}}
+{"t": 31.83912872300425, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the"}}
+{"t": 32.17189753300045, "kind": "clock", "payload": {"audio_pos_s": 31.0}}
+{"t": 32.18004080699757, "kind": "turn", "payload": {"turn_id": "t4", "result": "COMPLETE", "latency_ms": 2000.9, "line_text": "Is an AED available at your location?", "line_form": "question", "addressed_field": "aed_available", "faults": []}}
+{"t": 32.18073307200393, "kind": "candidate", "payload": {"candidate_id": "t4-c0", "turn_id": "t4", "field": "breathing", "classification": "vetoed", "value": "not breathing", "readings": [], "conf": [0.4647], "cites": ["ae921320256443f8a64daabcba2255d9"], "read_back_required": false, "writable": false, "presentation": {"field_id": "breathing", "classification": "vetoed", "covering_confidences": [0.4647], "source_text": "not breathing", "readings": [], "read_back_pending": false}}}
+{"t": 32.182445590005955, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "never-asked", "caller_name": "never-asked", "patient_age": "never-asked", "breathing": "asked-and-answered", "aed_available": "never-asked"}}
+{"t": 32.183720770000946, "kind": "open_fields", "payload": ["callback_phone", "caller_name", "patient_age", "aed_available"]}
+{"t": 32.394066925000516, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breath"}}
+{"t": 32.67930324400368, "kind": "clock", "payload": {"audio_pos_s": 31.5}}
+{"t": 32.766544270998565, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked"}}
+{"t": 33.188998894998804, "kind": "clock", "payload": {"audio_pos_s": 32.0}}
+{"t": 33.28681638800481, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in."}}
+{"t": 33.69602825700713, "kind": "clock", "payload": {"audio_pos_s": 32.5}}
+{"t": 33.78126925000106, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I"}}
+{"t": 34.20171538100112, "kind": "clock", "payload": {"audio_pos_s": 33.0}}
+{"t": 34.28896055799851, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help"}}
+{"t": 34.70817320799688, "kind": "clock", "payload": {"audio_pos_s": 33.5}}
+{"t": 34.82950428999902, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell"}}
+{"t": 35.21398827699886, "kind": "clock", "payload": {"audio_pos_s": 34.0}}
+{"t": 35.222027213996626, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone"}}
+{"t": 35.713997680009925, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're"}}
+{"t": 35.72256276200642, "kind": "clock", "payload": {"audio_pos_s": 34.5}}
+{"t": 36.23231345899694, "kind": "clock", "payload": {"audio_pos_s": 35.0}}
+{"t": 36.23868555700756, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off"}}
+{"t": 36.740908952997415, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of"}}
+{"t": 36.744961561998934, "kind": "clock", "payload": {"audio_pos_s": 35.5}}
+{"t": 37.2419698349986, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of."}}
+{"t": 37.253629120998085, "kind": "clock", "payload": {"audio_pos_s": 36.0}}
+{"t": 37.654277007008204, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's"}}
+{"t": 37.76137498499884, "kind": "clock", "payload": {"audio_pos_s": 36.5}}
+{"t": 38.138100682001095, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 5"}}
+{"t": 38.26842031099659, "kind": "clock", "payload": {"audio_pos_s": 37.0}}
+{"t": 38.65644108800916, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 515"}}
+{"t": 38.77581805300724, "kind": "clock", "payload": {"audio_pos_s": 37.5}}
+{"t": 39.177273458000855, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 515-7"}}
+{"t": 39.2822684450075, "kind": "clock", "payload": {"audio_pos_s": 38.0}}
+{"t": 39.690413374002674, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 515-78"}}
+{"t": 39.78794659199775, "kind": "clock", "payload": {"audio_pos_s": 38.5}}
+{"t": 40.078049458999885, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 515-780-"}}
+{"t": 40.29286527300428, "kind": "clock", "payload": {"audio_pos_s": 39.0}}
+{"t": 40.58715411101002, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 515-780-56"}}
+{"t": 40.798832323009265, "kind": "clock", "payload": {"audio_pos_s": 39.5}}
+{"t": 41.10543463700742, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 515-780-561"}}
+{"t": 41.315986740999506, "kind": "clock", "payload": {"audio_pos_s": 40.0}}
+{"t": 41.82121535700571, "kind": "final", "payload": {"item_id": "028a220d5b8d456496dba6cabfdf5ae8", "lane": "ch_1", "speaker": "1", "text": "I don't know. He was just on the ground, not breathing when I walked in. OK, I have help coming. Tell me the phone number you're calling me off of. It's it's 515-780-5613.", "min_conf": 0.4127, "item_confidences": [0.9973, 0.9939, 0.9975, 0.9899, 0.9985, 0.9974, 0.9989, 0.9985, 0.9996, 0.9983, 0.9995, 0.9995, 0.9991, 0.9996, 0.9995, 0.9971, 0.9993, 0.9998, 0.9997, 0.9988, 0.9931, 0.9999, 0.9999, 0.9999, 0.9999, 0.9976, 1.0, 0.9996, 0.9998, 0.9995, 0.4127, 0.8821, 0.9866], "attribution": "diarization-derived", "start_s": 28.366, "end_s": 39.786}}
+{"t": 41.8238299460063, "kind": "clock", "payload": {"audio_pos_s": 40.5}}
+{"t": 42.32864449000044, "kind": "clock", "payload": {"audio_pos_s": 41.0}}
+{"t": 42.83277263199852, "kind": "clock", "payload": {"audio_pos_s": 41.5}}
+{"t": 42.96878921499592, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK"}}
+{"t": 43.323819370009005, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, I have"}}
+{"t": 43.340140829997836, "kind": "clock", "payload": {"audio_pos_s": 42.0}}
+{"t": 43.73949432000518, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, I have help coming."}}
+{"t": 43.84453855099855, "kind": "clock", "payload": {"audio_pos_s": 42.5}}
+{"t": 44.07841646199813, "kind": "turn", "payload": {"turn_id": "t5", "result": "COMPLETE", "latency_ms": 2255.0, "line_text": "What is your name?", "line_form": "question", "addressed_field": "caller_name", "faults": []}}
+{"t": 44.07910906600591, "kind": "candidate", "payload": {"candidate_id": "t5-c0", "turn_id": "t5", "field": "callback_phone", "classification": "vetoed", "value": "515-780-5613", "readings": [], "conf": [0.4127], "cites": ["028a220d5b8d456496dba6cabfdf5ae8"], "read_back_required": true, "writable": false, "presentation": {"field_id": "callback_phone", "classification": "vetoed", "covering_confidences": [0.4127], "source_text": "515-780-5613", "readings": [], "read_back_pending": true}}}
+{"t": 44.07972683799744, "kind": "candidate", "payload": {"candidate_id": "t5-c1", "turn_id": "t5", "field": "aed_available", "classification": "vetoed", "value": "I don't know", "readings": [], "conf": [0.4127], "cites": ["028a220d5b8d456496dba6cabfdf5ae8"], "read_back_required": false, "writable": false, "presentation": {"field_id": "aed_available", "classification": "vetoed", "covering_confidences": [0.4127], "source_text": "I don't know", "readings": [], "read_back_pending": false}}}
+{"t": 44.080787521001184, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "never-asked", "patient_age": "never-asked", "breathing": "asked-and-answered", "aed_available": "asked-and-answered"}}
+{"t": 44.08131885500916, "kind": "open_fields", "payload": ["caller_name", "patient_age"]}
+{"t": 44.26471049099928, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, I have help coming. What is your name"}}
+{"t": 44.34945818100823, "kind": "clock", "payload": {"audio_pos_s": 43.0}}
+{"t": 44.85503257300297, "kind": "clock", "payload": {"audio_pos_s": 43.5}}
+{"t": 44.87004233000334, "kind": "final", "payload": {"item_id": "8c57f32cdf0e434e974bc72bd5aef891", "lane": "ch_1", "speaker": "1", "text": "OK, I have help coming. What is your name?", "min_conf": 0.9511, "item_confidences": [0.9511, 0.9977, 0.9978, 0.9978, 0.9972, 0.9961, 0.9991, 0.9994, 0.9992], "attribution": "diarization-derived", "start_s": 40.136, "end_s": 42.826}}
+{"t": 45.370749121007975, "kind": "clock", "payload": {"audio_pos_s": 44.0}}
+{"t": 45.68476253299741, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh"}}
+{"t": 45.90988920700329, "kind": "clock", "payload": {"audio_pos_s": 44.5}}
+{"t": 46.21486237300269, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name"}}
+{"t": 46.438993087998824, "kind": "clock", "payload": {"audio_pos_s": 45.0}}
+{"t": 46.57074185900274, "kind": "turn", "payload": {"turn_id": "t6", "result": "COMPLETE", "latency_ms": 1696.2, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 46.575798606005264, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "never-asked", "patient_age": "never-asked", "breathing": "asked-and-answered", "aed_available": "asked-and-answered"}}
+{"t": 46.58576190400345, "kind": "open_fields", "payload": ["caller_name", "patient_age"]}
+{"t": 46.644645186010166, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan"}}
+{"t": 46.96419983400847, "kind": "clock", "payload": {"audio_pos_s": 45.5}}
+{"t": 47.166009003005456, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK"}}
+{"t": 47.4710107389983, "kind": "clock", "payload": {"audio_pos_s": 46.0}}
+{"t": 47.65127866799594, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Lo"}}
+{"t": 47.98050203800085, "kind": "clock", "payload": {"audio_pos_s": 46.5}}
+{"t": 48.15385153499665, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan."}}
+{"t": 48.48931329599873, "kind": "clock", "payload": {"audio_pos_s": 47.0}}
+{"t": 48.68324281000241, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said"}}
+{"t": 49.002183895005146, "kind": "clock", "payload": {"audio_pos_s": 47.5}}
+{"t": 49.09382090900908, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to"}}
+{"t": 49.509349480998935, "kind": "clock", "payload": {"audio_pos_s": 48.0}}
+{"t": 49.588288509999984, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some in"}}
+{"t": 50.01717117099906, "kind": "clock", "payload": {"audio_pos_s": 48.5}}
+{"t": 50.104684509002254, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instruction"}}
+{"t": 50.52149764299975, "kind": "clock", "payload": {"audio_pos_s": 49.0}}
+{"t": 50.59408231200359, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instructions, but there's"}}
+{"t": 51.026823991007404, "kind": "clock", "payload": {"audio_pos_s": 49.5}}
+{"t": 51.108969423003145, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instructions, but there's help on"}}
+{"t": 51.51635637000436, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instructions, but there's help on the way"}}
+{"t": 51.53407998100738, "kind": "clock", "payload": {"audio_pos_s": 50.0}}
+{"t": 52.02088824700331, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instructions, but there's help on the way. Are you"}}
+{"t": 52.039800072001526, "kind": "clock", "payload": {"audio_pos_s": 50.5}}
+{"t": 52.53761439899972, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instructions, but there's help on the way. Are you right by"}}
+{"t": 52.54511309300142, "kind": "clock", "payload": {"audio_pos_s": 51.0}}
+{"t": 53.03227701599826, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instructions, but there's help on the way. Are you right by them now"}}
+{"t": 53.05091929300397, "kind": "clock", "payload": {"audio_pos_s": 51.5}}
+{"t": 53.384641729004215, "kind": "final", "payload": {"item_id": "170c3a5fdcbc4c398d0d5847e2acdac2", "lane": "ch_1", "speaker": "1", "text": "Uh, my name is Logan. OK, Logan, like I said, I'm going to give you some instructions, but there's help on the way. Are you right by them now?", "min_conf": 0.7981, "item_confidences": [0.7981, 0.989, 0.9993, 0.9991, 0.9967, 0.9963, 0.9975, 0.9352, 0.9979, 0.9995, 0.9981, 0.9997, 0.9992, 0.9999, 0.9996, 0.9999, 0.9997, 0.9985, 0.9955, 0.9999, 0.9999, 0.9999, 0.9999, 0.9871, 0.9998, 0.9998, 0.9998, 0.9999, 0.9998], "attribution": "diarization-derived", "start_s": 42.926, "end_s": 51.226}}
+{"t": 53.5597942280001, "kind": "clock", "payload": {"audio_pos_s": 52.0}}
+{"t": 54.0650848869991, "kind": "clock", "payload": {"audio_pos_s": 52.5}}
+{"t": 54.2518555669958, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes"}}
+{"t": 54.57118855100998, "kind": "clock", "payload": {"audio_pos_s": 53.0}}
+{"t": 54.64713457300968, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am"}}
+{"t": 55.0779036830063, "kind": "clock", "payload": {"audio_pos_s": 53.5}}
+{"t": 55.16658464100328, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK"}}
+{"t": 55.47389705000387, "kind": "turn", "payload": {"turn_id": "t7", "result": "COMPLETE", "latency_ms": 2088.4, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 55.48024178200285, "kind": "candidate", "payload": {"candidate_id": "t7-c0", "turn_id": "t7", "field": "caller_name", "classification": "writable", "value": "Logan", "readings": [], "conf": [0.7981], "cites": ["170c3a5fdcbc4c398d0d5847e2acdac2"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 55.48088106499927, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "aed_available": "asked-and-answered"}}
+{"t": 55.48131255300541, "kind": "open_fields", "payload": ["patient_age"]}
+{"t": 55.58645312100998, "kind": "clock", "payload": {"audio_pos_s": 54.0}}
+{"t": 55.59117403300479, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a"}}
+{"t": 56.06507601500198, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrill"}}
+{"t": 56.091207523000776, "kind": "clock", "payload": {"audio_pos_s": 54.5}}
+{"t": 56.583854801006964, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available"}}
+{"t": 56.597488444997, "kind": "clock", "payload": {"audio_pos_s": 55.0}}
+{"t": 57.076339496998116, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send"}}
+{"t": 57.105510495006456, "kind": "clock", "payload": {"audio_pos_s": 55.5}}
+{"t": 57.6027855380089, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone"}}
+{"t": 57.61234637101006, "kind": "clock", "payload": {"audio_pos_s": 56.0}}
+{"t": 58.02234318500268, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it"}}
+{"t": 58.11823855699913, "kind": "clock", "payload": {"audio_pos_s": 56.5}}
+{"t": 58.57274144999974, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and"}}
+{"t": 58.62760906299809, "kind": "clock", "payload": {"audio_pos_s": 57.0}}
+{"t": 59.015252487995895, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you"}}
+{"t": 59.13374830300745, "kind": "clock", "payload": {"audio_pos_s": 57.5}}
+{"t": 59.52168104700104, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you have it"}}
+{"t": 59.63871572300559, "kind": "clock", "payload": {"audio_pos_s": 58.0}}
+{"t": 60.013993311004015, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you have it"}}
+{"t": 60.14672627300024, "kind": "clock", "payload": {"audio_pos_s": 58.5}}
+{"t": 60.48731603400665, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you have it. OK"}}
+{"t": 60.65560742800881, "kind": "clock", "payload": {"audio_pos_s": 59.0}}
+{"t": 60.9461985300004, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you have it. OK, I, I"}}
+{"t": 61.162069818004966, "kind": "clock", "payload": {"audio_pos_s": 59.5}}
+{"t": 61.44986427700496, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you have it. OK, I, I'm gonna go get"}}
+{"t": 61.66773774300236, "kind": "clock", "payload": {"audio_pos_s": 60.0}}
+{"t": 61.94420629199885, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you have it. OK, I, I'm gonna go get it."}}
+{"t": 62.17313225500402, "kind": "clock", "payload": {"audio_pos_s": 60.5}}
+{"t": 62.67918842801009, "kind": "clock", "payload": {"audio_pos_s": 61.0}}
+{"t": 62.83908441000676, "kind": "final", "payload": {"item_id": "7e37ecd387bd433386939893ca561e2d", "lane": "ch_1", "speaker": "1", "text": "Yes, yes, I'm I am. OK, if there's a defibrillator available, send someone to get it now and tell me when you have it. OK, I, I'm gonna go get it.", "min_conf": 0.5536, "item_confidences": [0.9966, 0.9968, 0.5536, 0.8321, 0.7931, 0.9956, 0.951, 0.9925, 0.9981, 0.9963, 0.9992, 0.9974, 0.9999, 0.9998, 0.9999, 0.9998, 0.9999, 0.9998, 1.0, 0.9999, 0.9999, 1.0, 0.9999, 0.9998, 0.9984, 0.9964, 0.9969, 0.9972, 0.9991, 0.9998, 0.9992], "attribution": "diarization-derived", "start_s": 51.256, "end_s": 60.346}}
+{"t": 63.18579509500705, "kind": "clock", "payload": {"audio_pos_s": 61.5}}
+{"t": 63.580081653999514, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK"}}
+{"t": 63.69168061899836, "kind": "clock", "payload": {"audio_pos_s": 62.0}}
+{"t": 63.88599645999784, "kind": "final", "payload": {"item_id": "3762c61aba05483b8a471cf1b32e56c7", "lane": "ch_0", "speaker": "0", "text": "OK", "min_conf": 0.9972, "item_confidences": [0.9972], "attribution": "diarization-derived", "start_s": 60.456, "end_s": 61.476}}
+{"t": 64.1962693999958, "kind": "clock", "payload": {"audio_pos_s": 62.5}}
+{"t": 64.54867129000195, "kind": "turn", "payload": {"turn_id": "t8", "result": "COMPLETE", "latency_ms": 1708.3, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 64.54924247899908, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "aed_available": "asked-and-answered"}}
+{"t": 64.55055512300169, "kind": "open_fields", "payload": ["patient_age"]}
+{"t": 64.7047663560079, "kind": "clock", "payload": {"audio_pos_s": 63.0}}
+{"t": 65.21054896000715, "kind": "clock", "payload": {"audio_pos_s": 63.5}}
+{"t": 65.71717543799605, "kind": "clock", "payload": {"audio_pos_s": 64.0}}
+{"t": 66.22601454600226, "kind": "clock", "payload": {"audio_pos_s": 64.5}}
+{"t": 66.73443479400885, "kind": "clock", "payload": {"audio_pos_s": 65.0}}
+{"t": 67.1114907660085, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK,"}}
+{"t": 67.24149858299643, "kind": "clock", "payload": {"audio_pos_s": 65.5}}
+{"t": 67.62747977901017, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I"}}
+{"t": 67.75048902200069, "kind": "clock", "payload": {"audio_pos_s": 66.0}}
+{"t": 68.12762062699767, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I have the AE"}}
+{"t": 68.25929577699571, "kind": "clock", "payload": {"audio_pos_s": 66.5}}
+{"t": 68.54603852299624, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I have the AED. OK"}}
+{"t": 68.76569014501001, "kind": "clock", "payload": {"audio_pos_s": 67.0}}
+{"t": 69.04786905000219, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I have the AED. OK, I"}}
+{"t": 69.27279374600039, "kind": "clock", "payload": {"audio_pos_s": 67.5}}
+{"t": 69.55449479499657, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I have the AED. OK, I need to know about"}}
+{"t": 69.77814527699957, "kind": "clock", "payload": {"audio_pos_s": 68.0}}
+{"t": 70.06661430100212, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I have the AED. OK, I need to know about how old"}}
+{"t": 70.28310469099961, "kind": "clock", "payload": {"audio_pos_s": 68.5}}
+{"t": 70.57093976200849, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I have the AED. OK, I need to know about how old the"}}
+{"t": 70.78939371200977, "kind": "clock", "payload": {"audio_pos_s": 69.0}}
+{"t": 70.98870427999645, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, OK, I have the AED. OK, I need to know about how old the patient is"}}
+{"t": 71.2940902380069, "kind": "clock", "payload": {"audio_pos_s": 69.5}}
+{"t": 71.61912718899839, "kind": "final", "payload": {"item_id": "aa908fe0ba0c4419b1201a0a7e5ea485", "lane": "ch_1", "speaker": "1", "text": "OK, OK, I have the AED. OK, I need to know about how old the patient is.", "min_conf": 0.9801, "item_confidences": [0.9966, 0.9975, 0.9993, 0.999, 0.9973, 0.9901, 0.9801, 0.9983, 0.9983, 0.9985, 0.999, 0.9986, 0.999, 0.9983, 0.9994, 0.9997, 0.9987], "attribution": "diarization-derived", "start_s": 64.046, "end_s": 69.246}}
+{"t": 71.79954373600776, "kind": "clock", "payload": {"audio_pos_s": 70.0}}
+{"t": 72.305767458005, "kind": "clock", "payload": {"audio_pos_s": 70.5}}
+{"t": 72.62566436700581, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, I don'"}}
+{"t": 72.81130751100136, "kind": "clock", "payload": {"audio_pos_s": 71.0}}
+{"t": 73.0096873309958, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, I don't know, 6"}}
+{"t": 73.31919899499917, "kind": "clock", "payload": {"audio_pos_s": 71.5}}
+{"t": 73.32537683100963, "kind": "turn", "payload": {"turn_id": "t10", "result": "COMPLETE", "latency_ms": 1705.6, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 73.32605609300663, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "aed_available": "asked-and-answered"}}
+{"t": 73.32658187000197, "kind": "open_fields", "payload": ["patient_age"]}
+{"t": 73.49235511300503, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, I don't know, 60"}}
+{"t": 73.82568915300362, "kind": "clock", "payload": {"audio_pos_s": 72.0}}
+{"t": 74.00776493300509, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, I don't know, 60. OK,"}}
+{"t": 74.3323481670086, "kind": "clock", "payload": {"audio_pos_s": 72.5}}
+{"t": 74.51923001199611, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, I don't know, 60. OK, are you right"}}
+{"t": 74.84000729900436, "kind": "clock", "payload": {"audio_pos_s": 73.0}}
+{"t": 75.04296113700548, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I, I don't know, 60. OK, are you right by him"}}
+{"t": 75.34487516700756, "kind": "clock", "payload": {"audio_pos_s": 73.5}}
+{"t": 75.77716791600687, "kind": "final", "payload": {"item_id": "01d9b25f5ee0458a94b5eefbae07c72f", "lane": "ch_1", "speaker": "1", "text": "I, I don't know, 60. OK, are you right by him now?", "min_conf": 0.8234, "item_confidences": [0.8234, 0.9973, 0.9957, 0.9984, 0.9947, 0.9964, 0.9725, 0.9995, 0.9995, 0.9997, 0.9995, 0.9998], "attribution": "diarization-derived", "start_s": 69.406, "end_s": 73.226}}
+{"t": 75.85301915500895, "kind": "clock", "payload": {"audio_pos_s": 74.0}}
+{"t": 76.35811087599723, "kind": "clock", "payload": {"audio_pos_s": 74.5}}
+{"t": 76.67426993499976, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah"}}
+{"t": 76.86548383299669, "kind": "clock", "payload": {"audio_pos_s": 75.0}}
+{"t": 77.11419380700681, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by"}}
+{"t": 77.37301830599608, "kind": "clock", "payload": {"audio_pos_s": 75.5}}
+{"t": 77.57681284000864, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK"}}
+{"t": 77.8776552269992, "kind": "clock", "payload": {"audio_pos_s": 76.0}}
+{"t": 78.0732106409996, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK, put your"}}
+{"t": 78.16266030300176, "kind": "turn", "payload": {"turn_id": "t11", "result": "COMPLETE", "latency_ms": 2384.6, "line_text": "I have the patient's age as 60, is that correct?", "line_form": "restatement", "addressed_field": "patient_age", "faults": []}}
+{"t": 78.16360976600845, "kind": "candidate", "payload": {"candidate_id": "t11-c0", "turn_id": "t11", "field": "patient_age", "classification": "writable", "value": "60", "readings": [], "conf": [0.8234], "cites": ["01d9b25f5ee0458a94b5eefbae07c72f"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 78.16429804600193, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-answered", "aed_available": "asked-and-answered"}}
+{"t": 78.16489908000221, "kind": "open_fields", "payload": []}
+{"t": 78.38260856999841, "kind": "clock", "payload": {"audio_pos_s": 76.5}}
+{"t": 78.5662380779977, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK, put your phone on"}}
+{"t": 78.88854806299787, "kind": "clock", "payload": {"audio_pos_s": 77.0}}
+{"t": 79.07673050899757, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK, put your phone on speaker"}}
+{"t": 79.39823796600103, "kind": "clock", "payload": {"audio_pos_s": 77.5}}
+{"t": 79.47680986000341, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK, put your phone on speaker so your hand"}}
+{"t": 79.90629743300087, "kind": "clock", "payload": {"audio_pos_s": 78.0}}
+{"t": 80.0057830010046, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK, put your phone on speaker so your hands are free"}}
+{"t": 80.41132587600441, "kind": "clock", "payload": {"audio_pos_s": 78.5}}
+{"t": 80.50819079700159, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK, put your phone on speaker so your hands are free to help"}}
+{"t": 80.91906038799789, "kind": "clock", "payload": {"audio_pos_s": 79.0}}
+{"t": 81.0196731800097, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, yeah, I'm back by him. OK, put your phone on speaker so your hands are free to help him"}}
+{"t": 81.36641866300488, "kind": "final", "payload": {"item_id": "6270feefc0cb41d995ffac3ebfbc3248", "lane": "ch_1", "speaker": "1", "text": "Yeah, yeah, I'm back by him. OK, put your phone on speaker so your hands are free to help him.", "min_conf": 0.9017, "item_confidences": [0.9903, 0.9963, 0.9877, 0.9709, 0.9962, 0.9966, 0.9961, 0.9017, 0.9993, 0.9998, 0.9996, 0.9995, 0.9999, 0.9999, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9998], "attribution": "diarization-derived", "start_s": 73.406, "end_s": 78.836}}
+{"t": 81.42870189000678, "kind": "clock", "payload": {"audio_pos_s": 79.5}}
+{"t": 81.93494137500238, "kind": "clock", "payload": {"audio_pos_s": 80.0}}
+{"t": 82.6256058410072, "kind": "final", "payload": {"item_id": "7c01035d093a449ab2503414a9622a5d", "lane": "ch_1", "speaker": "1", "text": "that", "min_conf": 0.5513, "item_confidences": [0.5513], "attribution": "diarization-derived", "start_s": 79.286, "end_s": 80.001}}
+{"t": 83.15988541100523, "kind": "turn", "payload": {"turn_id": "t12", "result": "COMPLETE", "latency_ms": 1792.7, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 83.16080581799906, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-answered", "aed_available": "asked-and-answered"}}
+{"t": 83.16115976400033, "kind": "open_fields", "payload": []}
+{"t": 83.17193726499681, "kind": "end", "payload": {"finals": 13, "turns": 10, "candidates": 7, "confirms": 0, "error": null}}

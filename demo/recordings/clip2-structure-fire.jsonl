@@ -1,0 +1,581 @@
+{"t": 1.6470003174617887e-06, "kind": "start", "payload": {"clip": "tests/fixtures/real/real_call_02.mp3", "provenance": "REAL", "layout": "mono", "incident_type": "structure_fire", "catalog": {"incident_type": "structure_fire", "fields": [{"field_id": "street_number", "display_name": "Street number", "dispatch_priority": 1, "alphanumeric_bearing": true, "normalization_profile": "default"}, {"field_id": "street_name", "display_name": "Street name", "dispatch_priority": 2, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "city", "display_name": "City", "dispatch_priority": 3, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "callback_phone", "display_name": "Callback phone", "dispatch_priority": 4, "alphanumeric_bearing": true, "normalization_profile": "default"}, {"field_id": "caller_name", "display_name": "Caller name", "dispatch_priority": 5, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "occupants_inside", "display_name": "Occupants inside", "dispatch_priority": 6, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "building_type", "display_name": "Building type", "dispatch_priority": 7, "alphanumeric_bearing": false, "normalization_profile": "default"}]}, "config": {"veto_threshold": 0.7, "alphanumeric_bearing": ["callback_phone", "street_number"]}, "region": "us-east-1", "session_epoch": "2026-09-16T21:49:36.148810+00:00", "headless": true, "autopilot": false}}
+{"t": 0.9603812150016893, "kind": "clock", "payload": {"audio_pos_s": 0.5}}
+{"t": 1.470220775998314, "kind": "clock", "payload": {"audio_pos_s": 1.0}}
+{"t": 1.9759930209984304, "kind": "clock", "payload": {"audio_pos_s": 1.5}}
+{"t": 2.440154035008163, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom"}}
+{"t": 2.48165916200378, "kind": "clock", "payload": {"audio_pos_s": 2.0}}
+{"t": 2.9013808730087476, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 91"}}
+{"t": 2.9917323340050643, "kind": "clock", "payload": {"audio_pos_s": 2.5}}
+{"t": 3.3605743490043096, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911. What is"}}
+{"t": 3.4975364910060307, "kind": "clock", "payload": {"audio_pos_s": 3.0}}
+{"t": 3.8875707700062776, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911, what is the address"}}
+{"t": 4.003135410006507, "kind": "clock", "payload": {"audio_pos_s": 3.5}}
+{"t": 4.387486642997828, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Westcom 911, what is the address of your emer"}}
+{"t": 4.510755331008113, "kind": "clock", "payload": {"audio_pos_s": 4.0}}
+{"t": 5.015374886002974, "kind": "clock", "payload": {"audio_pos_s": 4.5}}
+{"t": 5.13257088100363, "kind": "final", "payload": {"item_id": "1f5595b0807b4d3a9058af9b577104f6", "lane": "ch_0", "speaker": "0", "text": "Westcom 911, what is the address of your emergency?", "min_conf": 0.9226, "item_confidences": [0.9928, 0.9928, 0.9226, 0.9993, 0.9997, 0.9998, 0.9996, 0.9997, 0.9996], "attribution": "diarization-derived", "start_s": 0.616, "end_s": 3.946}}
+{"t": 5.52068469900405, "kind": "clock", "payload": {"audio_pos_s": 5.0}}
+{"t": 6.028352702996926, "kind": "clock", "payload": {"audio_pos_s": 5.5}}
+{"t": 6.132336977010709, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, it'"}}
+{"t": 6.518589011000586, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, it's 15"}}
+{"t": 6.535243261008873, "kind": "clock", "payload": {"audio_pos_s": 6.0}}
+{"t": 6.599743721002596, "kind": "turn", "payload": {"turn_id": "t1", "result": "COMPLETE", "latency_ms": 1465.8, "line_text": "What is the street number of your emergency?", "line_form": "question", "addressed_field": "street_number", "faults": []}}
+{"t": 6.600328925007489, "kind": "state", "payload": {"street_number": "never-asked", "street_name": "never-asked", "city": "never-asked", "callback_phone": "never-asked", "caller_name": "never-asked", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 6.601099936000537, "kind": "open_fields", "payload": ["street_number", "street_name", "city", "callback_phone", "caller_name", "occupants_inside", "building_type"]}
+{"t": 7.008308472009958, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, it's 15,400"}}
+{"t": 7.041362725009094, "kind": "clock", "payload": {"audio_pos_s": 6.5}}
+{"t": 7.523182650998933, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, it's 15,400 Emerald"}}
+{"t": 7.547391195999808, "kind": "clock", "payload": {"audio_pos_s": 7.0}}
+{"t": 8.029024606003077, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, it's 15,400 Emerald Isle Drive"}}
+{"t": 8.053776708009536, "kind": "clock", "payload": {"audio_pos_s": 7.5}}
+{"t": 8.537305682009901, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Uh, it's 15,400 Emerald Isle Drive in Clive"}}
+{"t": 8.559570375000476, "kind": "clock", "payload": {"audio_pos_s": 8.0}}
+{"t": 9.03689709599712, "kind": "final", "payload": {"item_id": "fb2a116778904d38891eb1b1bf6be11f", "lane": "ch_1", "speaker": "1", "text": "Uh, it's 15,400 Emerald Isle Drive in Clive.", "min_conf": 0.9547, "item_confidences": [0.9792, 0.9547, 0.9874, 0.9972, 0.9969, 0.9956, 0.998, 0.9952], "attribution": "diarization-derived", "start_s": 4.206, "end_s": 7.626}}
+{"t": 9.066362466008286, "kind": "clock", "payload": {"audio_pos_s": 8.5}}
+{"t": 9.571059506008169, "kind": "clock", "payload": {"audio_pos_s": 9.0}}
+{"t": 9.680191460007336, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, ver"}}
+{"t": 10.076304332003929, "kind": "clock", "payload": {"audio_pos_s": 9.5}}
+{"t": 10.147257240008912, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that"}}
+{"t": 10.556894359004218, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for"}}
+{"t": 10.580523270007689, "kind": "clock", "payload": {"audio_pos_s": 10.0}}
+{"t": 11.059686230000807, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation"}}
+{"t": 11.08778912400885, "kind": "clock", "payload": {"audio_pos_s": 10.5}}
+{"t": 11.192206234001787, "kind": "turn", "payload": {"turn_id": "t2", "result": "COMPLETE", "latency_ms": 2153.9, "line_text": "I have 15,400 Emerald Isle Drive in Clive. Correct?", "line_form": "restatement", "addressed_field": "street_number", "faults": []}}
+{"t": 11.192813399000443, "kind": "candidate", "payload": {"candidate_id": "t2-c0", "turn_id": "t2", "field": "street_number", "classification": "writable", "value": "15400", "readings": [], "conf": [0.9547], "cites": ["fb2a116778904d38891eb1b1bf6be11f"], "read_back_required": true, "writable": false, "presentation": {"field_id": "street_number", "classification": "writable", "covering_confidences": [0.9547], "source_text": "15,400", "readings": [], "read_back_pending": true}}}
+{"t": 11.193413187007536, "kind": "candidate", "payload": {"candidate_id": "t2-c1", "turn_id": "t2", "field": "street_name", "classification": "writable", "value": "Emerald Isle Drive", "readings": [], "conf": [0.9547], "cites": ["fb2a116778904d38891eb1b1bf6be11f"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 11.193908198998543, "kind": "candidate", "payload": {"candidate_id": "t2-c2", "turn_id": "t2", "field": "city", "classification": "writable", "value": "Clive", "readings": [], "conf": [0.9547], "cites": ["fb2a116778904d38891eb1b1bf6be11f"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 11.194235226008459, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "never-asked", "caller_name": "never-asked", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 11.194727056004922, "kind": "open_fields", "payload": ["callback_phone", "caller_name", "occupants_inside", "building_type"]}
+{"t": 11.56135592800274, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please"}}
+{"t": 11.593384663006873, "kind": "clock", "payload": {"audio_pos_s": 11.0}}
+{"t": 12.073717015999136, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah"}}
+{"t": 12.099546092998935, "kind": "clock", "payload": {"audio_pos_s": 11.5}}
+{"t": 12.589239398002974, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It"}}
+{"t": 12.604772872000467, "kind": "clock", "payload": {"audio_pos_s": 12.0}}
+{"t": 12.990054381007212, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15"}}
+{"t": 13.111625713005196, "kind": "clock", "payload": {"audio_pos_s": 12.5}}
+{"t": 13.492308401007904, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 154"}}
+{"t": 13.620027668002876, "kind": "clock", "payload": {"audio_pos_s": 13.0}}
+{"t": 14.000978124007815, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400"}}
+{"t": 14.125749333004933, "kind": "clock", "payload": {"audio_pos_s": 13.5}}
+{"t": 14.503424485999858, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400 Emerald"}}
+{"t": 14.634886202999041, "kind": "clock", "payload": {"audio_pos_s": 14.0}}
+{"t": 15.012635691004107, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400 Emerald Isle Drive"}}
+{"t": 15.14292234700406, "kind": "clock", "payload": {"audio_pos_s": 14.5}}
+{"t": 15.431351460007136, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400 Emerald Isle Drive in Clive"}}
+{"t": 15.648633212011191, "kind": "clock", "payload": {"audio_pos_s": 15.0}}
+{"t": 15.92269497300731, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400 Emerald Isle Drive in Clive."}}
+{"t": 16.152906383998925, "kind": "clock", "payload": {"audio_pos_s": 15.5}}
+{"t": 16.44866886800446, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400 Emerald Isle Drive in Clive. OK, what"}}
+{"t": 16.662809845001902, "kind": "clock", "payload": {"audio_pos_s": 16.0}}
+{"t": 16.97586808601045, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400 Emerald Isle Drive in Clive. OK, what is your full"}}
+{"t": 17.171149863002938, "kind": "clock", "payload": {"audio_pos_s": 16.5}}
+{"t": 17.361319817006006, "kind": "final", "payload": {"item_id": "85d9f4fb5e0245fdb1e0297b5a0e921c", "lane": "ch_0", "speaker": "0", "text": "OK, verify that address for confirmation, please. Yeah, sure. It's 15,400 Emerald Isle Drive in Clive. OK, what is your full name?", "min_conf": 0.6341, "item_confidences": [0.9966, 0.9696, 0.9981, 0.9984, 0.9992, 0.9999, 0.9977, 0.9707, 0.9963, 0.6341, 0.984, 0.9957, 0.9967, 0.9948, 0.9974, 0.9958, 0.9969, 0.8719, 0.9995, 0.9996, 0.9994, 0.9985], "attribution": "diarization-derived", "start_s": 7.726, "end_s": 16.026}}
+{"t": 17.677107415001956, "kind": "clock", "payload": {"audio_pos_s": 17.0}}
+{"t": 18.18204349100415, "kind": "clock", "payload": {"audio_pos_s": 17.5}}
+{"t": 18.431282931996975, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Jane"}}
+{"t": 18.688593372004107, "kind": "clock", "payload": {"audio_pos_s": 18.0}}
+{"t": 18.84190128200862, "kind": "turn", "payload": {"turn_id": "t3", "result": "COMPLETE", "latency_ms": 1477.9, "line_text": "What is your full name?", "line_form": "question", "addressed_field": "caller_name", "faults": []}}
+{"t": 18.84248448201106, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "never-asked", "caller_name": "never-asked", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 18.84290824200434, "kind": "open_fields", "payload": ["callback_phone", "caller_name", "occupants_inside", "building_type"]}
+{"t": 18.864444071004982, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet Smith"}}
+{"t": 19.195541367007536, "kind": "clock", "payload": {"audio_pos_s": 18.5}}
+{"t": 19.23431711900048, "kind": "final", "payload": {"item_id": "5015d2dcde35490d96b182417b1978f9", "lane": "ch_1", "speaker": "1", "text": "Janet Smith", "min_conf": 0.7443, "item_confidences": [0.9923, 0.7443], "attribution": "diarization-derived", "start_s": 16.386, "end_s": 17.866}}
+{"t": 19.701452964000055, "kind": "clock", "payload": {"audio_pos_s": 19.0}}
+{"t": 19.98568905799766, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And a good phone"}}
+{"t": 20.2107379079971, "kind": "clock", "payload": {"audio_pos_s": 19.5}}
+{"t": 20.485164618003182, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And a good phone number for"}}
+{"t": 20.717342428004486, "kind": "clock", "payload": {"audio_pos_s": 20.0}}
+{"t": 20.9362420260004, "kind": "turn", "payload": {"turn_id": "t4", "result": "COMPLETE", "latency_ms": 1700.4, "line_text": "Are there any occupants inside the building?", "line_form": "question", "addressed_field": "occupants_inside", "faults": []}}
+{"t": 20.93685278799967, "kind": "candidate", "payload": {"candidate_id": "t4-c0", "turn_id": "t4", "field": "caller_name", "classification": "writable", "value": "Janet Smith", "readings": [], "conf": [0.7443], "cites": ["5015d2dcde35490d96b182417b1978f9"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 20.93792437700904, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "never-asked", "caller_name": "asked-and-answered", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 20.93822773800639, "kind": "open_fields", "payload": ["callback_phone", "occupants_inside", "building_type"]}
+{"t": 20.983267319999868, "kind": "final", "payload": {"item_id": "ae3304fd1bb54a9db1e9c383ddc7f3bd", "lane": "ch_0", "speaker": "0", "text": "And a good phone number for you", "min_conf": 0.8174, "item_confidences": [0.8174, 0.9974, 0.9977, 0.9974, 0.9984, 0.998, 0.9976], "attribution": "diarization-derived", "start_s": 17.966, "end_s": 19.466}}
+{"t": 21.226620341010857, "kind": "clock", "payload": {"audio_pos_s": 20.5}}
+{"t": 21.61537829900044, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "6"}}
+{"t": 21.734441453008913, "kind": "clock", "payload": {"audio_pos_s": 21.0}}
+{"t": 22.1085879230086, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "641-"}}
+{"t": 22.243928101001075, "kind": "clock", "payload": {"audio_pos_s": 21.5}}
+{"t": 22.642958426004043, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "641-555"}}
+{"t": 22.750141577009344, "kind": "clock", "payload": {"audio_pos_s": 22.0}}
+{"t": 22.97899075600435, "kind": "turn", "payload": {"turn_id": "t5", "result": "COMPLETE", "latency_ms": 1994.7, "line_text": "Are there any occupants inside the building?", "line_form": "question", "addressed_field": "occupants_inside", "faults": []}}
+{"t": 22.979570615003468, "kind": "candidate", "payload": {"candidate_id": "t5-c0", "turn_id": "t5", "field": "callback_phone", "classification": "writable", "value": "caller_providing_number|caller_requesting_number", "readings": [], "conf": [0.8174], "cites": ["ae3304fd1bb54a9db1e9c383ddc7f3bd"], "read_back_required": true, "writable": false, "presentation": {"field_id": "callback_phone", "classification": "writable", "covering_confidences": [0.8174], "source_text": "caller_providing_number|caller_requesting_number", "readings": [], "read_back_pending": true}}}
+{"t": 22.980010006009252, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-deflected", "caller_name": "asked-and-answered", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 22.980286978010554, "kind": "open_fields", "payload": ["callback_phone", "occupants_inside", "building_type"]}
+{"t": 23.131299771004706, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "641-555-92"}}
+{"t": 23.258120939004584, "kind": "clock", "payload": {"audio_pos_s": 22.5}}
+{"t": 23.766075969004305, "kind": "clock", "payload": {"audio_pos_s": 23.0}}
+{"t": 23.800092535006115, "kind": "final", "payload": {"item_id": "82af78d686aa4888a441ba8303dbd251", "lane": "ch_1", "speaker": "1", "text": "641-555-9214.", "min_conf": 0.8913, "item_confidences": [0.8913], "attribution": "diarization-derived", "start_s": 19.586, "end_s": 22.286}}
+{"t": 24.27532331000839, "kind": "clock", "payload": {"audio_pos_s": 23.5}}
+{"t": 24.375390236004023, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, tell"}}
+{"t": 24.77927852900757, "kind": "clock", "payload": {"audio_pos_s": 24.0}}
+{"t": 24.86009492800804, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, tell me exactly"}}
+{"t": 25.284617744007846, "kind": "clock", "payload": {"audio_pos_s": 24.5}}
+{"t": 25.797802059008973, "kind": "clock", "payload": {"audio_pos_s": 25.0}}
+{"t": 25.808933494001394, "kind": "turn", "payload": {"turn_id": "t6", "result": "COMPLETE", "latency_ms": 2008.3, "line_text": "Are there any occupants inside the building?", "line_form": "question", "addressed_field": "occupants_inside", "faults": []}}
+{"t": 25.809980119011016, "kind": "candidate", "payload": {"candidate_id": "t6-c0", "turn_id": "t6", "field": "callback_phone", "classification": "writable", "value": "641-555-9214", "readings": [], "conf": [0.8913], "cites": ["82af78d686aa4888a441ba8303dbd251"], "read_back_required": true, "writable": false, "presentation": {"field_id": "callback_phone", "classification": "writable", "covering_confidences": [0.8913], "source_text": "641-555-9214", "readings": [], "read_back_pending": true}}}
+{"t": 25.811611010009074, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 25.81505420099711, "kind": "open_fields", "payload": ["occupants_inside", "building_type"]}
+{"t": 25.818098807998467, "kind": "final", "payload": {"item_id": "6a68452a8dc94fba8b4acbd5d3334696", "lane": "ch_0", "speaker": "0", "text": "OK, tell me exactly what happened", "min_conf": 0.9571, "item_confidences": [0.9571, 0.969, 0.9971, 0.997, 0.997, 0.998], "attribution": "diarization-derived", "start_s": 22.286, "end_s": 24.186}}
+{"t": 26.30534818500746, "kind": "clock", "payload": {"audio_pos_s": 25.5}}
+{"t": 26.587051901005907, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Oh, I just got"}}
+{"t": 26.811455217000912, "kind": "clock", "payload": {"audio_pos_s": 26.0}}
+{"t": 27.093074465999962, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Oh, I just got home from work"}}
+{"t": 27.319823817000724, "kind": "clock", "payload": {"audio_pos_s": 26.5}}
+{"t": 27.38723230799951, "kind": "turn", "payload": {"turn_id": "t7", "result": "COMPLETE", "latency_ms": 1563.8, "line_text": "Are there any occupants inside the building?", "line_form": "question", "addressed_field": "occupants_inside", "faults": []}}
+{"t": 27.389819775999058, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 27.390347566004493, "kind": "open_fields", "payload": ["occupants_inside", "building_type"]}
+{"t": 27.590203329003998, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Oh, I just got home from work and there's"}}
+{"t": 27.825950879006996, "kind": "clock", "payload": {"audio_pos_s": 27.0}}
+{"t": 28.00569874800567, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Oh, I just got home from work and there's smoke at"}}
+{"t": 28.332733474002453, "kind": "clock", "payload": {"audio_pos_s": 27.5}}
+{"t": 28.509542646002956, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Oh, I just got home from work and there's smoke at f"}}
+{"t": 28.841386216998217, "kind": "clock", "payload": {"audio_pos_s": 28.0}}
+{"t": 29.019108591004624, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Oh, I just got home from work and there's smoke at flames coming"}}
+{"t": 29.345331231001182, "kind": "clock", "payload": {"audio_pos_s": 28.5}}
+{"t": 29.526397531008115, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Oh, I just got home from work and there's smoke at flames coming out of the side of my"}}
+{"t": 29.851359713997226, "kind": "clock", "payload": {"audio_pos_s": 29.0}}
+{"t": 29.943710428007762, "kind": "final", "payload": {"item_id": "26f6a91cf703441388d96a23bb14cd36", "lane": "ch_1", "speaker": "1", "text": "Oh, I just got home from work and there's smoke at flames coming out of the side of my house.", "min_conf": 0.7424, "item_confidences": [0.8722, 0.9974, 0.9971, 0.9971, 0.9973, 0.9971, 0.997, 0.9976, 0.7424, 0.9993, 0.9769, 0.9927, 0.9989, 0.9981, 0.9963, 0.9978, 0.9978, 0.9987, 0.9996, 0.9999], "attribution": "diarization-derived", "start_s": 24.446, "end_s": 28.516}}
+{"t": 30.356979692005552, "kind": "clock", "payload": {"audio_pos_s": 29.5}}
+{"t": 30.862654971002485, "kind": "clock", "payload": {"audio_pos_s": 30.0}}
+{"t": 30.886918018004508, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "My husband's"}}
+{"t": 31.294894309001393, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "My husband's still at work"}}
+{"t": 31.36956624900631, "kind": "clock", "payload": {"audio_pos_s": 30.5}}
+{"t": 31.695882733009057, "kind": "turn", "payload": {"turn_id": "t8", "result": "COMPLETE", "latency_ms": 1751.5, "line_text": "Is this a single-family home, apartment, or other building type?", "line_form": "question", "addressed_field": "building_type", "faults": []}}
+{"t": 31.69674850499723, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "never-asked", "building_type": "never-asked"}}
+{"t": 31.698825448009302, "kind": "open_fields", "payload": ["occupants_inside", "building_type"]}
+{"t": 31.75063568900805, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "My husband's still at work, so I don't"}}
+{"t": 31.879518330999417, "kind": "clock", "payload": {"audio_pos_s": 31.0}}
+{"t": 32.26381154599949, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "My husband's still at work, so I don't know if there's gonna"}}
+{"t": 32.385444237006595, "kind": "clock", "payload": {"audio_pos_s": 31.5}}
+{"t": 32.767754639004124, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "My husband's still at work, so I don't know if there's gonna be inside the"}}
+{"t": 32.892882382002426, "kind": "clock", "payload": {"audio_pos_s": 32.0}}
+{"t": 33.29971638999996, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "My husband's still at work, so I don't know if there's gonna be inside the house, but"}}
+{"t": 33.40016021300107, "kind": "clock", "payload": {"audio_pos_s": 32.5}}
+{"t": 33.78209020700888, "kind": "final", "payload": {"item_id": "38f69be9e9ee4c2f80ca0d3996fc75d5", "lane": "ch_1", "speaker": "1", "text": "My husband's still at work, so I don't know if there's gonna be inside the house, but", "min_conf": 0.6609, "item_confidences": [0.9977, 0.9613, 0.9984, 0.9991, 1.0, 0.9967, 0.9999, 0.9994, 0.9995, 0.9965, 0.6609, 0.9665, 0.9992, 0.9991, 0.9975, 0.9999, 0.9965], "attribution": "diarization-derived", "start_s": 28.606, "end_s": 32.026}}
+{"t": 33.907849609007826, "kind": "clock", "payload": {"audio_pos_s": 33.0}}
+{"t": 34.32518738199724, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's"}}
+{"t": 34.41253496801073, "kind": "clock", "payload": {"audio_pos_s": 33.5}}
+{"t": 34.79004836900276, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on"}}
+{"t": 34.919180306009366, "kind": "clock", "payload": {"audio_pos_s": 34.0}}
+{"t": 35.29111638999893, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on."}}
+{"t": 35.42472101999738, "kind": "clock", "payload": {"audio_pos_s": 34.5}}
+{"t": 35.74148887100455, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK"}}
+{"t": 35.929607805999694, "kind": "clock", "payload": {"audio_pos_s": 35.0}}
+{"t": 36.029297132001375, "kind": "turn", "payload": {"turn_id": "t9", "result": "COMPLETE", "latency_ms": 2246.2, "line_text": "Is this a single-family home, apartment, or other building?", "line_form": "question", "addressed_field": "building_type", "faults": []}}
+{"t": 36.0312393320055, "kind": "candidate", "payload": {"candidate_id": "t9-c0", "turn_id": "t9", "field": "occupants_inside", "classification": "vetoed", "value": "none|unknown", "readings": [], "conf": [0.6609], "cites": ["38f69be9e9ee4c2f80ca0d3996fc75d5"], "read_back_required": false, "writable": false, "presentation": {"field_id": "occupants_inside", "classification": "vetoed", "covering_confidences": [0.6609], "source_text": "none|unknown", "readings": [], "read_back_pending": false}}}
+{"t": 36.03174929200031, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-deflected", "building_type": "never-asked"}}
+{"t": 36.032752093000454, "kind": "open_fields", "payload": ["occupants_inside", "building_type"]}
+{"t": 36.209526468010154, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you"}}
+{"t": 36.43807209600345, "kind": "clock", "payload": {"audio_pos_s": 35.5}}
+{"t": 36.71942635800224, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit"}}
+{"t": 36.94936224700359, "kind": "clock", "payload": {"audio_pos_s": 36.0}}
+{"t": 37.22573727100098, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as"}}
+{"t": 37.45924017899961, "kind": "clock", "payload": {"audio_pos_s": 36.5}}
+{"t": 37.74986453600286, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as"}}
+{"t": 37.96423281200987, "kind": "clock", "payload": {"audio_pos_s": 37.0}}
+{"t": 38.149317532006535, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna"}}
+{"t": 38.47169816000678, "kind": "clock", "payload": {"audio_pos_s": 37.5}}
+{"t": 38.65892157700728, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through"}}
+{"t": 38.98102126800222, "kind": "clock", "payload": {"audio_pos_s": 38.0}}
+{"t": 39.173588095000014, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions"}}
+{"t": 39.48813671700191, "kind": "clock", "payload": {"audio_pos_s": 38.5}}
+{"t": 39.66442391600867, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while"}}
+{"t": 39.99277161000646, "kind": "clock", "payload": {"audio_pos_s": 39.0}}
+{"t": 40.17200739700638, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire"}}
+{"t": 40.500039909005864, "kind": "clock", "payload": {"audio_pos_s": 39.5}}
+{"t": 40.589505919997464, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department"}}
+{"t": 41.006500521005364, "kind": "clock", "payload": {"audio_pos_s": 40.0}}
+{"t": 41.078682521008886, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started"}}
+{"t": 41.51545179300592, "kind": "clock", "payload": {"audio_pos_s": 40.5}}
+{"t": 41.59261351400346, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started."}}
+{"t": 42.020884883997496, "kind": "clock", "payload": {"audio_pos_s": 41.0}}
+{"t": 42.093380673002684, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'"}}
+{"t": 42.52774669100472, "kind": "clock", "payload": {"audio_pos_s": 41.5}}
+{"t": 42.606772906001424, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh"}}
+{"t": 43.00847632699879, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh,"}}
+{"t": 43.0338945830008, "kind": "clock", "payload": {"audio_pos_s": 42.0}}
+{"t": 43.51663324300898, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no."}}
+{"t": 43.54010151900002, "kind": "clock", "payload": {"audio_pos_s": 42.5}}
+{"t": 44.020676211002865, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got"}}
+{"t": 44.04491930700897, "kind": "clock", "payload": {"audio_pos_s": 43.0}}
+{"t": 44.531266297010006, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off"}}
+{"t": 44.55213680000452, "kind": "clock", "payload": {"audio_pos_s": 43.5}}
+{"t": 45.05675805101055, "kind": "clock", "payload": {"audio_pos_s": 44.0}}
+{"t": 45.05890128100873, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus"}}
+{"t": 45.45727161099785, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from"}}
+{"t": 45.56306544000108, "kind": "clock", "payload": {"audio_pos_s": 44.5}}
+{"t": 45.965795683005126, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably"}}
+{"t": 46.06881431301008, "kind": "clock", "payload": {"audio_pos_s": 45.0}}
+{"t": 46.46223709000333, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with"}}
+{"t": 46.5740838440106, "kind": "clock", "payload": {"audio_pos_s": 45.5}}
+{"t": 46.98301309499948, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I"}}
+{"t": 47.0835362610087, "kind": "clock", "payload": {"audio_pos_s": 46.0}}
+{"t": 47.46964291200857, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get"}}
+{"t": 47.592543086997466, "kind": "clock", "payload": {"audio_pos_s": 46.5}}
+{"t": 47.93865233899851, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him, OK"}}
+{"t": 48.097804012999404, "kind": "clock", "payload": {"audio_pos_s": 47.0}}
+{"t": 48.380600795004284, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him, OK,"}}
+{"t": 48.6061894250015, "kind": "clock", "payload": {"audio_pos_s": 47.5}}
+{"t": 48.89126771700103, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don"}}
+{"t": 49.111394938998274, "kind": "clock", "payload": {"audio_pos_s": 48.0}}
+{"t": 49.39968164800666, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to"}}
+{"t": 49.61649626000144, "kind": "clock", "payload": {"audio_pos_s": 48.5}}
+{"t": 49.90392985100334, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside"}}
+{"t": 50.12132261900115, "kind": "clock", "payload": {"audio_pos_s": 49.0}}
+{"t": 50.33429452400014, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let"}}
+{"t": 50.627800589005346, "kind": "clock", "payload": {"audio_pos_s": 49.5}}
+{"t": 50.832899686007295, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the office"}}
+{"t": 51.13221754699771, "kind": "clock", "payload": {"audio_pos_s": 50.0}}
+{"t": 51.32150212999841, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the"}}
+{"t": 51.63981320201128, "kind": "clock", "payload": {"audio_pos_s": 50.5}}
+{"t": 51.83302210900001, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the responders"}}
+{"t": 52.14560371400148, "kind": "clock", "payload": {"audio_pos_s": 51.0}}
+{"t": 52.324919828999555, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the responders know that"}}
+{"t": 52.65224950600532, "kind": "clock", "payload": {"audio_pos_s": 51.5}}
+{"t": 52.750783837997005, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the responders know that the sun might"}}
+{"t": 53.159747412006254, "kind": "clock", "payload": {"audio_pos_s": 52.0}}
+{"t": 53.23757740300789, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the responders know that the sun might be inside"}}
+{"t": 53.66616549000901, "kind": "clock", "payload": {"audio_pos_s": 52.5}}
+{"t": 53.754176746006124, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the responders know that the sun might be inside. Do you know"}}
+{"t": 54.175066212003, "kind": "clock", "payload": {"audio_pos_s": 53.0}}
+{"t": 54.256058908009436, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the responders know that the sun might be inside. Do you know where he"}}
+{"t": 54.68097307700373, "kind": "clock", "payload": {"audio_pos_s": 53.5}}
+{"t": 55.04147770399868, "kind": "final", "payload": {"item_id": "03694544b55042eda8575c2706c4c156", "lane": "ch_1", "speaker": "1", "text": "I don't know what's going on. OK, I need you to exit the house as quickly as you can. I'm gonna I'll work through some questions here while I get the fire department started. OK, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him. OK, Janet, I don't want you to go inside. We're going to let the officers and the responders know that the sun might be inside. Do you know where he is?", "min_conf": 0.5307, "item_confidences": [0.9998, 0.9983, 0.9994, 0.9985, 0.9998, 0.9997, 0.9969, 0.999, 0.9996, 0.9993, 0.9997, 0.9997, 0.9996, 0.9998, 0.9978, 0.9995, 0.9996, 0.9994, 0.9995, 0.9901, 0.8208, 0.5307, 0.9988, 0.998, 0.9984, 0.9996, 0.9997, 0.9996, 0.9988, 0.9994, 0.9993, 0.9992, 0.9986, 0.9981, 0.9957, 0.9941, 0.9977, 0.886, 0.9993, 0.9976, 0.9947, 0.8922, 0.9998, 0.9998, 0.9998, 0.9996, 0.9996, 0.9996, 0.9998, 0.999, 0.9998, 0.9939, 0.9998, 0.9986, 0.9998, 0.9966, 0.9999, 0.9996, 0.9997, 0.9997, 0.9991, 0.9968, 0.9978, 0.9998, 0.9965, 0.9974, 0.9956, 0.9987, 0.9995, 0.9999, 0.9998, 0.9997, 0.9999, 0.9997, 0.9949, 0.9969, 0.9976, 0.9998, 0.9995, 0.9997, 0.9995, 0.9972, 0.9997, 0.9998, 0.9995, 0.9995, 0.9911, 0.9994, 0.9997, 0.9434, 0.9968, 0.9983, 0.9995, 0.9997, 0.9995, 0.9992], "attribution": "diarization-derived", "start_s": 32.046, "end_s": 53.076}}
+{"t": 55.18504945001041, "kind": "clock", "payload": {"audio_pos_s": 54.0}}
+{"t": 55.69171474099858, "kind": "clock", "payload": {"audio_pos_s": 54.5}}
+{"t": 56.02404559100978, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He"}}
+{"t": 56.19906971900491, "kind": "clock", "payload": {"audio_pos_s": 55.0}}
+{"t": 56.26490133100015, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his"}}
+{"t": 56.70577571100148, "kind": "clock", "payload": {"audio_pos_s": 55.5}}
+{"t": 56.78458416000649, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his bedroom. I don"}}
+{"t": 57.1928617250087, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his bedroom. I don't know. They could"}}
+{"t": 57.21154799799842, "kind": "clock", "payload": {"audio_pos_s": 56.0}}
+{"t": 57.69195309600036, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his bedroom. I don't know. They could be down in the base"}}
+{"t": 57.71623191599792, "kind": "clock", "payload": {"audio_pos_s": 56.5}}
+{"t": 57.81443690700689, "kind": "turn", "payload": {"turn_id": "t10", "result": "COMPLETE", "latency_ms": 2772.2, "line_text": "Your son and dog are inside the house, correct?", "line_form": "restatement", "addressed_field": "occupants_inside", "faults": []}}
+{"t": 57.81516588501108, "kind": "candidate", "payload": {"candidate_id": "t10-c0", "turn_id": "t10", "field": "occupants_inside", "classification": "vetoed", "value": "son inside with dog", "readings": [], "conf": [0.5307], "cites": ["03694544b55042eda8575c2706c4c156"], "read_back_required": false, "writable": false, "presentation": {"field_id": "occupants_inside", "classification": "vetoed", "covering_confidences": [0.5307], "source_text": "son inside with dog", "readings": [], "read_back_pending": false}}}
+{"t": 57.81591191299958, "kind": "candidate", "payload": {"candidate_id": "t10-c1", "turn_id": "t10", "field": "building_type", "classification": "vetoed", "value": "house|single-family home", "readings": [], "conf": [0.5307], "cites": ["03694544b55042eda8575c2706c4c156"], "read_back_required": false, "writable": false, "presentation": {"field_id": "building_type", "classification": "vetoed", "covering_confidences": [0.5307], "source_text": "house|single-family home", "readings": [], "read_back_pending": false}}}
+{"t": 57.81622952900943, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-deflected"}}
+{"t": 57.81659376800235, "kind": "open_fields", "payload": ["building_type"]}
+{"t": 58.19207730800554, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his bedroom. I don't know. They could be down in the basement"}}
+{"t": 58.22145495400764, "kind": "clock", "payload": {"audio_pos_s": 57.0}}
+{"t": 58.70789163799782, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his bedroom. I don't know. They could be down in the basement. OK"}}
+{"t": 58.726369442010764, "kind": "clock", "payload": {"audio_pos_s": 57.5}}
+{"t": 59.208205978997285, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his bedroom. I don't know. They could be down in the basement. OK, where"}}
+{"t": 59.232178021004074, "kind": "clock", "payload": {"audio_pos_s": 58.0}}
+{"t": 59.62825859800796, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "He might be in his bedroom. I don't know. They could be down in the basement. OK, where is his"}}
+{"t": 59.73746368900174, "kind": "clock", "payload": {"audio_pos_s": 58.5}}
+{"t": 60.24398311400728, "kind": "clock", "payload": {"audio_pos_s": 59.0}}
+{"t": 60.246403986006044, "kind": "final", "payload": {"item_id": "90d93cf6668e40cbb0915cd72b8b794d", "lane": "ch_1", "speaker": "1", "text": "He might be in his bedroom. I don't know. They could be down in the basement. OK, where is his bedroom?", "min_conf": 0.9373, "item_confidences": [0.9964, 0.9981, 0.9992, 0.9993, 0.999, 0.9995, 0.9984, 0.9991, 0.9994, 0.9668, 0.9991, 0.9997, 0.9995, 0.9988, 0.9998, 0.9993, 0.9971, 0.9373, 0.9987, 0.9986, 0.9927], "attribution": "diarization-derived", "start_s": 53.256, "end_s": 58.426}}
+{"t": 60.751183425003546, "kind": "clock", "payload": {"audio_pos_s": 59.5}}
+{"t": 61.26182174500718, "kind": "clock", "payload": {"audio_pos_s": 60.0}}
+{"t": 61.391370919009205, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "His bedroom"}}
+{"t": 61.76643597500515, "kind": "clock", "payload": {"audio_pos_s": 60.5}}
+{"t": 61.81870238699776, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "His bedroom's up on the"}}
+{"t": 62.0666978090012, "kind": "turn", "payload": {"turn_id": "t11", "result": "COMPLETE", "latency_ms": 1819.3, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 62.06725354900118, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-deflected"}}
+{"t": 62.06783348000317, "kind": "open_fields", "payload": ["building_type"]}
+{"t": 62.273191868996946, "kind": "clock", "payload": {"audio_pos_s": 61.0}}
+{"t": 62.34934108500602, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "His bedroom's up on the top floor. It"}}
+{"t": 62.778321650010184, "kind": "clock", "payload": {"audio_pos_s": 61.5}}
+{"t": 62.84785693199956, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "His bedroom's up on the top floor. It's in the"}}
+{"t": 63.288237422006205, "kind": "clock", "payload": {"audio_pos_s": 62.0}}
+{"t": 63.377075049997075, "kind": "final", "payload": {"item_id": "ccdf572bf5214e9c9749c3f5ac060306", "lane": "ch_1", "speaker": "1", "text": "His bedroom's up on the top floor. It's in the", "min_conf": 0.9886, "item_confidences": [0.9971, 0.9886, 0.9993, 0.9998, 0.9997, 0.9999, 0.9999, 0.9906, 0.9977, 0.9971], "attribution": "diarization-derived", "start_s": 58.776, "end_s": 61.396}}
+{"t": 63.794376470003044, "kind": "clock", "payload": {"audio_pos_s": 62.5}}
+{"t": 64.11060333500791, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "northeast"}}
+{"t": 64.30120449300739, "kind": "clock", "payload": {"audio_pos_s": 63.0}}
+{"t": 64.48609592299908, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "northeast corner of the"}}
+{"t": 64.80621726500976, "kind": "clock", "payload": {"audio_pos_s": 63.5}}
+{"t": 64.98417550799786, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "northeast corner of the house"}}
+{"t": 65.11642016000405, "kind": "turn", "payload": {"turn_id": "t12", "result": "COMPLETE", "latency_ms": 1738.8, "line_text": "Is this a single-family house or apartment building?", "line_form": "question", "addressed_field": "building_type", "faults": []}}
+{"t": 65.11699462099932, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-deflected"}}
+{"t": 65.11748641000304, "kind": "open_fields", "payload": ["building_type"]}
+{"t": 65.3137909900106, "kind": "clock", "payload": {"audio_pos_s": 64.0}}
+{"t": 65.50888786400901, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "northeast corner of the house. OK"}}
+{"t": 65.82041440700414, "kind": "clock", "payload": {"audio_pos_s": 64.5}}
+{"t": 65.99197692000598, "kind": "final", "payload": {"item_id": "1e7645f051c644468a32e790b2b8ba3f", "lane": "ch_1", "speaker": "1", "text": "northeast corner of the house. OK.", "min_conf": 0.9963, "item_confidences": [0.9963, 0.9992, 0.9986, 0.9995, 0.9999, 0.9969], "attribution": "diarization-derived", "start_s": 61.406, "end_s": 63.866}}
+{"t": 66.3290127220098, "kind": "clock", "payload": {"audio_pos_s": 65.0}}
+{"t": 66.8331842309999, "kind": "clock", "payload": {"audio_pos_s": 65.5}}
+{"t": 67.11692668800242, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask"}}
+{"t": 67.34072561700305, "kind": "clock", "payload": {"audio_pos_s": 66.0}}
+{"t": 67.61862207800732, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions"}}
+{"t": 67.74504983100633, "kind": "turn", "payload": {"turn_id": "t13", "result": "COMPLETE", "latency_ms": 1751.3, "line_text": "Is this a single-family house or apartment building?", "line_form": "question", "addressed_field": "building_type", "faults": []}}
+{"t": 67.74564061700949, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-deflected"}}
+{"t": 67.74639597001078, "kind": "open_fields", "payload": ["building_type"]}
+{"t": 67.84754347200214, "kind": "clock", "payload": {"audio_pos_s": 66.5}}
+{"t": 68.12262193800416, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here"}}
+{"t": 68.35173441600637, "kind": "clock", "payload": {"audio_pos_s": 67.0}}
+{"t": 68.5286558480002, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here with you while the"}}
+{"t": 68.85673728800612, "kind": "clock", "payload": {"audio_pos_s": 67.5}}
+{"t": 69.03335984000296, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here with you while the fire department"}}
+{"t": 69.36231734500325, "kind": "clock", "payload": {"audio_pos_s": 68.0}}
+{"t": 69.55726781500562, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here with you while the fire department gets started"}}
+{"t": 69.86745831300505, "kind": "clock", "payload": {"audio_pos_s": 68.5}}
+{"t": 70.04036656700191, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here with you while the fire department gets started. Again, I"}}
+{"t": 70.37806873201043, "kind": "clock", "payload": {"audio_pos_s": 69.0}}
+{"t": 70.5563115929981, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here with you while the fire department gets started. Again, I need you to"}}
+{"t": 70.8824861660105, "kind": "clock", "payload": {"audio_pos_s": 69.5}}
+{"t": 70.96044748900749, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here with you while the fire department gets started. Again, I need you to stay"}}
+{"t": 71.39089931700437, "kind": "clock", "payload": {"audio_pos_s": 70.0}}
+{"t": 71.47248951200163, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I'm gonna ask some questions here with you while the fire department gets started. Again, I need you to stay outside, OK"}}
+{"t": 71.89708940600394, "kind": "clock", "payload": {"audio_pos_s": 70.5}}
+{"t": 71.97371390300395, "kind": "final", "payload": {"item_id": "b84d50c5b67649b3a5283678b18ec627", "lane": "ch_0", "speaker": "0", "text": "I'm gonna ask some questions here with you while the fire department gets started. Again, I need you to stay outside, OK?", "min_conf": 0.3582, "item_confidences": [0.9928, 0.9486, 0.9996, 0.9998, 0.9998, 0.999, 0.9998, 0.9994, 0.9993, 0.9998, 0.9983, 0.998, 0.9973, 0.9998, 0.3582, 0.9994, 1.0, 0.9998, 0.9998, 0.9999, 0.9999, 0.9984], "attribution": "diarization-derived", "start_s": 64.446, "end_s": 69.786}}
+{"t": 72.4037662030023, "kind": "clock", "payload": {"audio_pos_s": 71.0}}
+{"t": 72.91037926400895, "kind": "clock", "payload": {"audio_pos_s": 71.5}}
+{"t": 73.41837832800229, "kind": "clock", "payload": {"audio_pos_s": 72.0}}
+{"t": 73.6870544780104, "kind": "turn", "payload": {"turn_id": "t14", "result": "COMPLETE", "latency_ms": 1711.7, "line_text": "Is this a single-family house or apartment building?", "line_form": "question", "addressed_field": "building_type", "faults": []}}
+{"t": 73.68784167400736, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-deflected"}}
+{"t": 73.68842001100711, "kind": "open_fields", "payload": ["building_type"]}
+{"t": 73.9243552400003, "kind": "clock", "payload": {"audio_pos_s": 72.5}}
+{"t": 74.31378466900787, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need"}}
+{"t": 74.43152609899698, "kind": "clock", "payload": {"audio_pos_s": 73.0}}
+{"t": 74.80955538000853, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because"}}
+{"t": 74.94001488000504, "kind": "clock", "payload": {"audio_pos_s": 73.5}}
+{"t": 75.36040114299976, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm"}}
+{"t": 75.44791860000987, "kind": "clock", "payload": {"audio_pos_s": 74.0}}
+{"t": 75.83560503899935, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my"}}
+{"t": 75.95441260300868, "kind": "clock", "payload": {"audio_pos_s": 74.5}}
+{"t": 76.26735101900704, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my son."}}
+{"t": 76.45986582500336, "kind": "clock", "payload": {"audio_pos_s": 75.0}}
+{"t": 76.7335843769979, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my son. OK,"}}
+{"t": 76.96737476500857, "kind": "clock", "payload": {"audio_pos_s": 75.5}}
+{"t": 77.2508925430011, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my son. OK, they are on"}}
+{"t": 77.47362325200811, "kind": "clock", "payload": {"audio_pos_s": 76.0}}
+{"t": 77.76204105600482, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my son. OK, they are on the way."}}
+{"t": 77.98078958599945, "kind": "clock", "payload": {"audio_pos_s": 76.5}}
+{"t": 78.26492526500078, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my son. OK, they are on the way. How many"}}
+{"t": 78.48700942200958, "kind": "clock", "payload": {"audio_pos_s": 77.0}}
+{"t": 78.68220697699871, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my son. OK, they are on the way. How many floors or"}}
+{"t": 78.99183206100133, "kind": "clock", "payload": {"audio_pos_s": 77.5}}
+{"t": 79.17069476901088, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hurry because I'm, I'm really worried about my son. OK, they are on the way. How many floors or stories are"}}
+{"t": 79.49818187599885, "kind": "clock", "payload": {"audio_pos_s": 78.0}}
+{"t": 79.75291556300363, "kind": "final", "payload": {"item_id": "745ca47a689b4be1894b827d1a457358", "lane": "ch_1", "speaker": "1", "text": "OK, but they need to hurry because I'm, I'm really worried about my son. OK, they are on the way. How many floors or stories are there?", "min_conf": 0.9166, "item_confidences": [0.9963, 0.9964, 0.9984, 0.9994, 0.997, 0.9989, 0.9963, 0.9911, 0.9953, 0.9992, 0.9998, 0.9998, 0.9999, 0.999, 0.9966, 0.9166, 0.9962, 0.9997, 0.9973, 0.9998, 0.9965, 0.9998, 0.9997, 0.9995, 0.9998, 0.9999, 0.9998], "attribution": "diarization-derived", "start_s": 71.566, "end_s": 77.546}}
+{"t": 80.00238146500487, "kind": "clock", "payload": {"audio_pos_s": 78.5}}
+{"t": 80.51146224100376, "kind": "clock", "payload": {"audio_pos_s": 79.0}}
+{"t": 80.75140897301026, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a"}}
+{"t": 81.02075496299949, "kind": "clock", "payload": {"audio_pos_s": 79.5}}
+{"t": 81.09455164300743, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single family"}}
+{"t": 81.48225757200271, "kind": "turn", "payload": {"turn_id": "t15", "result": "COMPLETE", "latency_ms": 1723.4, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 81.48290275700856, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-deflected"}}
+{"t": 81.48469330700755, "kind": "open_fields", "payload": ["building_type"]}
+{"t": 81.53115024500585, "kind": "clock", "payload": {"audio_pos_s": 80.0}}
+{"t": 81.60035187999893, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single family house with a de"}}
+{"t": 82.03530855300778, "kind": "clock", "payload": {"audio_pos_s": 80.5}}
+{"t": 82.1082765260071, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single family house with a detached garage"}}
+{"t": 82.54043344700767, "kind": "clock", "payload": {"audio_pos_s": 81.0}}
+{"t": 82.61613871400186, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single family house with a detached garage"}}
+{"t": 83.04588729400712, "kind": "clock", "payload": {"audio_pos_s": 81.5}}
+{"t": 83.12447450800391, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single family house with a detached garage. OK"}}
+{"t": 83.522817183999, "kind": "final", "payload": {"item_id": "7f0e1e7ca4b449528ccf0e72821044a7", "lane": "ch_1", "speaker": "1", "text": "It's just a single family house with a detached garage. OK.", "min_conf": 0.9863, "item_confidences": [0.9941, 0.9983, 0.9994, 0.9998, 0.9969, 0.9999, 0.9992, 0.999, 0.9998, 0.9999, 0.9863], "attribution": "diarization-derived", "start_s": 77.806, "end_s": 81.226}}
+{"t": 83.5515576480102, "kind": "clock", "payload": {"audio_pos_s": 82.0}}
+{"t": 84.05946814600611, "kind": "clock", "payload": {"audio_pos_s": 82.5}}
+{"t": 84.26777003800089, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And what"}}
+{"t": 84.56834722500935, "kind": "clock", "payload": {"audio_pos_s": 83.0}}
+{"t": 84.74539393300074, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And what type of"}}
+{"t": 85.07587873800367, "kind": "clock", "payload": {"audio_pos_s": 83.5}}
+{"t": 85.19538019099855, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And what type of building is"}}
+{"t": 85.58316945000843, "kind": "clock", "payload": {"audio_pos_s": 84.0}}
+{"t": 85.82838566800638, "kind": "turn", "payload": {"turn_id": "t16", "result": "COMPLETE", "latency_ms": 2304.9, "line_text": "Single family house with a detached garage, confirmed.", "line_form": "restatement", "addressed_field": "building_type", "faults": []}}
+{"t": 85.83067180500075, "kind": "candidate", "payload": {"candidate_id": "t16-c0", "turn_id": "t16", "field": "building_type", "classification": "writable", "value": "single family house with A detached garage", "readings": [], "conf": [0.9863], "cites": ["7f0e1e7ca4b449528ccf0e72821044a7"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 85.83179631500388, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 85.83300195500487, "kind": "open_fields", "payload": []}
+{"t": 86.04326714501076, "kind": "final", "payload": {"item_id": "694dfa6b25d24fac8c989d83746ee156", "lane": "ch_0", "speaker": "0", "text": "And what type of building is involved?", "min_conf": 0.7777, "item_confidences": [0.7777, 0.9995, 0.9999, 0.9998, 0.9998, 0.9993, 0.9999], "attribution": "diarization-derived", "start_s": 81.336, "end_s": 83.716}}
+{"t": 86.09080754700699, "kind": "clock", "payload": {"audio_pos_s": 84.5}}
+{"t": 86.59947812800237, "kind": "clock", "payload": {"audio_pos_s": 85.0}}
+{"t": 87.10647777401027, "kind": "clock", "payload": {"audio_pos_s": 85.5}}
+{"t": 87.20382027000596, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single"}}
+{"t": 87.6145651340048, "kind": "clock", "payload": {"audio_pos_s": 86.0}}
+{"t": 87.69167049400858, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single family"}}
+{"t": 87.76318873000855, "kind": "turn", "payload": {"turn_id": "t17", "result": "COMPLETE", "latency_ms": 1718.0, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 87.76367991999723, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 87.76426121000259, "kind": "open_fields", "payload": []}
+{"t": 88.12420030099747, "kind": "clock", "payload": {"audio_pos_s": 86.5}}
+{"t": 88.2052224729996, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "It's just a single family home"}}
+{"t": 88.62976136300131, "kind": "clock", "payload": {"audio_pos_s": 87.0}}
+{"t": 88.94125527099823, "kind": "final", "payload": {"item_id": "c6c5b3ce06e344d7aefaccfeccca347e", "lane": "ch_1", "speaker": "1", "text": "It's just a single family home. OK.", "min_conf": 0.9922, "item_confidences": [0.9922, 0.9978, 0.9988, 0.9997, 0.9972, 0.9994, 0.9968], "attribution": "diarization-derived", "start_s": 84.286, "end_s": 86.586}}
+{"t": 89.13758851200691, "kind": "clock", "payload": {"audio_pos_s": 87.5}}
+{"t": 89.64374370600854, "kind": "clock", "payload": {"audio_pos_s": 88.0}}
+{"t": 90.14949780300958, "kind": "clock", "payload": {"audio_pos_s": 88.5}}
+{"t": 90.64615535300982, "kind": "turn", "payload": {"turn_id": "t18", "result": "COMPLETE", "latency_ms": 1703.6, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 90.64690008400066, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 90.64734807000787, "kind": "open_fields", "payload": []}
+{"t": 90.65773095400073, "kind": "clock", "payload": {"audio_pos_s": 89.0}}
+{"t": 90.85112162100268, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And like I"}}
+{"t": 91.16501890700602, "kind": "clock", "payload": {"audio_pos_s": 89.5}}
+{"t": 91.3448573909991, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And like I said, they are"}}
+{"t": 91.67197877900617, "kind": "clock", "payload": {"audio_pos_s": 90.0}}
+{"t": 91.85338258500269, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "And like I said, they are on the way"}}
+{"t": 92.17929832800291, "kind": "clock", "payload": {"audio_pos_s": 90.5}}
+{"t": 92.68426665700099, "kind": "clock", "payload": {"audio_pos_s": 91.0}}
+{"t": 92.68827485499787, "kind": "final", "payload": {"item_id": "2a4a86c11a9e44debd08dba59b32b060", "lane": "ch_0", "speaker": "0", "text": "And like I said, they are on the way, OK.", "min_conf": 0.6312, "item_confidences": [0.6312, 0.9978, 0.9978, 0.9981, 0.9994, 0.9997, 0.9994, 0.9975, 0.9995, 0.999], "attribution": "diarization-derived", "start_s": 87.906, "end_s": 90.266}}
+{"t": 93.19704198600084, "kind": "clock", "payload": {"audio_pos_s": 91.5}}
+{"t": 93.48731626699737, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they"}}
+{"t": 93.7039777040045, "kind": "clock", "payload": {"audio_pos_s": 92.0}}
+{"t": 93.98848043000908, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, but they need to hur"}}
+{"t": 94.21076075600286, "kind": "clock", "payload": {"audio_pos_s": 92.5}}
+{"t": 94.3871748070087, "kind": "turn", "payload": {"turn_id": "t19", "result": "COMPLETE", "latency_ms": 1695.8, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 94.38798351300647, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 94.3885640840017, "kind": "open_fields", "payload": []}
+{"t": 94.48787011000968, "kind": "final", "payload": {"item_id": "536b2016f8b6476bb7176fe251c4d2f8", "lane": "ch_1", "speaker": "1", "text": "OK, but they need to hurry", "min_conf": 0.9963, "item_confidences": [0.9967, 0.9966, 0.9993, 0.9995, 0.9963, 0.9992], "attribution": "diarization-derived", "start_s": 90.446, "end_s": 92.106}}
+{"t": 94.71879034300218, "kind": "clock", "payload": {"audio_pos_s": 93.0}}
+{"t": 95.2116541830037, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I know,"}}
+{"t": 95.22747088200413, "kind": "clock", "payload": {"audio_pos_s": 93.5}}
+{"t": 95.54698060100782, "kind": "final", "payload": {"item_id": "c7b4a83d84fa4cc28f9fa45d4dbe0752", "lane": "ch_0", "speaker": "0", "text": "I know, I know", "min_conf": 0.9981, "item_confidences": [0.9986, 0.9981, 0.9989, 0.999], "attribution": "diarization-derived", "start_s": 92.136, "end_s": 93.246}}
+{"t": 95.73312544501096, "kind": "clock", "payload": {"audio_pos_s": 94.0}}
+{"t": 96.15799426099693, "kind": "turn", "payload": {"turn_id": "t20", "result": "COMPLETE", "latency_ms": 1669.2, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 96.15908960399975, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 96.15957066899864, "kind": "open_fields", "payload": []}
+{"t": 96.24082776800788, "kind": "clock", "payload": {"audio_pos_s": 94.5}}
+{"t": 96.74826514899905, "kind": "clock", "payload": {"audio_pos_s": 95.0}}
+{"t": 97.25224507800885, "kind": "clock", "payload": {"audio_pos_s": 95.5}}
+{"t": 97.75794128500274, "kind": "clock", "payload": {"audio_pos_s": 96.0}}
+{"t": 97.82970961800311, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple"}}
+{"t": 98.26346474200545, "kind": "clock", "payload": {"audio_pos_s": 96.5}}
+{"t": 98.39272632000211, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions"}}
+{"t": 98.77050497700111, "kind": "clock", "payload": {"audio_pos_s": 97.0}}
+{"t": 98.84589455901005, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here,"}}
+{"t": 99.27594243599742, "kind": "clock", "payload": {"audio_pos_s": 97.5}}
+{"t": 99.34869056000025, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire"}}
+{"t": 99.76832356200612, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department"}}
+{"t": 99.78347745300562, "kind": "clock", "payload": {"audio_pos_s": 98.0}}
+{"t": 100.27162174000114, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department is being"}}
+{"t": 100.29178748199774, "kind": "clock", "payload": {"audio_pos_s": 98.5}}
+{"t": 100.76644386100816, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department is being sent"}}
+{"t": 100.7958837000042, "kind": "clock", "payload": {"audio_pos_s": 99.0}}
+{"t": 101.28258685200126, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department is being sent. Stay on"}}
+{"t": 101.30082262400538, "kind": "clock", "payload": {"audio_pos_s": 99.5}}
+{"t": 101.77657751800143, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department is being sent. Stay on the line. I need"}}
+{"t": 101.80652774400369, "kind": "clock", "payload": {"audio_pos_s": 100.0}}
+{"t": 102.18905353700393, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department is being sent. Stay on the line. I need to gather"}}
+{"t": 102.31266131201119, "kind": "clock", "payload": {"audio_pos_s": 100.5}}
+{"t": 102.71958900800382, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department is being sent. Stay on the line. I need to gather some more"}}
+{"t": 102.81827297700511, "kind": "clock", "payload": {"audio_pos_s": 101.0}}
+{"t": 103.24890373200469, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "just a couple more questions here, OK? The fire department is being sent. Stay on the line. I need to gather some more information"}}
+{"t": 103.3255781110056, "kind": "clock", "payload": {"audio_pos_s": 101.5}}
+{"t": 103.61614176300645, "kind": "final", "payload": {"item_id": "4a70577a7f1144d8b8e8cdb0d180418d", "lane": "ch_0", "speaker": "0", "text": "just a couple more questions here, OK? The fire department is being sent. Stay on the line. I need to gather some more information", "min_conf": 0.7868, "item_confidences": [0.9124, 0.9992, 0.9998, 0.9998, 0.9996, 0.9998, 0.9977, 0.8983, 0.9979, 0.9983, 0.9998, 0.9995, 0.9975, 0.7868, 0.9977, 0.9991, 0.9996, 0.9986, 0.9981, 0.9977, 0.9919, 0.9989, 0.9999, 1.0], "attribution": "diarization-derived", "start_s": 94.766, "end_s": 101.146}}
+{"t": 103.831590116999, "kind": "clock", "payload": {"audio_pos_s": 102.0}}
+{"t": 104.33589119100361, "kind": "clock", "payload": {"audio_pos_s": 102.5}}
+{"t": 104.84517522100941, "kind": "clock", "payload": {"audio_pos_s": 103.0}}
+{"t": 104.9947793110041, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do"}}
+{"t": 105.27560790200369, "kind": "turn", "payload": {"turn_id": "t22", "result": "COMPLETE", "latency_ms": 1658.7, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 105.27622005699959, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 105.28104054700816, "kind": "open_fields", "payload": []}
+{"t": 105.35048522200668, "kind": "clock", "payload": {"audio_pos_s": 103.5}}
+{"t": 105.426874554003, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do not try to"}}
+{"t": 105.85944635899796, "kind": "clock", "payload": {"audio_pos_s": 104.0}}
+{"t": 105.8761136969988, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do not try to put the fire"}}
+{"t": 106.33992213800957, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do not try to put the fire out"}}
+{"t": 106.36581997900794, "kind": "clock", "payload": {"audio_pos_s": 104.5}}
+{"t": 106.85869942800491, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do not try to put the fire out. Do not car"}}
+{"t": 106.87080399499973, "kind": "clock", "payload": {"audio_pos_s": 105.0}}
+{"t": 107.3607971730089, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do not try to put the fire out. Do not carry out"}}
+{"t": 107.37831469900266, "kind": "clock", "payload": {"audio_pos_s": 105.5}}
+{"t": 107.85454461500922, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do not try to put the fire out. Do not carry out anything that is"}}
+{"t": 107.88411038600316, "kind": "clock", "payload": {"audio_pos_s": 106.0}}
+{"t": 108.27690584800439, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Do not try to put the fire out. Do not carry out anything that is on"}}
+{"t": 108.39450172100624, "kind": "clock", "payload": {"audio_pos_s": 106.5}}
+{"t": 108.90066524800204, "kind": "clock", "payload": {"audio_pos_s": 107.0}}
+{"t": 108.98986783099826, "kind": "final", "payload": {"item_id": "2fad64a44d824255bd0f2626deea9ed3", "lane": "ch_0", "speaker": "0", "text": "Do not try to put the fire out. Do not carry out anything that is on fire.", "min_conf": 0.8468, "item_confidences": [0.8468, 0.9999, 0.9999, 0.9999, 0.9999, 0.9999, 0.9999, 0.9999, 0.996, 0.9996, 0.9999, 0.9998, 0.9998, 0.9998, 0.9997, 0.9999, 0.9999], "attribution": "diarization-derived", "start_s": 101.736, "end_s": 106.366}}
+{"t": 109.41323555800773, "kind": "clock", "payload": {"audio_pos_s": 107.5}}
+{"t": 109.91962015700119, "kind": "clock", "payload": {"audio_pos_s": 108.0}}
+{"t": 110.4269226280012, "kind": "clock", "payload": {"audio_pos_s": 108.5}}
+{"t": 110.72460980700271, "kind": "turn", "payload": {"turn_id": "t23", "result": "COMPLETE", "latency_ms": 1733.9, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 110.72518567201041, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 110.72559701900173, "kind": "open_fields", "payload": []}
+{"t": 110.93362629199692, "kind": "clock", "payload": {"audio_pos_s": 109.0}}
+{"t": 111.3466236719978, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "and"}}
+{"t": 111.44352758600144, "kind": "clock", "payload": {"audio_pos_s": 109.5}}
+{"t": 111.82313539100869, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "and I need"}}
+{"t": 111.95228701700398, "kind": "clock", "payload": {"audio_pos_s": 110.0}}
+{"t": 112.32981006200134, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "and I need to confirm"}}
+{"t": 112.45913228800055, "kind": "clock", "payload": {"audio_pos_s": 110.5}}
+{"t": 112.7467783250031, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "and I need to confirm, are you out"}}
+{"t": 112.96384360900265, "kind": "clock", "payload": {"audio_pos_s": 111.0}}
+{"t": 113.24419648500043, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "and I need to confirm, are you out of the building"}}
+{"t": 113.46994294700562, "kind": "clock", "payload": {"audio_pos_s": 111.5}}
+{"t": 113.62993542100594, "kind": "final", "payload": {"item_id": "c0314a6dc1984e6f8c22da970045a204", "lane": "ch_0", "speaker": "0", "text": "and I need to confirm, are you out of the building?", "min_conf": 0.9963, "item_confidences": [0.9966, 0.9994, 0.9999, 0.9998, 0.9999, 0.9963, 0.9998, 0.9999, 0.9999, 0.9999, 1.0], "attribution": "diarization-derived", "start_s": 108.066, "end_s": 111.086}}
+{"t": 113.9749911090039, "kind": "clock", "payload": {"audio_pos_s": 112.0}}
+{"t": 114.48006657900987, "kind": "clock", "payload": {"audio_pos_s": 112.5}}
+{"t": 114.7917195129994, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, I'm s"}}
+{"t": 114.98593319200154, "kind": "clock", "payload": {"audio_pos_s": 113.0}}
+{"t": 115.25946186600777, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, I'm standing out in the"}}
+{"t": 115.31014136401063, "kind": "turn", "payload": {"turn_id": "t24", "result": "COMPLETE", "latency_ms": 1678.9, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 115.31058848000248, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 115.31122965300165, "kind": "open_fields", "payload": []}
+{"t": 115.49161456699949, "kind": "clock", "payload": {"audio_pos_s": 113.5}}
+{"t": 115.76184493600158, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, I'm standing out in the driveway"}}
+{"t": 115.99759867200919, "kind": "clock", "payload": {"audio_pos_s": 114.0}}
+{"t": 116.26967767901078, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Yeah, I'm standing out in the driveway. OK"}}
+{"t": 116.5093916879996, "kind": "clock", "payload": {"audio_pos_s": 114.5}}
+{"t": 116.76411128000473, "kind": "final", "payload": {"item_id": "c96a3a90d1cd400387d27ab49b3bc692", "lane": "ch_1", "speaker": "1", "text": "Yeah, I'm standing out in the driveway. OK", "min_conf": 0.9759, "item_confidences": [0.9929, 0.9901, 0.9852, 0.9963, 0.9759, 0.997, 0.9938, 0.9965], "attribution": "diarization-derived", "start_s": 111.506, "end_s": 113.956}}
+{"t": 117.01873161100957, "kind": "clock", "payload": {"audio_pos_s": 115.0}}
+{"t": 117.52439364000747, "kind": "clock", "payload": {"audio_pos_s": 115.5}}
+{"t": 118.02934016300424, "kind": "clock", "payload": {"audio_pos_s": 116.0}}
+{"t": 118.3704644840036, "kind": "turn", "payload": {"turn_id": "t25", "result": "COMPLETE", "latency_ms": 1605.2, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 118.37127124700055, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 118.37200509700051, "kind": "open_fields", "payload": []}
+{"t": 118.53507423000701, "kind": "clock", "payload": {"audio_pos_s": 116.5}}
+{"t": 119.04425419100153, "kind": "clock", "payload": {"audio_pos_s": 117.0}}
+{"t": 119.55123057600576, "kind": "clock", "payload": {"audio_pos_s": 117.5}}
+{"t": 120.06295376100752, "kind": "clock", "payload": {"audio_pos_s": 118.0}}
+{"t": 120.56922157900408, "kind": "clock", "payload": {"audio_pos_s": 118.5}}
+{"t": 120.76027922800859, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm"}}
+{"t": 121.0755232310039, "kind": "clock", "payload": {"audio_pos_s": 119.0}}
+{"t": 121.24420644300699, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm just getting"}}
+{"t": 121.58222613100952, "kind": "clock", "payload": {"audio_pos_s": 119.5}}
+{"t": 121.66332605401112, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm just getting information here"}}
+{"t": 122.08683598099742, "kind": "clock", "payload": {"audio_pos_s": 120.0}}
+{"t": 122.18025953200413, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm just getting information here to tell our"}}
+{"t": 122.59338440399733, "kind": "clock", "payload": {"audio_pos_s": 120.5}}
+{"t": 122.6843229530059, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm just getting information here to tell our responders"}}
+{"t": 123.10042440000689, "kind": "clock", "payload": {"audio_pos_s": 121.0}}
+{"t": 123.1828913000063, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm just getting information here to tell our responders about where your"}}
+{"t": 123.60740589600755, "kind": "clock", "payload": {"audio_pos_s": 121.5}}
+{"t": 123.68708306900226, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm just getting information here to tell our responders about where your son might"}}
+{"t": 124.11145022101118, "kind": "clock", "payload": {"audio_pos_s": 122.0}}
+{"t": 124.13872272400477, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Again, I'm just getting information here to tell our responders about where your son might be, OK"}}
+{"t": 124.61674975299684, "kind": "clock", "payload": {"audio_pos_s": 122.5}}
+{"t": 124.62188735199743, "kind": "final", "payload": {"item_id": "6ed341f6e4d04bffa9e292e1c195a498", "lane": "ch_0", "speaker": "0", "text": "Again, I'm just getting information here to tell our responders about where your son might be, OK?", "min_conf": 0.1461, "item_confidences": [0.1461, 0.9935, 0.9995, 0.9993, 0.9999, 0.9997, 0.9998, 0.9999, 0.9996, 0.9994, 0.9999, 0.9999, 0.9997, 0.9962, 0.9992, 0.9998, 0.9984], "attribution": "diarization-derived", "start_s": 117.326, "end_s": 121.706}}
+{"t": 125.13216340400686, "kind": "clock", "payload": {"audio_pos_s": 123.0}}
+{"t": 125.3669585900061, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK"}}
+{"t": 125.64208560000407, "kind": "clock", "payload": {"audio_pos_s": 123.5}}
+{"t": 125.84674727500533, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Jane"}}
+{"t": 126.15135951800039, "kind": "clock", "payload": {"audio_pos_s": 124.0}}
+{"t": 126.28084318400943, "kind": "turn", "payload": {"turn_id": "t26", "result": "COMPLETE", "latency_ms": 1658.0, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 126.28137269400759, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 126.28174471099919, "kind": "open_fields", "payload": []}
+{"t": 126.32968613500998, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please"}}
+{"t": 126.66027212500921, "kind": "clock", "payload": {"audio_pos_s": 124.5}}
+{"t": 126.8334825750062, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the"}}
+{"t": 127.16556541700265, "kind": "clock", "payload": {"audio_pos_s": 125.0}}
+{"t": 127.34283490900998, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first ar"}}
+{"t": 127.67155880499922, "kind": "clock", "payload": {"audio_pos_s": 125.5}}
+{"t": 127.75605599700066, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first arriving emer"}}
+{"t": 128.17894932400668, "kind": "clock", "payload": {"audio_pos_s": 126.0}}
+{"t": 128.26542842100025, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first arriving emergency"}}
+{"t": 128.68612432399823, "kind": "clock", "payload": {"audio_pos_s": 126.5}}
+{"t": 128.77037375600776, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first arriving emergency vehicle"}}
+{"t": 129.19790896800987, "kind": "clock", "payload": {"audio_pos_s": 127.0}}
+{"t": 129.281688862, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first arriving emergency vehicle and inform"}}
+{"t": 129.70549381000455, "kind": "clock", "payload": {"audio_pos_s": 127.5}}
+{"t": 129.77857157800463, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first arriving emergency vehicle and inform them if any"}}
+{"t": 130.19041289899906, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first arriving emergency vehicle and inform them if any"}}
+{"t": 130.21342841201113, "kind": "clock", "payload": {"audio_pos_s": 128.0}}
+{"t": 130.71840395200707, "kind": "clock", "payload": {"audio_pos_s": 128.5}}
+{"t": 130.73043938699993, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Janet, please meet with the first arriving emergency vehicle and inform them if any people or"}}
+{"t": 131.2168374640023, "kind": "final", "payload": {"item_id": "add49cc09b3249fdb87cfd1044569739", "lane": "ch_1", "speaker": "2", "text": "Janet, please meet with the first arriving emergency vehicle and inform them if any people or", "min_conf": 0.9935, "item_confidences": [0.9935, 0.9973, 0.9999, 0.9999, 0.9991, 0.9994, 0.9989, 0.9984, 0.9999, 0.9996, 0.9996, 0.9992, 0.9973, 0.9978, 0.9981, 0.9965], "attribution": "diarization-derived", "start_s": 121.886, "end_s": 128.186}}
+{"t": 131.2246833340032, "kind": "clock", "payload": {"audio_pos_s": 129.0}}
+{"t": 131.736776981008, "kind": "clock", "payload": {"audio_pos_s": 129.5}}
+{"t": 132.24697915100842, "kind": "clock", "payload": {"audio_pos_s": 130.0}}
+{"t": 132.75557663300424, "kind": "clock", "payload": {"audio_pos_s": 130.5}}
+{"t": 132.85870302100375, "kind": "turn", "payload": {"turn_id": "t27", "result": "COMPLETE", "latency_ms": 1641.2, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 132.859311238004, "kind": "state", "payload": {"street_number": "asked-and-answered", "street_name": "asked-and-answered", "city": "asked-and-answered", "callback_phone": "asked-and-answered", "caller_name": "asked-and-answered", "occupants_inside": "asked-and-answered", "building_type": "asked-and-answered"}}
+{"t": 132.85988503000408, "kind": "open_fields", "payload": []}
+{"t": 133.2622522180027, "kind": "clock", "payload": {"audio_pos_s": 131.0}}
+{"t": 133.76899304000835, "kind": "clock", "payload": {"audio_pos_s": 131.5}}
+{"t": 134.2760601320042, "kind": "clock", "payload": {"audio_pos_s": 132.0}}
+{"t": 134.7819889710081, "kind": "clock", "payload": {"audio_pos_s": 132.5}}
+{"t": 135.28803488300764, "kind": "clock", "payload": {"audio_pos_s": 133.0}}
+{"t": 135.7943562510045, "kind": "clock", "payload": {"audio_pos_s": 133.5}}
+{"t": 136.50537909800187, "kind": "end", "payload": {"finals": 27, "turns": 26, "candidates": 10, "confirms": 0, "error": null}}

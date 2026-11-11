@@ -1,0 +1,382 @@
+{
+ "clip": "real_call_01.mp3",
+ "duration_s": 228.7,
+ "model": "faster-whisper small.en int8",
+ "segments": [
+  {
+   "start": 3.6,
+   "end": 8.6,
+   "text": "Westcom 911, what's the address of the emergency?"
+  },
+  {
+   "start": 8.6,
+   "end": 11.6,
+   "text": "Oh, God, I don't know the address."
+  },
+  {
+   "start": 11.6,
+   "end": 14.6,
+   "text": "It's 8505 Harbock Boulevard."
+  },
+  {
+   "start": 14.6,
+   "end": 17.6,
+   "text": "Okay, okay. Are you at the public library there?"
+  },
+  {
+   "start": 17.6,
+   "end": 19.6,
+   "text": "Yeah, I'm at the Harbock Center."
+  },
+  {
+   "start": 19.6,
+   "end": 21.6,
+   "text": "Okay, tell me exactly what happened."
+  },
+  {
+   "start": 21.6,
+   "end": 24.6,
+   "text": "This guy, he's on the ground. He's not breathing."
+  },
+  {
+   "start": 24.6,
+   "end": 27.6,
+   "text": "Okay, you saw him go down?"
+  },
+  {
+   "start": 27.6,
+   "end": 30.6,
+   "text": "I don't know. He was just on the ground not breathing when I walked in."
+  },
+  {
+   "start": 30.6,
+   "end": 34.6,
+   "text": "Okay, I have help coming. Tell me the phone number you're calling me off of."
+  },
+  {
+   "start": 34.6,
+   "end": 39.6,
+   "text": "It's 515-780-5613."
+  },
+  {
+   "start": 39.6,
+   "end": 42.6,
+   "text": "Okay, I have help coming. What is your name?"
+  },
+  {
+   "start": 42.6,
+   "end": 44.6,
+   "text": "My name is Logan."
+  },
+  {
+   "start": 44.6,
+   "end": 50.6,
+   "text": "Okay, Logan. Like I said, I'm going to give you some instructions, but there's help on the way. Are you right by them now?"
+  },
+  {
+   "start": 50.6,
+   "end": 52.6,
+   "text": "Yes, yes, I am."
+  },
+  {
+   "start": 52.6,
+   "end": 57.6,
+   "text": "Okay, if there's a defibrillator available, send someone to get it now and tell me when you have it."
+  },
+  {
+   "start": 57.6,
+   "end": 59.6,
+   "text": "Okay, I'm going to go get it."
+  },
+  {
+   "start": 60.6,
+   "end": 64.03,
+   "text": "Okay."
+  },
+  {
+   "start": 64.03,
+   "end": 66.03,
+   "text": "Okay, I have the AED."
+  },
+  {
+   "start": 66.03,
+   "end": 69.03,
+   "text": "Okay, I need to know about how old the patient is."
+  },
+  {
+   "start": 69.03,
+   "end": 71.03,
+   "text": "I don't know, 60."
+  },
+  {
+   "start": 71.03,
+   "end": 73.03,
+   "text": "Okay, are you right by him now?"
+  },
+  {
+   "start": 73.03,
+   "end": 75.03,
+   "text": "Yeah, yeah, I'm back by him."
+  },
+  {
+   "start": 75.03,
+   "end": 79.03,
+   "text": "Okay, put your phone on speaker so your hands are free to help him."
+  },
+  {
+   "start": 79.03,
+   "end": 80.03,
+   "text": "Okay."
+  },
+  {
+   "start": 80.03,
+   "end": 87.03,
+   "text": "Now, listen carefully. Lay him on his back on the floor and remove anything from under his head."
+  },
+  {
+   "start": 87.03,
+   "end": 90.03,
+   "text": "Okay, okay."
+  },
+  {
+   "start": 90.03,
+   "end": 93.03,
+   "text": "And you said you have the defibrillator there right now?"
+  },
+  {
+   "start": 93.03,
+   "end": 94.03,
+   "text": "Yeah, it's next to me."
+  },
+  {
+   "start": 94.03,
+   "end": 99.03,
+   "text": "Okay, okay. Put the defibrillator on the floor next to his head on the side closest to you."
+  },
+  {
+   "start": 99.03,
+   "end": 104.03,
+   "text": "Lay them flat on their back on the floor and remove anything from under his head, okay?"
+  },
+  {
+   "start": 104.03,
+   "end": 105.03,
+   "text": "Okay."
+  },
+  {
+   "start": 105.03,
+   "end": 111.03,
+   "text": "Now, undo or remove any clothing from their chest. If their chest is wet, dry it off."
+  },
+  {
+   "start": 111.03,
+   "end": 113.03,
+   "text": "Is the chest there now?"
+  },
+  {
+   "start": 113.03,
+   "end": 115.03,
+   "text": "Yeah, yeah, it is."
+  },
+  {
+   "start": 115.03,
+   "end": 122.03,
+   "text": "Okay, now open the lid, if necessary, and press the on button if there is one."
+  },
+  {
+   "start": 122.03,
+   "end": 123.03,
+   "text": "Okay, it's on."
+  },
+  {
+   "start": 123.03,
+   "end": 124.03,
+   "text": "Okay."
+  },
+  {
+   "start": 124.03,
+   "end": 129.03,
+   "text": "Now, find the pads, and if necessary, plug them into the machine."
+  },
+  {
+   "start": 129.03,
+   "end": 131.03,
+   "text": "Okay, okay, okay, I think they're plugged in."
+  },
+  {
+   "start": 131.03,
+   "end": 132.03,
+   "text": "Okay."
+  },
+  {
+   "start": 132.03,
+   "end": 138.03,
+   "text": "Open the packet of pads, peel off the backing, and apply the pads to their bare chest as shown."
+  },
+  {
+   "start": 138.03,
+   "end": 140.03,
+   "text": "And tell me when you've placed them."
+  },
+  {
+   "start": 140.03,
+   "end": 144.08,
+   "text": "Okay, okay, they're on him."
+  },
+  {
+   "start": 144.08,
+   "end": 146.08,
+   "text": "Okay, the machine will tell you what to do."
+  },
+  {
+   "start": 146.08,
+   "end": 151.08,
+   "text": "Follow its instructions and tell me what you're doing so I know how it's going."
+  },
+  {
+   "start": 151.08,
+   "end": 154.08,
+   "text": "It's saying no shocking vibes."
+  },
+  {
+   "start": 154.08,
+   "end": 156.08,
+   "text": "Okay, here's what we're going to do."
+  },
+  {
+   "start": 156.08,
+   "end": 160.08,
+   "text": "I'm going to give you, listen carefully, I'm going to tell you how to do chest compressions."
+  },
+  {
+   "start": 160.08,
+   "end": 164.08,
+   "text": "I want you to place the heel of your hand on the breastbone in the center of the chest,"
+  },
+  {
+   "start": 164.08,
+   "end": 168.08,
+   "text": "right between the nipples, and put your other hand on top of that hand."
+  },
+  {
+   "start": 168.08,
+   "end": 169.08,
+   "text": "Okay."
+  },
+  {
+   "start": 169.08,
+   "end": 173.08,
+   "text": "Pump the chest hard and fast at least twice per second and two inches deep."
+  },
+  {
+   "start": 173.08,
+   "end": 176.08,
+   "text": "You're going to let the chest come all the way up between pumps,"
+  },
+  {
+   "start": 176.08,
+   "end": 179.08,
+   "text": "and we're going to do this until help can take over."
+  },
+  {
+   "start": 179.08,
+   "end": 181.08,
+   "text": "Count out loud so I can count with you, okay?"
+  },
+  {
+   "start": 181.08,
+   "end": 182.08,
+   "text": "Okay."
+  },
+  {
+   "start": 182.08,
+   "end": 185.08,
+   "text": "One, two, three, four."
+  },
+  {
+   "start": 185.08,
+   "end": 188.08,
+   "text": "One, two, three, four."
+  },
+  {
+   "start": 188.08,
+   "end": 190.08,
+   "text": "One, two, three, four."
+  },
+  {
+   "start": 190.08,
+   "end": 193.08,
+   "text": "One, two, three, four."
+  },
+  {
+   "start": 193.08,
+   "end": 195.08,
+   "text": "One, two, three, four."
+  },
+  {
+   "start": 195.08,
+   "end": 198.08,
+   "text": "One, two, three, four."
+  },
+  {
+   "start": 198.08,
+   "end": 199.08,
+   "text": "You're doing a good job."
+  },
+  {
+   "start": 199.08,
+   "end": 201.08,
+   "text": "They're almost there, okay?"
+  },
+  {
+   "start": 201.08,
+   "end": 202.08,
+   "text": "Keep going."
+  },
+  {
+   "start": 202.08,
+   "end": 205.08,
+   "text": "One, two, three, four."
+  },
+  {
+   "start": 205.08,
+   "end": 207.08,
+   "text": "Do you hear them?"
+  },
+  {
+   "start": 207.08,
+   "end": 209.08,
+   "text": "Yeah, I can hear them."
+  },
+  {
+   "start": 209.08,
+   "end": 210.08,
+   "text": "Okay, they're going to be there soon."
+  },
+  {
+   "start": 210.08,
+   "end": 211.08,
+   "text": "Keep going."
+  },
+  {
+   "start": 211.08,
+   "end": 212.08,
+   "text": "You can do it."
+  },
+  {
+   "start": 212.08,
+   "end": 215.08,
+   "text": "Okay, they're here."
+  },
+  {
+   "start": 215.08,
+   "end": 216.08,
+   "text": "Okay, you did a good job."
+  },
+  {
+   "start": 216.08,
+   "end": 218.08,
+   "text": "I'll let you go and they'll help you."
+  }
+ ]
+}

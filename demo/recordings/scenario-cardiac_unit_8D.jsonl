@@ -1,0 +1,270 @@
+{"t": 2.586995833553374e-06, "kind": "start", "payload": {"clip": "demo/recordings/scenario-cardiac_unit_8D.wav", "provenance": "SYNTHETIC", "layout": "stereo", "incident_type": "medical", "catalog": {"incident_type": "medical", "fields": [{"field_id": "street_name", "display_name": "Building", "dispatch_priority": 1, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "unit", "display_name": "Unit", "dispatch_priority": 2, "alphanumeric_bearing": true, "normalization_profile": "default"}, {"field_id": "nature", "display_name": "Nature", "dispatch_priority": 3, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "patient_age", "display_name": "Patient age", "dispatch_priority": 4, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "breathing", "display_name": "Breathing", "dispatch_priority": 5, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "medical_history", "display_name": "History", "dispatch_priority": 6, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "patient_location", "display_name": "Patient location", "dispatch_priority": 7, "alphanumeric_bearing": false, "normalization_profile": "default"}]}, "config": {"veto_threshold": 0.7, "alphanumeric_bearing": ["unit"]}, "region": "us-east-1", "session_epoch": "2026-09-16T17:13:22.832431+00:00", "headless": true, "autopilot": false}}
+{"t": 1.0719091639912222, "kind": "clock", "payload": {"audio_pos_s": 0.5}}
+{"t": 1.3256832289916929, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "91"}}
+{"t": 1.5866644349880517, "kind": "clock", "payload": {"audio_pos_s": 1.0}}
+{"t": 1.8381727949890774, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911"}}
+{"t": 2.0959414089884376, "kind": "clock", "payload": {"audio_pos_s": 1.5}}
+{"t": 2.3733892460004427, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911. Do you need"}}
+{"t": 2.60276300899568, "kind": "clock", "payload": {"audio_pos_s": 2.0}}
+{"t": 2.834447534987703, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911. Do you need police"}}
+{"t": 3.110587087998283, "kind": "clock", "payload": {"audio_pos_s": 2.5}}
+{"t": 3.283420997991925, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911. Do you need police, fire"}}
+{"t": 3.616761167999357, "kind": "clock", "payload": {"audio_pos_s": 3.0}}
+{"t": 3.80505158098822, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911. Do you need police, fire"}}
+{"t": 4.1305257019994315, "kind": "clock", "payload": {"audio_pos_s": 3.5}}
+{"t": 4.30447994399583, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, do you need police, fire, or medical"}}
+{"t": 4.63867568099522, "kind": "clock", "payload": {"audio_pos_s": 4.0}}
+{"t": 4.819797881995328, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, do you need police, fire, or medical"}}
+{"t": 4.895960912996088, "kind": "final", "payload": {"item_id": "9d011398fc654bf5998f7c16f6751c91", "lane": "ch_0", "speaker": null, "text": "911, do you need police, fire, or medical?", "min_conf": 0.9402, "item_confidences": [0.9987, 0.9402, 1.0, 1.0, 1.0, 0.9999, 1.0, 1.0], "attribution": "channel-id", "start_s": 0.002, "end_s": 3.947}}
+{"t": 5.149729142998694, "kind": "clock", "payload": {"audio_pos_s": 4.5}}
+{"t": 5.514299236994702, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband"}}
+{"t": 5.657339981989935, "kind": "clock", "payload": {"audio_pos_s": 5.0}}
+{"t": 5.979512582998723, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just"}}
+{"t": 6.166035528993234, "kind": "clock", "payload": {"audio_pos_s": 5.5}}
+{"t": 6.312248906993773, "kind": "turn", "payload": {"turn_id": "t1", "result": "COMPLETE", "latency_ms": 1415.2, "line_text": "Do you need police, fire, or medical?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 6.3133853179897415, "kind": "state", "payload": {"street_name": "never-asked", "unit": "never-asked", "nature": "never-asked", "patient_age": "never-asked", "breathing": "never-asked", "medical_history": "never-asked", "patient_location": "never-asked"}}
+{"t": 6.314404222997837, "kind": "open_fields", "payload": ["street_name", "unit", "nature", "patient_age", "breathing", "medical_history", "patient_location"]}
+{"t": 6.470433631999185, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed"}}
+{"t": 6.680005308997352, "kind": "clock", "payload": {"audio_pos_s": 6.0}}
+{"t": 6.94292568200035, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He is"}}
+{"t": 7.190682835993357, "kind": "clock", "payload": {"audio_pos_s": 6.5}}
+{"t": 7.519467250996968, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He's barely"}}
+{"t": 7.708920696997666, "kind": "clock", "payload": {"audio_pos_s": 7.0}}
+{"t": 7.929985032998957, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He's barely breathing"}}
+{"t": 8.219087509991368, "kind": "clock", "payload": {"audio_pos_s": 7.5}}
+{"t": 8.43618928999058, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He's barely breathing. Please"}}
+{"t": 8.727337084987084, "kind": "clock", "payload": {"audio_pos_s": 8.0}}
+{"t": 8.982245668987161, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He's barely breathing. Please send an"}}
+{"t": 9.23713561698969, "kind": "clock", "payload": {"audio_pos_s": 8.5}}
+{"t": 9.43564163299743, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He's barely breathing. Please send an ambul"}}
+{"t": 9.744931989989709, "kind": "clock", "payload": {"audio_pos_s": 9.0}}
+{"t": 9.906285078992369, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He's barely breathing. Please send an ambulance"}}
+{"t": 10.25336126399634, "kind": "clock", "payload": {"audio_pos_s": 9.5}}
+{"t": 10.31490453198785, "kind": "final", "payload": {"item_id": "266bd970826943dc9cda1a283dc7a43a", "lane": "ch_1", "speaker": null, "text": "My husband just collapsed. He's barely breathing. Please send an ambulance.", "min_conf": 0.8303, "item_confidences": [0.9997, 1.0, 1.0, 0.9999, 0.8303, 0.9999, 1.0, 0.9996, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 4.047, "end_s": 9.307}}
+{"t": 10.765164453987381, "kind": "clock", "payload": {"audio_pos_s": 10.0}}
+{"t": 10.909812835991033, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Paramedics"}}
+{"t": 11.275575711988495, "kind": "clock", "payload": {"audio_pos_s": 10.5}}
+{"t": 11.439199973989162, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Paramedics are being"}}
+{"t": 11.782580538987531, "kind": "clock", "payload": {"audio_pos_s": 11.0}}
+{"t": 11.83241176098818, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Paramedics are being dispatched"}}
+{"t": 12.17430649799644, "kind": "turn", "payload": {"turn_id": "t2", "result": "COMPLETE", "latency_ms": 1857.3, "line_text": "What is your street address?", "line_form": "question", "addressed_field": "street_name", "faults": []}}
+{"t": 12.175117417995352, "kind": "candidate", "payload": {"candidate_id": "t2-c0", "turn_id": "t2", "field": "nature", "classification": "writable", "value": "husband collapsed barely breathing", "readings": [], "conf": [0.8303], "cites": ["266bd970826943dc9cda1a283dc7a43a"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 12.17564499299624, "kind": "candidate", "payload": {"candidate_id": "t2-c1", "turn_id": "t2", "field": "breathing", "classification": "writable", "value": "barely breathing", "readings": [], "conf": [0.8303], "cites": ["266bd970826943dc9cda1a283dc7a43a"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 12.176206459000241, "kind": "state", "payload": {"street_name": "never-asked", "unit": "never-asked", "nature": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "medical_history": "never-asked", "patient_location": "never-asked"}}
+{"t": 12.176885629000026, "kind": "open_fields", "payload": ["street_name", "unit", "patient_age", "medical_history", "patient_location"]}
+{"t": 12.289077786990674, "kind": "clock", "payload": {"audio_pos_s": 11.5}}
+{"t": 12.337822280998807, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Paramedics are being dispatched now"}}
+{"t": 12.622765498992521, "kind": "final", "payload": {"item_id": "d25520b80add40d2850dabd7cf1b5a96", "lane": "ch_0", "speaker": null, "text": "Paramedics are being dispatched now.", "min_conf": 0.9996, "item_confidences": [0.9996, 1.0, 0.9999, 0.9999, 1.0], "attribution": "channel-id", "start_s": 9.327, "end_s": 11.547}}
+{"t": 12.796541919989977, "kind": "clock", "payload": {"audio_pos_s": 12.0}}
+{"t": 13.174149988990393, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What is the"}}
+{"t": 13.305939963000128, "kind": "clock", "payload": {"audio_pos_s": 12.5}}
+{"t": 13.664645183991524, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What is the address"}}
+{"t": 13.813713348994497, "kind": "clock", "payload": {"audio_pos_s": 13.0}}
+{"t": 13.91615090299456, "kind": "final", "payload": {"item_id": "14a1ed67dcf14eeca7c539b724c987b1", "lane": "ch_0", "speaker": null, "text": "What is the address?", "min_conf": 0.9977, "item_confidences": [0.9977, 0.9995, 0.9997, 0.9997], "attribution": "channel-id", "start_s": 11.547, "end_s": 12.827}}
+{"t": 14.061192408989882, "kind": "turn", "payload": {"turn_id": "t3", "result": "COMPLETE", "latency_ms": 1437.5, "line_text": "What is your street address?", "line_form": "question", "addressed_field": "street_name", "faults": []}}
+{"t": 14.067706514993915, "kind": "state", "payload": {"street_name": "never-asked", "unit": "never-asked", "nature": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "medical_history": "never-asked", "patient_location": "never-asked"}}
+{"t": 14.06853630299156, "kind": "open_fields", "payload": ["street_name", "unit", "patient_age", "medical_history", "patient_location"]}
+{"t": 14.321482048995676, "kind": "clock", "payload": {"audio_pos_s": 13.5}}
+{"t": 14.618729970999993, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We in"}}
+{"t": 14.830420013997355, "kind": "clock", "payload": {"audio_pos_s": 14.0}}
+{"t": 15.113174670987064, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Where in Riverside"}}
+{"t": 15.33729852399847, "kind": "clock", "payload": {"audio_pos_s": 14.5}}
+{"t": 15.490082812000765, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're in Riverside Tower"}}
+{"t": 15.843383875995642, "kind": "clock", "payload": {"audio_pos_s": 15.0}}
+{"t": 16.047927124993294, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're in riverside towers"}}
+{"t": 16.349824885997805, "kind": "clock", "payload": {"audio_pos_s": 15.5}}
+{"t": 16.539309342988417, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Where in riverside towers the high"}}
+{"t": 16.85558709599718, "kind": "clock", "payload": {"audio_pos_s": 16.0}}
+{"t": 17.050953940997715, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Where in riverside towers, the high rise on"}}
+{"t": 17.363011959998403, "kind": "clock", "payload": {"audio_pos_s": 16.5}}
+{"t": 17.521114776987815, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Where in riverside towers, the high rise on Elm"}}
+{"t": 17.8694074699888, "kind": "clock", "payload": {"audio_pos_s": 17.0}}
+{"t": 17.957953135992284, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Where in riverside towers, the high rise on Elm Street"}}
+{"t": 18.377889532988775, "kind": "clock", "payload": {"audio_pos_s": 17.5}}
+{"t": 18.450992818994564, "kind": "final", "payload": {"item_id": "76ab1d78df734753a8834c867ccea74e", "lane": "ch_1", "speaker": null, "text": "Where in riverside towers, the high rise on Elm Street.", "min_conf": 0.8111, "item_confidences": [0.8111, 0.9962, 0.9499, 0.9799, 0.9989, 0.9999, 0.9988, 1.0, 0.9998, 0.9999], "attribution": "channel-id", "start_s": 12.927, "end_s": 17.307}}
+{"t": 18.889446074987063, "kind": "clock", "payload": {"audio_pos_s": 18.0}}
+{"t": 19.070792394995806, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Riverside"}}
+{"t": 19.401249252987327, "kind": "clock", "payload": {"audio_pos_s": 18.5}}
+{"t": 19.57945690199267, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Riverside towers on"}}
+{"t": 19.908258975992794, "kind": "clock", "payload": {"audio_pos_s": 19.0}}
+{"t": 19.94375600699277, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Riverside Towers on Elm"}}
+{"t": 20.3926701379969, "kind": "final", "payload": {"item_id": "3404f83558474dc6b67f7a56cf87295d", "lane": "ch_0", "speaker": null, "text": "Riverside Towers on Elm.", "min_conf": 0.6312, "item_confidences": [0.9997, 0.6312, 0.9999, 0.993], "attribution": "channel-id", "start_s": 17.327, "end_s": 19.147}}
+{"t": 20.417464308993658, "kind": "clock", "payload": {"audio_pos_s": 19.5}}
+{"t": 20.46891856098955, "kind": "turn", "payload": {"turn_id": "t5", "result": "COMPLETE", "latency_ms": 2016.5, "line_text": "What unit or apartment number at Riverside Towers?", "line_form": "question", "addressed_field": "unit", "faults": []}}
+{"t": 20.469615441994392, "kind": "candidate", "payload": {"candidate_id": "t5-c0", "turn_id": "t5", "field": "street_name", "classification": "writable", "value": "Elm Street", "readings": [], "conf": [0.8111], "cites": ["76ab1d78df734753a8834c867ccea74e"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 20.47039659199072, "kind": "candidate", "payload": {"candidate_id": "t5-c1", "turn_id": "t5", "field": "patient_location", "classification": "writable", "value": "riverside towers, the high rise", "readings": [], "conf": [0.8111], "cites": ["76ab1d78df734753a8834c867ccea74e"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 20.470977466990007, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "never-asked", "nature": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "medical_history": "never-asked", "patient_location": "asked-and-answered"}}
+{"t": 20.471703637987957, "kind": "open_fields", "payload": ["unit", "patient_age", "medical_history"]}
+{"t": 20.92065954399004, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Which floor"}}
+{"t": 20.926848880990292, "kind": "clock", "payload": {"audio_pos_s": 20.0}}
+{"t": 21.347706221000408, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Which floor and unit"}}
+{"t": 21.434552196995355, "kind": "clock", "payload": {"audio_pos_s": 20.5}}
+{"t": 21.880075657987618, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Which floor and unit are you in"}}
+{"t": 21.949412381989532, "kind": "clock", "payload": {"audio_pos_s": 21.0}}
+{"t": 22.43335606699111, "kind": "final", "payload": {"item_id": "33a228352c654d6abd5193b1fbb246ab", "lane": "ch_0", "speaker": null, "text": "Which floor and unit are you in?", "min_conf": 0.9997, "item_confidences": [0.9997, 0.9999, 0.9997, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 19.167, "end_s": 21.147}}
+{"t": 22.45610895899881, "kind": "clock", "payload": {"audio_pos_s": 21.5}}
+{"t": 22.969257585995365, "kind": "clock", "payload": {"audio_pos_s": 22.0}}
+{"t": 23.023636055993848, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We are on the"}}
+{"t": 23.48020142299356, "kind": "clock", "payload": {"audio_pos_s": 22.5}}
+{"t": 23.498253275000025, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We are on the 8th"}}
+{"t": 23.823549117994844, "kind": "turn", "payload": {"turn_id": "t7", "result": "COMPLETE", "latency_ms": 1389.0, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 23.824172516993713, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "never-asked", "nature": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "medical_history": "never-asked", "patient_location": "asked-and-answered"}}
+{"t": 23.82470998200006, "kind": "open_fields", "payload": ["unit", "patient_age", "medical_history"]}
+{"t": 23.987109651992796, "kind": "clock", "payload": {"audio_pos_s": 23.0}}
+{"t": 24.042132053989917, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're on the 8th floor"}}
+{"t": 24.431308639992494, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're on the 8th floor, unit"}}
+{"t": 24.49502366798697, "kind": "clock", "payload": {"audio_pos_s": 23.5}}
+{"t": 24.96291137499793, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're on the 8th floor, unit 8D"}}
+{"t": 25.003000800992595, "kind": "clock", "payload": {"audio_pos_s": 24.0}}
+{"t": 25.48971956598689, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're on the 8th floor, unit 8D unit"}}
+{"t": 25.51038671899005, "kind": "clock", "payload": {"audio_pos_s": 24.5}}
+{"t": 25.968167966988403, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're on the 8th floor, unit 8D, Unit 8D"}}
+{"t": 26.018606265992275, "kind": "clock", "payload": {"audio_pos_s": 25.0}}
+{"t": 26.526895760995103, "kind": "clock", "payload": {"audio_pos_s": 25.5}}
+{"t": 26.52893727598712, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "We're on the 8th floor, unit 8D, Unit 8D"}}
+{"t": 26.696441274994868, "kind": "final", "payload": {"item_id": "ca733ec59801489c960f07b566015e61", "lane": "ch_1", "speaker": null, "text": "We're on the 8th floor, unit 8D, Unit 8D.", "min_conf": 0.7844, "item_confidences": [0.9935, 1.0, 1.0, 0.9994, 1.0, 0.7844, 0.9966, 0.9528, 0.9978], "attribution": "channel-id", "start_s": 21.257, "end_s": 25.387}}
+{"t": 27.034969658998307, "kind": "clock", "payload": {"audio_pos_s": 26.0}}
+{"t": 27.17973911399895, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Got it"}}
+{"t": 27.4743311219936, "kind": "final", "payload": {"item_id": "a4e7057a077946edae997d0f4616d98b", "lane": "ch_0", "speaker": null, "text": "Got it.", "min_conf": 0.9976, "item_confidences": [0.9976, 0.9996], "attribution": "channel-id", "start_s": 25.327, "end_s": 26.187}}
+{"t": 27.549069067987148, "kind": "clock", "payload": {"audio_pos_s": 26.5}}
+{"t": 28.056813806993887, "kind": "clock", "payload": {"audio_pos_s": 27.0}}
+{"t": 28.09691538599145, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is he breath"}}
+{"t": 28.435097809997387, "kind": "turn", "payload": {"turn_id": "t8", "result": "COMPLETE", "latency_ms": 1737.6, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 28.435957335997955, "kind": "candidate", "payload": {"candidate_id": "t8-c0", "turn_id": "t8", "field": "unit", "classification": "writable", "value": "8D", "readings": [], "conf": [0.7844], "cites": ["ca733ec59801489c960f07b566015e61"], "read_back_required": true, "writable": false, "presentation": {"field_id": "unit", "classification": "writable", "covering_confidences": [0.7844], "source_text": "8D", "readings": [], "read_back_pending": true}}}
+{"t": 28.436515732988482, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "medical_history": "never-asked", "patient_location": "asked-and-answered"}}
+{"t": 28.437024774990277, "kind": "open_fields", "payload": ["patient_age", "medical_history"]}
+{"t": 28.558166122995317, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is he breathing at all right"}}
+{"t": 28.566006344990456, "kind": "clock", "payload": {"audio_pos_s": 27.5}}
+{"t": 29.037914611995802, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is he breathing at all right now"}}
+{"t": 29.07347139499325, "kind": "clock", "payload": {"audio_pos_s": 28.0}}
+{"t": 29.47512767498847, "kind": "final", "payload": {"item_id": "cc34cd8d65c340409b0f64eb6b7ed303", "lane": "ch_0", "speaker": null, "text": "Is he breathing at all right now?", "min_conf": 0.9989, "item_confidences": [0.9989, 0.9999, 0.9999, 0.9996, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 26.187, "end_s": 28.107}}
+{"t": 29.580269583995687, "kind": "clock", "payload": {"audio_pos_s": 28.5}}
+{"t": 30.042538355992292, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Barely"}}
+{"t": 30.086985793997883, "kind": "clock", "payload": {"audio_pos_s": 29.0}}
+{"t": 30.580532436986687, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Barely it's"}}
+{"t": 30.596504825996817, "kind": "clock", "payload": {"audio_pos_s": 29.5}}
+{"t": 30.907637237993185, "kind": "turn", "payload": {"turn_id": "t10", "result": "COMPLETE", "latency_ms": 1431.5, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 30.908439125996665, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-answered", "medical_history": "never-asked", "patient_location": "asked-and-answered"}}
+{"t": 30.909586458990816, "kind": "open_fields", "payload": ["patient_age", "medical_history"]}
+{"t": 30.986239321995527, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Barely. It's really"}}
+{"t": 31.104203234994202, "kind": "clock", "payload": {"audio_pos_s": 30.0}}
+{"t": 31.472263395000482, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Barely, it's really shallow"}}
+{"t": 31.6116549379949, "kind": "clock", "payload": {"audio_pos_s": 30.5}}
+{"t": 31.764896206994308, "kind": "final", "payload": {"item_id": "54278e9a69ad4c3ba57de560e3569952", "lane": "ch_1", "speaker": null, "text": "Barely, it's really shallow.", "min_conf": 0.9473, "item_confidences": [0.9992, 0.9473, 1.0, 0.9999], "attribution": "channel-id", "start_s": 28.127, "end_s": 30.427}}
+{"t": 32.120212539986824, "kind": "clock", "payload": {"audio_pos_s": 31.0}}
+{"t": 32.51360166199447, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's 7"}}
+{"t": 32.627254084989545, "kind": "clock", "payload": {"audio_pos_s": 31.5}}
+{"t": 32.98179759198683, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's 72"}}
+{"t": 33.13388338898949, "kind": "clock", "payload": {"audio_pos_s": 32.0}}
+{"t": 33.38609323700075, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's 72 and has"}}
+{"t": 33.64140793099068, "kind": "clock", "payload": {"audio_pos_s": 32.5}}
+{"t": 33.88650661999418, "kind": "turn", "payload": {"turn_id": "t11", "result": "COMPLETE", "latency_ms": 2120.7, "line_text": "How old is the patient?", "line_form": "question", "addressed_field": "patient_age", "faults": []}}
+{"t": 33.88730952599144, "kind": "candidate", "payload": {"candidate_id": "t11-c0", "turn_id": "t11", "field": "breathing", "classification": "writable", "value": "barely breathing|shallow breathing", "readings": [], "conf": [0.9473], "cites": ["54278e9a69ad4c3ba57de560e3569952"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 33.88793718299712, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "never-asked", "breathing": "asked-and-deflected", "medical_history": "never-asked", "patient_location": "asked-and-answered"}}
+{"t": 33.88865576799435, "kind": "open_fields", "payload": ["patient_age", "breathing", "medical_history"]}
+{"t": 33.91043620699202, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's 72 and has a heart"}}
+{"t": 34.15002061499399, "kind": "clock", "payload": {"audio_pos_s": 33.0}}
+{"t": 34.4509126819903, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's 72 and has a heart condition"}}
+{"t": 34.658803645987064, "kind": "clock", "payload": {"audio_pos_s": 33.5}}
+{"t": 34.94135190799716, "kind": "final", "payload": {"item_id": "e09003fdf82a483a91c4cfa40fcbd3fc", "lane": "ch_1", "speaker": null, "text": "He's 72 and has a heart condition.", "min_conf": 0.991, "item_confidences": [0.991, 0.9998, 1.0, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 30.527, "end_s": 33.467}}
+{"t": 35.1661745619931, "kind": "clock", "payload": {"audio_pos_s": 34.0}}
+{"t": 35.42884162798873, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK"}}
+{"t": 35.67498481999792, "kind": "clock", "payload": {"audio_pos_s": 34.5}}
+{"t": 35.912487044988666, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, help"}}
+{"t": 36.18158569499792, "kind": "clock", "payload": {"audio_pos_s": 35.0}}
+{"t": 36.43181541499507, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, help is close"}}
+{"t": 36.6896760709933, "kind": "clock", "payload": {"audio_pos_s": 35.5}}
+{"t": 36.98677250399487, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, help is close"}}
+{"t": 37.196344136988046, "kind": "clock", "payload": {"audio_pos_s": 36.0}}
+{"t": 37.352903415987385, "kind": "turn", "payload": {"turn_id": "t12", "result": "COMPLETE", "latency_ms": 2410.5, "line_text": "Is the patient breathing normally?", "line_form": "restatement", "addressed_field": "breathing", "faults": []}}
+{"t": 37.353927572999964, "kind": "candidate", "payload": {"candidate_id": "t12-c0", "turn_id": "t12", "field": "patient_age", "classification": "writable", "value": "72", "readings": [], "conf": [0.991], "cites": ["e09003fdf82a483a91c4cfa40fcbd3fc"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 37.35449465298734, "kind": "candidate", "payload": {"candidate_id": "t12-c1", "turn_id": "t12", "field": "medical_history", "classification": "writable", "value": "heart condition", "readings": [], "conf": [0.991], "cites": ["e09003fdf82a483a91c4cfa40fcbd3fc"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 37.35518748399045, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 37.3556373409956, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 37.48911329299153, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, help is close. Is he on the"}}
+{"t": 37.70434776399634, "kind": "clock", "payload": {"audio_pos_s": 36.5}}
+{"t": 37.907911598987994, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "OK, help is close. Is he on the floor"}}
+{"t": 38.21190459499485, "kind": "clock", "payload": {"audio_pos_s": 37.0}}
+{"t": 38.26418781999382, "kind": "final", "payload": {"item_id": "250cc6746e27413ba78da598eb014f3c", "lane": "ch_0", "speaker": null, "text": "OK, help is close. Is he on the floor?", "min_conf": 0.9728, "item_confidences": [0.9964, 0.9728, 0.9997, 0.9999, 0.9972, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 33.487, "end_s": 36.837}}
+{"t": 38.721696310996776, "kind": "clock", "payload": {"audio_pos_s": 37.5}}
+{"t": 38.906949126991094, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I can help you"}}
+{"t": 39.22877142298967, "kind": "clock", "payload": {"audio_pos_s": 38.0}}
+{"t": 39.39882704599586, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I can help you start C"}}
+{"t": 39.736330681000254, "kind": "clock", "payload": {"audio_pos_s": 38.5}}
+{"t": 39.92614242898708, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "I can help you start CPR"}}
+{"t": 39.9276969779894, "kind": "turn", "payload": {"turn_id": "t13", "result": "COMPLETE", "latency_ms": 1662.8, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 39.92826377999154, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 39.928976727998815, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 40.24237228599668, "kind": "clock", "payload": {"audio_pos_s": 39.0}}
+{"t": 40.3104911709961, "kind": "final", "payload": {"item_id": "5057642773c143d8af2b2fdec4933206", "lane": "ch_0", "speaker": null, "text": "I can help you start CPR.", "min_conf": 0.9991, "item_confidences": [0.9993, 0.9995, 0.9999, 0.9999, 0.9999, 0.9991], "attribution": "channel-id", "start_s": 36.847, "end_s": 38.827}}
+{"t": 40.74939461000031, "kind": "clock", "payload": {"audio_pos_s": 39.5}}
+{"t": 40.98920036498748, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes"}}
+{"t": 41.2565055879968, "kind": "clock", "payload": {"audio_pos_s": 40.0}}
+{"t": 41.49408504599705, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, he is"}}
+{"t": 41.76591061499494, "kind": "clock", "payload": {"audio_pos_s": 40.5}}
+{"t": 41.953538262998336, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, he's on the living"}}
+{"t": 41.957186916988576, "kind": "turn", "payload": {"turn_id": "t14", "result": "COMPLETE", "latency_ms": 1640.4, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 41.95805782699608, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 41.95854771998711, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 42.27303441098775, "kind": "clock", "payload": {"audio_pos_s": 41.0}}
+{"t": 42.45789669899386, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, he's on the living room"}}
+{"t": 42.782020679995185, "kind": "clock", "payload": {"audio_pos_s": 41.5}}
+{"t": 42.972022403992014, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, he's on the living room floor"}}
+{"t": 43.3019901989901, "kind": "clock", "payload": {"audio_pos_s": 42.0}}
+{"t": 43.355903053990914, "kind": "final", "payload": {"item_id": "a49f4a43d6e748c185924c1b7c587277", "lane": "ch_1", "speaker": null, "text": "Yes, he's on the living room floor.", "min_conf": 0.99, "item_confidences": [0.9999, 0.99, 1.0, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 38.927, "end_s": 41.807}}
+{"t": 43.812450068988255, "kind": "clock", "payload": {"audio_pos_s": 42.5}}
+{"t": 44.107530345994746, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please tell"}}
+{"t": 44.323179658997105, "kind": "clock", "payload": {"audio_pos_s": 43.0}}
+{"t": 44.575031903994386, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please tell me what to"}}
+{"t": 44.83357954600069, "kind": "clock", "payload": {"audio_pos_s": 43.5}}
+{"t": 45.10755893799069, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please tell me what to do"}}
+{"t": 45.23269281099783, "kind": "turn", "payload": {"turn_id": "t15", "result": "COMPLETE", "latency_ms": 1874.2, "line_text": "Patient is breathing, on the living room floor.", "line_form": "restatement", "addressed_field": "breathing", "faults": []}}
+{"t": 45.23338115599472, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 45.23420344298938, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 45.34189865698863, "kind": "clock", "payload": {"audio_pos_s": 44.0}}
+{"t": 45.52609841999947, "kind": "final", "payload": {"item_id": "87ac1585ce5b479a8d205f5293346698", "lane": "ch_1", "speaker": null, "text": "Please tell me what to do.", "min_conf": 0.9983, "item_confidences": [0.9983, 0.9988, 0.9999, 0.9999, 0.9999, 0.9999], "attribution": "channel-id", "start_s": 41.967, "end_s": 43.867}}
+{"t": 45.84806623798795, "kind": "clock", "payload": {"audio_pos_s": 44.5}}
+{"t": 46.0283751149982, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay with"}}
+{"t": 46.355131775999325, "kind": "clock", "payload": {"audio_pos_s": 45.0}}
+{"t": 46.39551221799047, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay with me."}}
+{"t": 46.86370161999366, "kind": "clock", "payload": {"audio_pos_s": 45.5}}
+{"t": 46.92489121099061, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay with me. Put the phone"}}
+{"t": 47.21314849698683, "kind": "turn", "payload": {"turn_id": "t16", "result": "COMPLETE", "latency_ms": 1685.0, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 47.21997334099433, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 47.22065514799033, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 47.37073431999306, "kind": "clock", "payload": {"audio_pos_s": 46.0}}
+{"t": 47.39827117699315, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay with me. Put the phone on speaker"}}
+{"t": 47.87781934499799, "kind": "clock", "payload": {"audio_pos_s": 46.5}}
+{"t": 47.93157568099559, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay with me. Put the phone on speaker and kneel be"}}
+{"t": 48.384402329989825, "kind": "clock", "payload": {"audio_pos_s": 47.0}}
+{"t": 48.428495770989684, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay with me. Put the phone on speaker and kneel beside him"}}
+{"t": 48.84885113799828, "kind": "final", "payload": {"item_id": "6e581e0f1da9472dafc90a66a680a0f9", "lane": "ch_0", "speaker": null, "text": "Stay with me. Put the phone on speaker and kneel beside him.", "min_conf": 0.9853, "item_confidences": [0.9997, 1.0, 1.0, 0.9853, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9999, 1.0, 1.0], "attribution": "channel-id", "start_s": 43.817, "end_s": 47.147}}
+{"t": 48.89442611699633, "kind": "clock", "payload": {"audio_pos_s": 47.5}}
+{"t": 49.38980992499273, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "The crew"}}
+{"t": 49.40226540599542, "kind": "clock", "payload": {"audio_pos_s": 48.0}}
+{"t": 49.8959163279942, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "The crew is almost"}}
+{"t": 49.909399564989144, "kind": "clock", "payload": {"audio_pos_s": 48.5}}
+{"t": 50.37053857698629, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "The crew is almost there"}}
+{"t": 50.41698988698772, "kind": "clock", "payload": {"audio_pos_s": 49.0}}
+{"t": 50.53446714699385, "kind": "turn", "payload": {"turn_id": "t17", "result": "COMPLETE", "latency_ms": 1684.0, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 50.53508203399542, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 50.536088591994485, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 50.57782379099808, "kind": "final", "payload": {"item_id": "fd933b16462844e4ba84e73f161cd1eb", "lane": "ch_0", "speaker": null, "text": "The crew is almost there.", "min_conf": 0.998, "item_confidences": [0.9999, 0.9998, 0.998, 0.9999, 1.0], "attribution": "channel-id", "start_s": 47.167, "end_s": 48.907}}
+{"t": 50.92390409899235, "kind": "clock", "payload": {"audio_pos_s": 49.5}}
+{"t": 51.294132076000096, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK"}}
+{"t": 51.431189815994, "kind": "clock", "payload": {"audio_pos_s": 50.0}}
+{"t": 51.719280877994606, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK,"}}
+{"t": 51.93936276299064, "kind": "clock", "payload": {"audio_pos_s": 50.5}}
+{"t": 52.17570591298863, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK, OK"}}
+{"t": 52.19553054899734, "kind": "turn", "payload": {"turn_id": "t18", "result": "COMPLETE", "latency_ms": 1616.8, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 52.196267674997216, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 52.197907800000394, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 52.44641582999611, "kind": "clock", "payload": {"audio_pos_s": 51.0}}
+{"t": 52.74201554599858, "kind": "final", "payload": {"item_id": "1db170e98d7a4d07876120a48f34cdbb", "lane": "ch_1", "speaker": null, "text": "OK, OK.", "min_conf": 0.9961, "item_confidences": [0.9966, 0.9961], "attribution": "channel-id", "start_s": 49.007, "end_s": 50.987}}
+{"t": 52.95290972999646, "kind": "clock", "payload": {"audio_pos_s": 51.5}}
+{"t": 53.31216276799387, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please hur"}}
+{"t": 53.585183709990815, "kind": "final", "payload": {"item_id": "cd9a1542cd33492b8beeaea1f59091f9", "lane": "ch_1", "speaker": null, "text": "Please hurry.", "min_conf": 0.9965, "item_confidences": [0.9965, 0.9988], "attribution": "channel-id", "start_s": 51.087, "end_s": 51.81}}
+{"t": 54.37072433299909, "kind": "turn", "payload": {"turn_id": "t19", "result": "COMPLETE", "latency_ms": 1627.7, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 54.37147136598651, "kind": "state", "payload": {"street_name": "asked-and-answered", "unit": "asked-and-answered", "nature": "asked-and-answered", "patient_age": "asked-and-answered", "breathing": "asked-and-deflected", "medical_history": "asked-and-answered", "patient_location": "asked-and-answered"}}
+{"t": 54.37202635098947, "kind": "open_fields", "payload": ["breathing"]}
+{"t": 54.38325185899157, "kind": "end", "payload": {"finals": 20, "turns": 16, "candidates": 8, "confirms": 0, "error": null}}

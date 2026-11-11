@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>911 Dispatcher Copilot — Demo Surface</title>
+<style>
+  :root {
+    --bg: #0a0e14; --panel: #121821; --line: #1e2733; --ink: #d7e0ea;
+    --muted: #7c8b9c; --cyan: #22d3ee; --cyan-dim: #0e7490; --green: #34d399;
+    --amber: #fbbf24; --red: #f87171; --chip: #1b2430;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 14px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+  header { display: flex; gap: 14px; align-items: center; flex-wrap: wrap;
+           padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .badge { padding: 2px 9px; border-radius: 10px; font-size: 12px; font-weight: 600;
+           background: var(--chip); color: var(--cyan); border: 1px solid var(--cyan-dim); }
+  .badge.sim { color: var(--amber); border-color: #92580a; display: none; }
+  .hstat { color: var(--muted); font-size: 12px; }
+  .hstat b { color: var(--ink); font-variant-numeric: tabular-nums; }
+  main { display: grid; grid-template-columns: 1fr 1.15fr; gap: 12px; padding: 12px 16px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .lanes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .lane { min-height: 120px; }
+  .lane h3 { margin: 0 0 6px; font-size: 12px; color: var(--cyan); }
+  .final { padding: 4px 6px; border-radius: 6px; background: var(--chip); margin-bottom: 5px; }
+  .final .pill { font-size: 10px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .final .diar { font-size: 10px; color: var(--amber); cursor: help; }
+  #listening { color: var(--muted); font-style: italic; min-height: 18px; margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); font-size: 13px; vertical-align: middle; }
+  th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; }
+  .chip { padding: 1px 7px; border-radius: 9px; font-size: 11px; background: var(--chip); color: var(--muted); }
+  .chip.never-asked { color: var(--muted); }
+  .chip.asked-and-answered { color: var(--green); }
+  .chip.asked-and-deflected { color: var(--amber); }
+  .cls-writable { color: var(--green); } .cls-vetoed { color: var(--red); } .cls-ambiguous { color: var(--amber); }
+  .failed { color: var(--red); font-weight: 700; }
+  .written { color: var(--green); } .pending { color: var(--amber); }
+  button { background: var(--cyan-dim); color: #eaffff; border: 0; border-radius: 6px;
+           padding: 3px 8px; font-size: 12px; cursor: pointer; margin: 1px; }
+  button:disabled { background: #1b2430; color: #4a5666; cursor: not-allowed; }
+  button.rb { background: #164e63; } button.reject { background: #3a2330; color: #f6b9c8; }
+  .refusal { color: var(--red); font-size: 11px; }
+  .rejected { color: var(--amber); font-size: 11px; font-weight: 600; }
+  .rejected-val { color: var(--muted); text-decoration: line-through; }
+  #suggestion { font-size: 15px; color: var(--cyan); min-height: 22px; }
+  #suggestion .meta { font-size: 11px; color: var(--muted); }
+  #suggestion .faulted { color: var(--red); font-weight: 700; }
+  #dispatcher-said { color: var(--ink); }
+  details#log { grid-column: 1 / -1; }
+  #log pre { max-height: 180px; overflow: auto; font-size: 11px; color: var(--muted); margin: 0; }
+  .presenter { margin-left: auto; }
+  .presenter input { background: var(--bg); border: 1px solid var(--line); color: var(--ink);
+                     border-radius: 6px; padding: 3px 7px; }
+</style>
+</head>
+<body>
+<header>
+  <span class="badge" id="provenance-badge">—</span>
+  <span class="badge sim" id="sim-badge">SIMULATED DISPATCHER</span>
+  <span class="hstat">clip <b id="clip">—</b></span>
+  <span class="hstat">audio <b id="audio-pos">0.0</b>s</span>
+  <span class="hstat">ASR lag p50 <b id="asr-lag">—</b>s</span>
+  <span class="hstat">max drift <b id="max-drift">0</b>ms</span>
+  <span class="hstat">end <b id="end-status">running</b></span>
+  <button id="audio-btn" title="Play the call audio (your browser needs one click before it will play sound)">🔊 Play call audio</button>
+  <button id="replay-btn" title="Restart this recording from the top — re-arms the read-back gate">↻ Replay call</button>
+  <span class="presenter">dispatcher <input id="presenter" value="presenter" size="10" /></span>
+  <audio id="audio" preload="auto"></audio>
+</header>
+
+<main>
+  <section class="panel" style="grid-column: 1 / -1;">
+    <h2>Copilot suggestion</h2>
+    <div id="suggestion">no suggestion yet</div>
+    <div id="dispatcher-said" class="hstat"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Transcript</h2>
+    <div id="listening"></div>
+    <div class="lanes">
+      <div class="lane"><h3>Dispatcher (ch_0)</h3><div id="lane-ch0"></div></div>
+      <div class="lane"><h3>Caller (ch_1)</h3><div id="lane-ch1"></div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Call-state board</h2>
+    <table>
+      <thead><tr><th>Field</th><th>State</th><th>Value</th><th>Class</th><th>Conf</th><th>Write</th><th>Actions</th></tr></thead>
+      <tbody id="board"></tbody>
+    </table>
+  </section>
+
+  <details class="panel" id="log">
+    <summary>Event log</summary>
+    <pre id="logpre"></pre>
+  </details>
+</main>
+
+<script>
+"use strict";
+// ---- state (rebuilt from GET /events then WS; the browser computes nothing
+// the engine did not send — every value here came off an event) ----
+const S = {
+  fields: [],                 // catalog field descriptors, in order
+  fieldState: {},             // field_id -> state string
+  candByField: {},            // field_id -> latest candidate payload
+  candById: {},               // candidate_id -> candidate payload
+  writeByField: {},           // field_id -> latest cad_write outcome
+  refusalByCand: {},          // candidate_id -> reason
+  rejectedByCand: {},         // candidate_id -> actor who rejected the suggestion
+  lastTurn: null,             // latest turn payload
+  audioPos: 0, maxDrift: 0, asrLags: [], ended: null,
+};
+
+const $ = (id) => document.getElementById(id);
+function esc(s){ return String(s==null?"":s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+
+function post(path, body){
+  return fetch(path, {method:"POST", headers:{"Content-Type":"application/json"},
+                      body: JSON.stringify(body)});
+}
+function presenter(){ return $("presenter").value || "presenter"; }
+
+// ---- rendering ----
+function renderHeaderFromStart(p){
+  $("provenance-badge").textContent = p.provenance;
+  $("clip").textContent = (p.clip||"").split(/[\\/]/).pop();
+  if (p.autopilot) $("sim-badge").style.display = "inline-block";
+  S.fields = (p.catalog && p.catalog.fields) || [];
+  buildBoard();
+}
+
+function buildBoard(){
+  const tb = $("board"); tb.innerHTML = "";
+  for (const f of S.fields){
+    const tr = document.createElement("tr");
+    tr.dataset.field = f.field_id;
+    tr.innerHTML =
+      `<td>${esc(f.display_name)}${f.alphanumeric_bearing?' <span class="pill">A/N</span>':''}</td>`+
+      `<td class="c-state"><span class="chip never-asked">never-asked</span></td>`+
+      `<td class="c-value">—</td>`+
+      `<td class="c-class">—</td>`+
+      `<td class="c-conf">—</td>`+
+      `<td class="c-write">—</td>`+
+      `<td class="c-actions"></td>`;
+    tb.appendChild(tr);
+  }
+}
+
+function rowFor(fid){ return document.querySelector(`#board tr[data-field="${CSS.escape(fid)}"]`); }
+
+function renderField(fid){
+  const tr = rowFor(fid); if (!tr) return;
+  const st = S.fieldState[fid] || "never-asked";
+  tr.querySelector(".c-state").innerHTML = `<span class="chip ${st}">${st}</span>`;
+  const cand = S.candByField[fid];
+  const vcell = tr.querySelector(".c-value");
+  const ccell = tr.querySelector(".c-class");
+  const confcell = tr.querySelector(".c-conf");
+  const wcell = tr.querySelector(".c-write");
+  const acell = tr.querySelector(".c-actions");
+  if (cand){
+    vcell.textContent = cand.value==null ? (cand.readings||[]).join(" | ") : cand.value;
+    ccell.innerHTML = `<span class="cls-${cand.classification}">${cand.classification}</span>`;
+    const conf = (cand.conf||[]).map(x=>x==null?"–":Number(x).toFixed(2)).join(",");
+    confcell.textContent = conf;
+    // actions
+    const rbDone = !!cand.read_back_outcome;
+    const needRb = cand.read_back_required && !cand.writable;
+    let html = "";
+    html += `<button class="btn-confirm" ${cand.writable?"":"disabled"} `+
+            `data-cand="${esc(cand.candidate_id)}">Confirm</button>`;
+    if (cand.read_back_required){
+      html += `<button class="rb btn-rb-ok" ${needRb?"":"disabled"} `+
+              `data-cand="${esc(cand.candidate_id)}">Caller confirmed</button>`;
+      html += `<button class="rb btn-rb-fix" ${needRb?"":"disabled"} `+
+              `data-cand="${esc(cand.candidate_id)}">Caller corrected</button>`;
+    }
+    html += `<button class="reject btn-reject" data-cand="${esc(cand.candidate_id)}">Reject</button>`;
+    const refusal = S.refusalByCand[cand.candidate_id];
+    if (refusal) html += `<div class="refusal">refused: ${esc(refusal)}</div>`;
+    const rejectedBy = S.rejectedByCand[cand.candidate_id];
+    if (rejectedBy){
+      vcell.innerHTML = `<span class="rejected-val">${esc(cand.value==null?(cand.readings||[]).join(" | "):cand.value)}</span>`;
+      html = `<span class="rejected">rejected by ${esc(rejectedBy)}</span>`;
+    }
+    acell.innerHTML = html;
+  }
+  const w = S.writeByField[fid];
+  if (w){
+    const cls = w==="failed" ? "failed" : (w==="pending" ? "pending" : "written");
+    wcell.innerHTML = `<span class="${cls}">${w}</span>`+
+                      (w==="failed" ? ` <span class="failed">FAILED WRITE</span>` : "");
+  }
+}
+
+function renderSuggestion(t){
+  const box = $("suggestion");
+  if (!t || t.line_form === "none" || !t.line_text){
+    box.textContent = "no suggestion this Turn";
+  } else {
+    box.innerHTML = `${esc(t.line_text)} `+
+      `<span class="meta">[${esc(t.line_form)}${t.addressed_field?(" · "+esc(t.addressed_field)):""}`+
+      `${t.latency_ms!=null?(" · "+Math.round(t.latency_ms)+"ms"):""}]</span>`;
+  }
+  if (t && t.result === "FAULTED"){
+    box.innerHTML += ` <span class="faulted">FAULTED ${esc((t.faults||[]).join(","))}</span>`;
+  }
+}
+
+function addTranscript(kind, p){
+  if (kind === "partial"){
+    $("listening").textContent = p.text ? ("listening… " + p.text) : "";
+    return;
+  }
+  // final
+  $("listening").textContent = "";
+  const laneId = p.lane === "ch_0" ? "lane-ch0" : "lane-ch1";
+  const div = document.createElement("div");
+  div.className = "final";
+  const diar = p.attribution === "diarization-derived"
+    ? ` <span class="diar" title="raw speaker: ${esc(p.speaker)}">diarization-derived</span>` : "";
+  div.innerHTML = `${esc(p.text)} <span class="pill">min ${Number(p.min_conf).toFixed(2)}</span>${diar}`;
+  $(laneId).appendChild(div);
+}
+
+// ---- event application ----
+function apply(ev){
+  const {kind, payload:p} = ev;
+  switch(kind){
+    case "start": renderHeaderFromStart(p); break;
+    case "clock":
+      S.audioPos = p.audio_pos_s; $("audio-pos").textContent = p.audio_pos_s.toFixed(1);
+      syncAudio(); break;
+    case "partial": addTranscript("partial", p); break;
+    case "final":
+      addTranscript("final", p);
+      { const lag = S.audioPos - (p.end_s||0); if (lag>=0){ S.asrLags.push(lag);
+          const s=[...S.asrLags].sort((a,b)=>a-b); $("asr-lag").textContent = s[Math.floor(s.length/2)].toFixed(2);} }
+      break;
+    case "turn": S.lastTurn = p; renderSuggestion(p); break;
+    case "candidate":
+      S.candById[p.candidate_id] = p; S.candByField[p.field] = p;
+      renderField(p.field); break;
+    case "state":
+      for (const k in p){ S.fieldState[k] = p[k]; }
+      for (const f of S.fields) renderField(f.field_id); break;
+    case "open_fields": break; // ordering only; board shows all fields
+    case "readback":
+      { const c = S.candById[p.candidate_id]; if (c){ c.read_back_outcome = p.outcome; renderField(c.field);} }
+      break;
+    case "refused":
+      S.refusalByCand[p.candidate_id] = p.reason;
+      { const c = S.candById[p.candidate_id]; if (c) renderField(c.field);} break;
+    case "confirm":
+      { const c = S.candById[p.candidate_id]; if (c){ S.writeByField[c.field]="pending"; renderField(c.field);} } break;
+    case "cad_write":
+      S.writeByField[p.field] = p.outcome; renderField(p.field); break;
+    case "reject":
+      { S.rejectedByCand[p.candidate_id] = p.actor || "HUMAN";
+        const c = S.candById[p.candidate_id]; if (c) renderField(c.field); } break;
+    case "end":
+      S.ended = p; $("end-status").textContent = p.error ? ("ERROR: "+p.error) : "done";
+      $("dispatcher-said").textContent =
+        `finals ${p.finals} · turns ${p.turns} · candidates ${p.candidates} · confirms ${p.confirms}`;
+      break;
+  }
+  // event log
+  const pre = $("logpre");
+  pre.textContent += `[${ev.t.toFixed(1)}] ${kind} ${JSON.stringify(p).slice(0,160)}\n`;
+  pre.scrollTop = pre.scrollHeight;
+}
+
+// ---- audio: off by default (browsers block autoplay until a user gesture).
+// The presenter clicks "Play call audio" once; playback then syncs to the
+// server clock while the call is live, and plays from the top if enabled late.
+let audioEnabled = false, audioMissing = false;
+
+function toggleAudio(){
+  const a = $("audio");
+  if (audioMissing) return;
+  if (!audioEnabled){
+    audioEnabled = true;
+    a.muted = false;
+    // Live call in progress -> join at the clock; opened late / call over -> from the top.
+    const dur = a.duration;
+    let seekTo = 0;
+    if (S.audioPos > 0.5){
+      if (isFinite(dur)) seekTo = (S.audioPos < dur - 0.5) ? S.audioPos : 0;
+      else seekTo = (S.audioPos < 90) ? S.audioPos : 0; // metadata not loaded yet; scenario clips run ~45-55s
+    }
+    a.currentTime = seekTo;
+    a.play().catch(()=>{});
+    $("audio-btn").textContent = "🔇 Mute call audio";
+  } else {
+    audioEnabled = false;
+    a.pause();
+    $("audio-btn").textContent = "🔊 Play call audio";
+  }
+}
+
+// ---- audio sync: re-sync browser playback to the server clock, but ONLY while
+// the user has audio on AND the clip is still within the call window. Never
+// chase the clock past the end of the audio (that produced the runaway drift).
+function syncAudio(){
+  if (!audioEnabled || audioMissing) return;
+  const a = $("audio");
+  const dur = a.duration;
+  if (isFinite(dur) && S.audioPos >= dur) return; // call audio finished; leave it be
+  if (a.paused) { a.play().catch(()=>{}); }
+  const drift = (a.currentTime - S.audioPos) * 1000; // ms
+  const ad = Math.abs(drift);
+  if (ad > S.maxDrift){ S.maxDrift = ad; $("max-drift").textContent = Math.round(ad); }
+  if (ad > 300){ a.currentTime = S.audioPos; }
+}
+
+// ---- action wiring (event delegation on the board) ----
+$("board").addEventListener("click", (e)=>{
+  const b = e.target.closest("button"); if (!b) return;
+  const cid = b.dataset.cand; if (!cid) return;
+  if (b.classList.contains("btn-confirm"))
+    post("/confirm", {candidate_id: cid, actor:"HUMAN", name: presenter()});
+  else if (b.classList.contains("btn-rb-ok"))
+    post("/readback", {candidate_id: cid, outcome:"caller-confirmed", actor:"HUMAN"});
+  else if (b.classList.contains("btn-rb-fix"))
+    post("/readback", {candidate_id: cid, outcome:"caller-corrected", actor:"HUMAN"});
+  else if (b.classList.contains("btn-reject"))
+    post("/reject", {candidate_id: cid, actor:"HUMAN"});
+});
+
+// ---- audio control wiring ----
+$("audio-btn").addEventListener("click", toggleAudio);
+$("audio").addEventListener("error", ()=>{
+  // /audio returns 404 when a run has no audio file (moved clip, temp scenario WAV)
+  audioMissing = true;
+  const b = $("audio-btn"); if (b){ b.textContent = "no audio for this run"; b.disabled = true; }
+});
+// Cache-bust /audio: set the src per page load with a unique token so a browser
+// that cached a PRIOR scenario's clip (same /audio URL) never replays the wrong
+// audio. The server ignores the query string.
+$("audio").src = "/audio?v=" + Date.now();
+
+// ---- replay control: restart the recording from the top (server rebuilds the
+// engine so the gate re-arms), then reload to reconnect to the fresh stream ----
+$("replay-btn").addEventListener("click", async ()=>{
+  const btn = $("replay-btn");
+  btn.disabled = true;
+  try {
+    const r = await post("/replay/restart", {});
+    if (r.ok){ location.reload(); }
+    else { btn.textContent = "↻ replay n/a (live run)"; btn.disabled = false; }
+  } catch(e){ btn.textContent = "↻ replay failed"; btn.disabled = false; }
+});
+
+// ---- boot: replay buffer, then live stream ----
+async function boot(){
+  try {
+    const r = await fetch("/events"); const buf = await r.json();
+    for (const ev of buf) apply(ev);
+  } catch(e){ /* fresh run, empty buffer */ }
+  const proto = location.protocol === "https:" ? "wss" : "ws";
+  const ws = new WebSocket(`${proto}://${location.host}/ws`);
+  ws.onmessage = (m)=> apply(JSON.parse(m.data));
+  ws.onclose = ()=> { const s=$("end-status"); if (s.textContent==="running") s.textContent="stream closed"; };
+}
+boot();
+</script>
+</body>
+</html>

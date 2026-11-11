@@ -1,0 +1,56 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+
+# tests/fixtures/** is excluded by default (run artifacts, caches, scratch audio).
+# Specific reenactment-clip fixtures + ground truth are re-included below.
+tests/fixtures/**
+!tests/fixtures/
+!tests/fixtures/README.md
+# Synthetic (Polly scenario) demo recordings for the replay tests.
+!tests/fixtures/demo/
+!tests/fixtures/demo/**
+# Training-reenactment telephony clips + ground truth (reenactments, NOT real-victim
+# data). Audio + whisper ground truth + registry are tracked; run artifacts
+# (report-*.json) and __pycache__ stay excluded.
+!tests/fixtures/real/
+!tests/fixtures/real/*.mp3
+!tests/fixtures/real/*.whisper.json
+!tests/fixtures/real/registry.py
+!tests/fixtures/real/_whisper_reference.py
+
+
+# Test/build output logs; a careless `git add -A` would sweep these (review 2026-09-16).
+*.log
+_junit.xml
+
+# Demo recordings: the curated synthetic + staged-training set is tracked.
+# Guard so scratch/backup variants never get committed:
+demo/recordings/*-bak
+demo/recordings/*.stale-*
+demo/recordings/*.pre-*
+demo/recordings/*.nova-bak
+
+# --- Sanitization standard: development-process material stays local ---
+BUILD-LOG*.md
+RESUME.md
+PHASES.md
+PROJECT-BRIEF.md
+DECISIONS.md
+BUILD-STATE.md
+RUN-OF-SHOW.md
+CHANGELOG.internal*.md
+/notes
+*-log.md
+*.log
+probes/results*/
+probes/results*.json
+exit-evidence/
+deep-work/
+.kiro/specs/
+
+# Local recording archives
+*.zip

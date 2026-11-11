@@ -1,0 +1,27 @@
+{
+  "_comment_demo": "Demo surface (python -m demo): alphanumeric_bearing is supplied by the demo catalogs under demo/catalogs/*.json via each field's alphanumeric_bearing flag through the catalog loader; edit the catalog for your incident type, not this file. Unknown keys like this _comment_demo are ignored by load_config.",
+  "veto_threshold": 0.7,
+  "alphanumeric_bearing": ["apartment", "street_name"],
+  "dispatch_priority": {
+    "location": 1,
+    "victim_count": 2,
+    "apartment": 3
+  },
+  "retention_days": 90,
+  "stabilization_level": "Medium",
+  "deflection_window_s": 10.0,
+  "prohibited_patterns": [
+    "\\bofficers?\\s+are\\s+en\\s+route\\b",
+    "\\bunits?\\s+(are\\s+)?(en\\s+route|dispatched|responding|on\\s+the\\s+way)\\b",
+    "\\ben\\s+route\\b",
+    "\\bdispatch(ed|ing)?\\b",
+    "\\bon\\s+the\\s+way\\b",
+    "\\bresponding\\b",
+    "\\barriv(e|ing|al)\\b",
+    "\\bhelp\\s+is\\s+(coming|on\\s+the\\s+way)\\b",
+    "\\bminutes?\\s+(away|out)\\b",
+    "\\bwill\\s+arrive\\b"
+  ],
+  "model_id": "amazon.nova-micro-v1:0",
+  "unmapped_context_max_items": 50
+}

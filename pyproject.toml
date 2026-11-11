@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dispatcher-copilot"
+version = "0.1.0"
+description = "911 Dispatcher Copilot — real-time call-state assistant"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+aws = ["boto3", "amazon-transcribe"]
+dev = ["pytest", "hypothesis", "httpx"]
+demo = ["fastapi", "uvicorn[standard]", "websockets"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.hypothesis]
+max_examples = 100

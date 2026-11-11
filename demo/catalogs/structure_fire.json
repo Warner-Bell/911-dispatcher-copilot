@@ -1,0 +1,12 @@
+{
+  "incident_type": "structure_fire",
+  "fields": [
+    {"field_id": "street_number", "display_name": "Street number", "dispatch_priority": 1, "alphanumeric_bearing": true, "normalization_profile": "default"},
+    {"field_id": "street_name", "display_name": "Street name", "dispatch_priority": 2, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "city", "display_name": "City", "dispatch_priority": 3, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "callback_phone", "display_name": "Callback phone", "dispatch_priority": 4, "alphanumeric_bearing": true, "normalization_profile": "default"},
+    {"field_id": "caller_name", "display_name": "Caller name", "dispatch_priority": 5, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "occupants_inside", "display_name": "Occupants inside", "dispatch_priority": 6, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "building_type", "display_name": "Building type", "dispatch_priority": 7, "alphanumeric_bearing": false, "normalization_profile": "default"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "incident_type": "burglary",
+  "fields": [
+    {"field_id": "street_name", "display_name": "Street name", "dispatch_priority": 1, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "apartment", "display_name": "Apartment", "dispatch_priority": 2, "alphanumeric_bearing": true, "normalization_profile": "default"}
+  ]
+}

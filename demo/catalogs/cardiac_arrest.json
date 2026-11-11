@@ -1,0 +1,12 @@
+{
+  "incident_type": "cardiac_arrest",
+  "fields": [
+    {"field_id": "street_number", "display_name": "Street number", "dispatch_priority": 1, "alphanumeric_bearing": true, "normalization_profile": "default"},
+    {"field_id": "street_name", "display_name": "Street name", "dispatch_priority": 2, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "callback_phone", "display_name": "Callback phone", "dispatch_priority": 3, "alphanumeric_bearing": true, "normalization_profile": "default"},
+    {"field_id": "caller_name", "display_name": "Caller name", "dispatch_priority": 4, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "patient_age", "display_name": "Patient age", "dispatch_priority": 5, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "breathing", "display_name": "Breathing", "dispatch_priority": 6, "alphanumeric_bearing": false, "normalization_profile": "default"},
+    {"field_id": "aed_available", "display_name": "AED available", "dispatch_priority": 7, "alphanumeric_bearing": false, "normalization_profile": "default"}
+  ]
+}

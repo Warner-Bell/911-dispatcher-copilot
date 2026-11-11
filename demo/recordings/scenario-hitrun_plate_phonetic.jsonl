@@ -1,0 +1,285 @@
+{"t": 1.9519939087331295e-06, "kind": "start", "payload": {"clip": "demo/recordings/scenario-hitrun_plate_phonetic-retune.wav", "provenance": "SYNTHETIC", "layout": "stereo", "incident_type": "traffic", "catalog": {"incident_type": "traffic", "fields": [{"field_id": "street_name", "display_name": "Location", "dispatch_priority": 1, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "plate", "display_name": "Plate", "dispatch_priority": 2, "alphanumeric_bearing": true, "normalization_profile": "default"}, {"field_id": "nature", "display_name": "Nature", "dispatch_priority": 3, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "vehicle", "display_name": "Vehicle", "dispatch_priority": 4, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "direction", "display_name": "Direction of travel", "dispatch_priority": 5, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "victim_status", "display_name": "Victim status", "dispatch_priority": 6, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "suspect_description", "display_name": "Driver description", "dispatch_priority": 7, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "caller_name", "display_name": "Caller name", "dispatch_priority": 8, "alphanumeric_bearing": false, "normalization_profile": "default"}]}, "config": {"veto_threshold": 0.7, "alphanumeric_bearing": ["plate"]}, "region": "us-east-1", "session_epoch": "2026-09-16T21:44:15.235261+00:00", "headless": true, "autopilot": false}}
+{"t": 0.8809825029893545, "kind": "clock", "payload": {"audio_pos_s": 0.5}}
+{"t": 1.1285730739909923, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "91"}}
+{"t": 1.3905789889977314, "kind": "clock", "payload": {"audio_pos_s": 1.0}}
+{"t": 1.6392229289922398, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911"}}
+{"t": 1.9003058609960135, "kind": "clock", "payload": {"audio_pos_s": 1.5}}
+{"t": 2.191582125989953, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, where is your"}}
+{"t": 2.407802999994601, "kind": "clock", "payload": {"audio_pos_s": 2.0}}
+{"t": 2.691144666998298, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, where is your emerg"}}
+{"t": 2.9162495239870623, "kind": "clock", "payload": {"audio_pos_s": 2.5}}
+{"t": 3.123466714998358, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, where is your emergency"}}
+{"t": 3.3559895469952608, "kind": "final", "payload": {"item_id": "08d056389ba343be893ea2554c4a484e", "lane": "ch_0", "speaker": null, "text": "911, where is your emergency?", "min_conf": 0.9972, "item_confidences": [0.9998, 0.9987, 0.9972, 1.0, 1.0], "attribution": "channel-id", "start_s": 0.002, "end_s": 2.667}}
+{"t": 3.427412043994991, "kind": "clock", "payload": {"audio_pos_s": 3.0}}
+{"t": 3.932981933990959, "kind": "clock", "payload": {"audio_pos_s": 3.5}}
+{"t": 4.012000506991171, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car"}}
+{"t": 4.440652361998218, "kind": "clock", "payload": {"audio_pos_s": 4.0}}
+{"t": 4.524854953997419, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit"}}
+{"t": 4.8136458979861345, "kind": "turn", "payload": {"turn_id": "t1", "result": "COMPLETE", "latency_ms": 1456.8, "line_text": "Where is your emergency?", "line_form": "question", "addressed_field": "street_name", "faults": []}}
+{"t": 4.8142625609907554, "kind": "state", "payload": {"street_name": "never-asked", "plate": "never-asked", "nature": "never-asked", "vehicle": "never-asked", "direction": "never-asked", "victim_status": "never-asked", "suspect_description": "never-asked", "caller_name": "never-asked"}}
+{"t": 4.814740295987576, "kind": "open_fields", "payload": ["street_name", "plate", "nature", "vehicle", "direction", "victim_status", "suspect_description", "caller_name"]}
+{"t": 4.947824263988878, "kind": "clock", "payload": {"audio_pos_s": 4.5}}
+{"t": 5.02709747699555, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit someone in"}}
+{"t": 5.454783384993789, "kind": "clock", "payload": {"audio_pos_s": 5.0}}
+{"t": 5.5165635559969814, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit someone in the cross"}}
+{"t": 5.961315158987418, "kind": "clock", "payload": {"audio_pos_s": 5.5}}
+{"t": 5.965761936997296, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit someone in the crosswalk and"}}
+{"t": 6.46670705798897, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit someone in the crosswalk and drove off"}}
+{"t": 6.471045592988958, "kind": "clock", "payload": {"audio_pos_s": 6.0}}
+{"t": 6.953018388987402, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit someone in the crosswalk and drove off"}}
+{"t": 6.978752888986492, "kind": "clock", "payload": {"audio_pos_s": 6.5}}
+{"t": 7.442241980999825, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit someone in the crosswalk and drove off. I need help"}}
+{"t": 7.483899524988374, "kind": "clock", "payload": {"audio_pos_s": 7.0}}
+{"t": 7.935941122996155, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A car just hit someone in the crosswalk and drove off. I need help here"}}
+{"t": 7.9897940889932215, "kind": "clock", "payload": {"audio_pos_s": 7.5}}
+{"t": 8.341026639987831, "kind": "final", "payload": {"item_id": "9497da7a4bea4b5f997a1d3072f00a7e", "lane": "ch_1", "speaker": null, "text": "A car just hit someone in the crosswalk and drove off. I need help here.", "min_conf": 0.9995, "item_confidences": [0.9995, 0.9998, 1.0, 1.0, 0.9999, 1.0, 1.0, 0.9999, 0.9999, 0.9998, 1.0, 0.9998, 1.0, 0.9999, 0.9999], "attribution": "channel-id", "start_s": 2.787, "end_s": 7.647}}
+{"t": 8.497481634985888, "kind": "clock", "payload": {"audio_pos_s": 8.0}}
+{"t": 8.953782336990116, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person"}}
+{"t": 9.00350836799771, "kind": "clock", "payload": {"audio_pos_s": 8.5}}
+{"t": 9.497256754999398, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person hurt"}}
+{"t": 9.510839003996807, "kind": "clock", "payload": {"audio_pos_s": 9.0}}
+{"t": 10.004488671998843, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person hurt? What"}}
+{"t": 10.015776343992911, "kind": "clock", "payload": {"audio_pos_s": 9.5}}
+{"t": 10.33879657399666, "kind": "turn", "payload": {"turn_id": "t2", "result": "COMPLETE", "latency_ms": 1996.1, "line_text": "What is the street address where the pedestrian was hit?", "line_form": "question", "addressed_field": "street_name", "faults": []}}
+{"t": 10.339466514997184, "kind": "candidate", "payload": {"candidate_id": "t2-c0", "turn_id": "t2", "field": "nature", "classification": "writable", "value": "car hit someone in the crosswalk and drove off", "readings": [], "conf": [0.9995], "cites": ["9497da7a4bea4b5f997a1d3072f00a7e"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 10.339865068992367, "kind": "candidate", "payload": {"candidate_id": "t2-c1", "turn_id": "t2", "field": "victim_status", "classification": "writable", "value": "hit by car", "readings": [], "conf": [0.9995], "cites": ["9497da7a4bea4b5f997a1d3072f00a7e"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 10.340206043998478, "kind": "state", "payload": {"street_name": "never-asked", "plate": "never-asked", "nature": "asked-and-answered", "vehicle": "never-asked", "direction": "never-asked", "victim_status": "asked-and-answered", "suspect_description": "never-asked", "caller_name": "never-asked"}}
+{"t": 10.34060208799201, "kind": "open_fields", "payload": ["street_name", "plate", "vehicle", "direction", "suspect_description", "caller_name"]}
+{"t": 10.370901312999194, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person hurt? What is your"}}
+{"t": 10.52540470699023, "kind": "clock", "payload": {"audio_pos_s": 10.0}}
+{"t": 10.84548183598963, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person hurt? What is your location"}}
+{"t": 11.033813431989984, "kind": "clock", "payload": {"audio_pos_s": 10.5}}
+{"t": 11.188345017988468, "kind": "final", "payload": {"item_id": "6b64b33de97a4c95b82b5771bbfe13f6", "lane": "ch_0", "speaker": null, "text": "Is the person hurt? What is your location?", "min_conf": 0.9992, "item_confidences": [0.9998, 1.0, 1.0, 1.0, 0.9992, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 7.647, "end_s": 10.437}}
+{"t": 11.542066414986039, "kind": "clock", "payload": {"audio_pos_s": 11.0}}
+{"t": 11.996326243999647, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the cor"}}
+{"t": 12.050101644999813, "kind": "clock", "payload": {"audio_pos_s": 11.5}}
+{"t": 12.442802651989041, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the corner of 2"}}
+{"t": 12.55804240499856, "kind": "clock", "payload": {"audio_pos_s": 12.0}}
+{"t": 12.611090066988254, "kind": "turn", "payload": {"turn_id": "t3", "result": "COMPLETE", "latency_ms": 1422.0, "line_text": "What is the street address where the pedestrian was hit?", "line_form": "question", "addressed_field": "street_name", "faults": []}}
+{"t": 12.611596205999376, "kind": "state", "payload": {"street_name": "never-asked", "plate": "never-asked", "nature": "asked-and-answered", "vehicle": "never-asked", "direction": "never-asked", "victim_status": "asked-and-answered", "suspect_description": "never-asked", "caller_name": "never-asked"}}
+{"t": 12.611961566988612, "kind": "open_fields", "payload": ["street_name", "plate", "vehicle", "direction", "suspect_description", "caller_name"]}
+{"t": 12.932620152991149, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the corner of 2nd Avenue"}}
+{"t": 13.066143473988632, "kind": "clock", "payload": {"audio_pos_s": 12.5}}
+{"t": 13.465766508990782, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the corner of 2nd Avenue in Main"}}
+{"t": 13.572734715999104, "kind": "clock", "payload": {"audio_pos_s": 13.0}}
+{"t": 13.931153902987717, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the corner of 2nd Avenue in Main"}}
+{"t": 14.078694697993342, "kind": "clock", "payload": {"audio_pos_s": 13.5}}
+{"t": 14.480173240997829, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the corner of 2nd Avenue in Main. She's down"}}
+{"t": 14.586532563000219, "kind": "clock", "payload": {"audio_pos_s": 14.0}}
+{"t": 14.886697140987962, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the corner of 2nd Avenue in Main. She's down in the"}}
+{"t": 15.093187408987433, "kind": "clock", "payload": {"audio_pos_s": 14.5}}
+{"t": 15.383565068987082, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It's the corner of 2nd Avenue and Main. She's down in the crosswalk"}}
+{"t": 15.600276490993565, "kind": "clock", "payload": {"audio_pos_s": 15.0}}
+{"t": 15.88585051499831, "kind": "final", "payload": {"item_id": "ba33e052496443e28ee3520585a8e29f", "lane": "ch_1", "speaker": null, "text": "It's the corner of 2nd Avenue and Main. She's down in the crosswalk.", "min_conf": 0.7663, "item_confidences": [0.9996, 0.9999, 0.9999, 1.0, 0.9994, 1.0, 0.7663, 0.9961, 0.9993, 1.0, 1.0, 1.0, 0.9999], "attribution": "channel-id", "start_s": 10.607, "end_s": 14.987}}
+{"t": 16.12589611799922, "kind": "clock", "payload": {"audio_pos_s": 15.5}}
+{"t": 16.521504068994545, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Help is on the"}}
+{"t": 16.638285671986523, "kind": "clock", "payload": {"audio_pos_s": 16.0}}
+{"t": 16.887542736993055, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Help is on the way"}}
+{"t": 17.14779414399527, "kind": "clock", "payload": {"audio_pos_s": 16.5}}
+{"t": 17.329067313999985, "kind": "final", "payload": {"item_id": "a0b57e8c98dd47638c0b91ca26c2a549", "lane": "ch_0", "speaker": null, "text": "Help is on the way", "min_conf": 0.9987, "item_confidences": [0.9987, 0.9999, 0.9999, 1.0, 1.0], "attribution": "channel-id", "start_s": 15.007, "end_s": 16.357}}
+{"t": 17.657333813986043, "kind": "clock", "payload": {"audio_pos_s": 17.0}}
+{"t": 17.80460738900001, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a"}}
+{"t": 18.008337327992194, "kind": "turn", "payload": {"turn_id": "t4", "result": "COMPLETE", "latency_ms": 2121.3, "line_text": "What vehicle hit the pedestrian?", "line_form": "question", "addressed_field": "vehicle", "faults": []}}
+{"t": 18.00893392598664, "kind": "candidate", "payload": {"candidate_id": "t4-c0", "turn_id": "t4", "field": "street_name", "classification": "writable", "value": "corner of 2nd Avenue and Main", "readings": [], "conf": [0.7663], "cites": ["ba33e052496443e28ee3520585a8e29f"], "read_back_required": true, "writable": false, "presentation": {"field_id": "street_name", "classification": "writable", "covering_confidences": [0.7663], "source_text": "corner of 2nd Avenue and Main", "readings": [], "read_back_pending": true}}}
+{"t": 18.00935364799807, "kind": "candidate", "payload": {"candidate_id": "t4-c1", "turn_id": "t4", "field": "victim_status", "classification": "writable", "value": "down in the crosswalk", "readings": [], "conf": [0.7663], "cites": ["ba33e052496443e28ee3520585a8e29f"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 18.01020337099908, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "never-asked", "nature": "asked-and-answered", "vehicle": "never-asked", "direction": "never-asked", "victim_status": "asked-and-answered", "suspect_description": "never-asked", "caller_name": "never-asked"}}
+{"t": 18.010777556992252, "kind": "open_fields", "payload": ["plate", "vehicle", "direction", "suspect_description", "caller_name"]}
+{"t": 18.167106559994863, "kind": "clock", "payload": {"audio_pos_s": 17.5}}
+{"t": 18.336568480997812, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a look at the car"}}
+{"t": 18.675728657995933, "kind": "clock", "payload": {"audio_pos_s": 18.0}}
+{"t": 18.861818853998557, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a look at the car or the"}}
+{"t": 19.1842109089921, "kind": "clock", "payload": {"audio_pos_s": 18.5}}
+{"t": 19.365632961998926, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a look at the car or the plate"}}
+{"t": 19.521664738989784, "kind": "final", "payload": {"item_id": "65224ff99b7f41e6a3be3f688631c327", "lane": "ch_0", "speaker": null, "text": "Did you get a look at the car or the plate?", "min_conf": 0.9998, "item_confidences": [0.9998, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9999], "attribution": "channel-id", "start_s": 16.357, "end_s": 18.587}}
+{"t": 19.690613196988124, "kind": "clock", "payload": {"audio_pos_s": 19.0}}
+{"t": 20.199879935986246, "kind": "clock", "payload": {"audio_pos_s": 19.5}}
+{"t": 20.201955695985816, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes"}}
+{"t": 20.679077744993265, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the"}}
+{"t": 20.71052069599682, "kind": "clock", "payload": {"audio_pos_s": 20.0}}
+{"t": 21.10613561498758, "kind": "turn", "payload": {"turn_id": "t6", "result": "COMPLETE", "latency_ms": 1583.9, "line_text": "Which direction was the vehicle heading?", "line_form": "question", "addressed_field": "direction", "faults": []}}
+{"t": 21.106624005988124, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "never-asked", "nature": "asked-and-answered", "vehicle": "never-asked", "direction": "never-asked", "victim_status": "asked-and-answered", "suspect_description": "never-asked", "caller_name": "never-asked"}}
+{"t": 21.10753189199022, "kind": "open_fields", "payload": ["plate", "vehicle", "direction", "suspect_description", "caller_name"]}
+{"t": 21.181465449990355, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was add"}}
+{"t": 21.219096613000147, "kind": "clock", "payload": {"audio_pos_s": 20.5}}
+{"t": 21.689518892992055, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert"}}
+{"t": 21.727157411994995, "kind": "clock", "payload": {"audio_pos_s": 21.0}}
+{"t": 22.18543664799654, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert 4"}}
+{"t": 22.235347966998233, "kind": "clock", "payload": {"audio_pos_s": 21.5}}
+{"t": 22.613011163994088, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert 479"}}
+{"t": 22.741494780988432, "kind": "clock", "payload": {"audio_pos_s": 22.0}}
+{"t": 23.119813027995406, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert 479"}}
+{"t": 23.249568920989987, "kind": "clock", "payload": {"audio_pos_s": 22.5}}
+{"t": 23.578543169991462, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert 479. It was a"}}
+{"t": 23.759150686993962, "kind": "clock", "payload": {"audio_pos_s": 23.0}}
+{"t": 24.10997246998886, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert 479. It was a gray sedan"}}
+{"t": 24.26527907999116, "kind": "clock", "payload": {"audio_pos_s": 23.5}}
+{"t": 24.64006706699729, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert 479. It was a gray sedan"}}
+{"t": 24.73477554899, "kind": "final", "payload": {"item_id": "51ac8f516fdb49a284d2b67ef03d02bd", "lane": "ch_1", "speaker": null, "text": "Yes, the plate was Adam Robert 479. It was a gray sedan.", "min_conf": 0.994, "item_confidences": [0.9999, 0.9986, 0.9998, 1.0, 0.9993, 0.994, 0.9965, 0.9997, 1.0, 1.0, 0.9999, 0.9999], "attribution": "channel-id", "start_s": 18.687, "end_s": 23.707}}
+{"t": 24.771798490997753, "kind": "clock", "payload": {"audio_pos_s": 24.0}}
+{"t": 25.278552268995554, "kind": "clock", "payload": {"audio_pos_s": 24.5}}
+{"t": 25.34525761299301, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Adam Rober"}}
+{"t": 25.786765024997294, "kind": "clock", "payload": {"audio_pos_s": 25.0}}
+{"t": 25.8308480889973, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Adam Robert 4"}}
+{"t": 26.21238165498653, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Adam Robert 479"}}
+{"t": 26.293722515998525, "kind": "clock", "payload": {"audio_pos_s": 25.5}}
+{"t": 26.77026906098763, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Adam Robert 479"}}
+{"t": 26.774310868990142, "kind": "turn", "payload": {"turn_id": "t7", "result": "COMPLETE", "latency_ms": 2038.6, "line_text": "Which direction was the vehicle heading?", "line_form": "question", "addressed_field": "direction", "faults": []}}
+{"t": 26.774954288994195, "kind": "candidate", "payload": {"candidate_id": "t7-c0", "turn_id": "t7", "field": "plate", "classification": "writable", "value": "Adam Robert 479", "readings": [], "conf": [0.994], "cites": ["51ac8f516fdb49a284d2b67ef03d02bd"], "read_back_required": true, "writable": false, "presentation": {"field_id": "plate", "classification": "writable", "covering_confidences": [0.994], "source_text": "Adam Robert 479", "readings": [], "read_back_pending": true}}}
+{"t": 26.77533027199388, "kind": "candidate", "payload": {"candidate_id": "t7-c1", "turn_id": "t7", "field": "vehicle", "classification": "writable", "value": "gray sedan", "readings": [], "conf": [0.994], "cites": ["51ac8f516fdb49a284d2b67ef03d02bd"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 26.77581584599102, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "never-asked", "victim_status": "asked-and-answered", "suspect_description": "never-asked", "caller_name": "never-asked"}}
+{"t": 26.77622715898906, "kind": "open_fields", "payload": ["direction", "suspect_description", "caller_name"]}
+{"t": 26.799556821992155, "kind": "clock", "payload": {"audio_pos_s": 26.0}}
+{"t": 27.274148953991244, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Adam Robert 479 gray sedan"}}
+{"t": 27.306559963995824, "kind": "clock", "payload": {"audio_pos_s": 26.5}}
+{"t": 27.791442868998274, "kind": "final", "payload": {"item_id": "c226994b5d224ad88ffcbee38c560c3c", "lane": "ch_0", "speaker": null, "text": "Adam Robert 479 gray sedan.", "min_conf": 0.9964, "item_confidences": [0.9997, 0.9994, 0.9993, 0.9964, 0.9973], "attribution": "channel-id", "start_s": 23.727, "end_s": 26.667}}
+{"t": 27.816718307993142, "kind": "clock", "payload": {"audio_pos_s": 27.0}}
+{"t": 28.25977043999592, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Which direct"}}
+{"t": 28.322351548995357, "kind": "clock", "payload": {"audio_pos_s": 27.5}}
+{"t": 28.804763834996265, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Which direction did it"}}
+{"t": 28.830045763999806, "kind": "clock", "payload": {"audio_pos_s": 28.0}}
+{"t": 29.273975440999493, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Which direction did it flee"}}
+{"t": 29.337656427000184, "kind": "clock", "payload": {"audio_pos_s": 28.5}}
+{"t": 29.58092263499566, "kind": "final", "payload": {"item_id": "81c5a1e96f594042967eae8951234628", "lane": "ch_0", "speaker": null, "text": "Which direction did it flee?", "min_conf": 0.9996, "item_confidences": [0.9996, 0.9999, 1.0, 1.0, 0.9999], "attribution": "channel-id", "start_s": 26.687, "end_s": 28.527}}
+{"t": 29.844362897987594, "kind": "clock", "payload": {"audio_pos_s": 29.0}}
+{"t": 30.05680748198938, "kind": "turn", "payload": {"turn_id": "t8", "result": "COMPLETE", "latency_ms": 2264.7, "line_text": "Which direction was the vehicle heading?", "line_form": "question", "addressed_field": "direction", "faults": []}}
+{"t": 30.057228026998928, "kind": "candidate", "payload": {"candidate_id": "t8-c0", "turn_id": "t8", "field": "caller_name", "classification": "writable", "value": "Adam Robert", "readings": [], "conf": [0.9964], "cites": ["c226994b5d224ad88ffcbee38c560c3c"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 30.057778969989158, "kind": "candidate", "payload": {"candidate_id": "t8-c1", "turn_id": "t8", "field": "vehicle", "classification": "writable", "value": "479 gray sedan", "readings": [], "conf": [0.9964], "cites": ["c226994b5d224ad88ffcbee38c560c3c"], "read_back_required": true, "writable": false, "presentation": {"field_id": "vehicle", "classification": "writable", "covering_confidences": [0.9964], "source_text": "479 gray sedan", "readings": [], "read_back_pending": true}}}
+{"t": 30.058238500991138, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "never-asked", "victim_status": "asked-and-answered", "suspect_description": "never-asked", "caller_name": "asked-and-answered"}}
+{"t": 30.05874087898701, "kind": "open_fields", "payload": ["direction", "suspect_description"]}
+{"t": 30.30803706998995, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It fled"}}
+{"t": 30.351579155991203, "kind": "clock", "payload": {"audio_pos_s": 29.5}}
+{"t": 30.730868688988267, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It fled north"}}
+{"t": 30.858447939986945, "kind": "clock", "payload": {"audio_pos_s": 30.0}}
+{"t": 31.236508197995136, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It fled north, north"}}
+{"t": 31.36488088799524, "kind": "clock", "payload": {"audio_pos_s": 30.5}}
+{"t": 31.76651957599097, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It fled north northbound"}}
+{"t": 31.871450884995284, "kind": "clock", "payload": {"audio_pos_s": 31.0}}
+{"t": 32.19603077998909, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It fled north northbound on 2nd"}}
+{"t": 32.37847905298986, "kind": "clock", "payload": {"audio_pos_s": 31.5}}
+{"t": 32.7810594879993, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It fled north northbound on 2nd Avenue"}}
+{"t": 32.88657575799152, "kind": "clock", "payload": {"audio_pos_s": 32.0}}
+{"t": 33.158003313990775, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "It fled north northbound on 2nd Avenue"}}
+{"t": 33.37632400098664, "kind": "final", "payload": {"item_id": "177e8f4ad1954e7487eba939c4bbddc4", "lane": "ch_1", "speaker": null, "text": "It fled north northbound on 2nd Avenue.", "min_conf": 0.9991, "item_confidences": [0.9996, 0.9998, 0.9997, 0.9996, 1.0, 0.9991, 1.0], "attribution": "channel-id", "start_s": 28.617, "end_s": 32.187}}
+{"t": 33.39490952198685, "kind": "clock", "payload": {"audio_pos_s": 32.5}}
+{"t": 33.90170168199984, "kind": "clock", "payload": {"audio_pos_s": 33.0}}
+{"t": 33.958802276989445, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a"}}
+{"t": 34.34928950299218, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a look at the drive"}}
+{"t": 34.4099707009882, "kind": "clock", "payload": {"audio_pos_s": 33.5}}
+{"t": 34.88764571399952, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a look at the driver"}}
+{"t": 34.91708466799173, "kind": "clock", "payload": {"audio_pos_s": 34.0}}
+{"t": 35.18283968498872, "kind": "final", "payload": {"item_id": "c083b2f697f848cab22cd31d67952616", "lane": "ch_0", "speaker": null, "text": "Did you get a look at the driver?", "min_conf": 0.9997, "item_confidences": [0.9997, 0.9999, 0.9999, 1.0, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 32.207, "end_s": 33.947}}
+{"t": 35.42275846899429, "kind": "clock", "payload": {"audio_pos_s": 34.5}}
+{"t": 35.68437031599751, "kind": "turn", "payload": {"turn_id": "t10", "result": "COMPLETE", "latency_ms": 2303.8, "line_text": "Can you describe the driver or any occupants?", "line_form": "question", "addressed_field": "suspect_description", "faults": []}}
+{"t": 35.68486385999131, "kind": "candidate", "payload": {"candidate_id": "t10-c0", "turn_id": "t10", "field": "direction", "classification": "writable", "value": "north northbound on 2nd Avenue", "readings": [], "conf": [0.9991], "cites": ["177e8f4ad1954e7487eba939c4bbddc4"], "read_back_required": true, "writable": false, "presentation": {"field_id": "direction", "classification": "writable", "covering_confidences": [0.9991], "source_text": "north northbound on 2nd Avenue", "readings": [], "read_back_pending": true}}}
+{"t": 35.685142512986204, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "asked-and-answered", "victim_status": "asked-and-answered", "suspect_description": "never-asked", "caller_name": "asked-and-answered"}}
+{"t": 35.68542272699415, "kind": "open_fields", "payload": ["suspect_description"]}
+{"t": 35.732301939991885, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A man"}}
+{"t": 35.92919527798949, "kind": "clock", "payload": {"audio_pos_s": 35.0}}
+{"t": 36.31829357499373, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A man in a red"}}
+{"t": 36.43965039199975, "kind": "clock", "payload": {"audio_pos_s": 35.5}}
+{"t": 36.81825353199383, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A man in a red baseball"}}
+{"t": 36.94926820899127, "kind": "clock", "payload": {"audio_pos_s": 36.0}}
+{"t": 37.23504889299511, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A man in a red baseball cap"}}
+{"t": 37.45592086800025, "kind": "clock", "payload": {"audio_pos_s": 36.5}}
+{"t": 37.70539077698777, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A man in a red baseball cap may be"}}
+{"t": 37.964812969992636, "kind": "clock", "payload": {"audio_pos_s": 37.0}}
+{"t": 38.24259032998816, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A man in a red baseball cap may be in his"}}
+{"t": 38.47071772599884, "kind": "clock", "payload": {"audio_pos_s": 37.5}}
+{"t": 38.76653852699383, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "A man in a red baseball cap, maybe in his 30s"}}
+{"t": 38.97931233799318, "kind": "clock", "payload": {"audio_pos_s": 38.0}}
+{"t": 39.25492867299181, "kind": "final", "payload": {"item_id": "01cfc6d22d4543338ecbf18db4b35462", "lane": "ch_1", "speaker": null, "text": "A man in a red baseball cap, may be in his 30s.", "min_conf": 0.7651, "item_confidences": [0.9994, 0.9998, 0.9999, 0.9999, 0.9999, 1.0, 1.0, 0.7651, 0.8196, 1.0, 1.0, 0.9904], "attribution": "channel-id", "start_s": 34.047, "end_s": 37.947}}
+{"t": 39.48724266998761, "kind": "clock", "payload": {"audio_pos_s": 38.5}}
+{"t": 39.667210725994664, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is she"}}
+{"t": 39.99429843098915, "kind": "clock", "payload": {"audio_pos_s": 39.0}}
+{"t": 40.14555307899718, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is she conscious and"}}
+{"t": 40.50231446098769, "kind": "clock", "payload": {"audio_pos_s": 39.5}}
+{"t": 40.66060150098929, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is she conscious and breathing"}}
+{"t": 40.86422778299311, "kind": "final", "payload": {"item_id": "425971e0b94245e19b737bb6a94fbefb", "lane": "ch_0", "speaker": null, "text": "Is she conscious and breathing?", "min_conf": 0.9977, "item_confidences": [0.9995, 0.9999, 0.9999, 0.9977, 1.0], "attribution": "channel-id", "start_s": 37.887, "end_s": 39.637}}
+{"t": 41.008597750987974, "kind": "clock", "payload": {"audio_pos_s": 40.0}}
+{"t": 41.516334372994606, "kind": "clock", "payload": {"audio_pos_s": 40.5}}
+{"t": 41.669844436997664, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "She's moving"}}
+{"t": 41.83341970099718, "kind": "turn", "payload": {"turn_id": "t12", "result": "COMPLETE", "latency_ms": 2576.3, "line_text": "I have a man in a red baseball cap, possibly in his 30s. Correct?", "line_form": "restatement", "addressed_field": "suspect_description", "faults": []}}
+{"t": 41.83386678498937, "kind": "candidate", "payload": {"candidate_id": "t12-c0", "turn_id": "t12", "field": "suspect_description", "classification": "writable", "value": "A man in A red baseball cap, may be in his 30s", "readings": [], "conf": [0.7651], "cites": ["01cfc6d22d4543338ecbf18db4b35462"], "read_back_required": true, "writable": false, "presentation": {"field_id": "suspect_description", "classification": "writable", "covering_confidences": [0.7651], "source_text": "a man in a red baseball cap, may be in his 30s", "readings": [], "read_back_pending": true}}}
+{"t": 41.834459582998534, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "asked-and-answered", "victim_status": "asked-and-answered", "suspect_description": "asked-and-answered", "caller_name": "asked-and-answered"}}
+{"t": 41.83493754899246, "kind": "open_fields", "payload": []}
+{"t": 42.0231568809977, "kind": "clock", "payload": {"audio_pos_s": 41.0}}
+{"t": 42.10130139499961, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "She's moving a little"}}
+{"t": 42.53062825099914, "kind": "clock", "payload": {"audio_pos_s": 41.5}}
+{"t": 42.57442211799207, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "She's moving a little, but she'"}}
+{"t": 43.043448161988636, "kind": "clock", "payload": {"audio_pos_s": 42.0}}
+{"t": 43.114294014987536, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "She's moving a little, but she's bleeding"}}
+{"t": 43.55150429699279, "kind": "clock", "payload": {"audio_pos_s": 42.5}}
+{"t": 43.63450425698829, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "She's moving a little but she's bleeding from her head"}}
+{"t": 44.057940325990785, "kind": "clock", "payload": {"audio_pos_s": 43.0}}
+{"t": 44.14654457899451, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "She's moving a little but she's bleeding from her head"}}
+{"t": 44.453935754994745, "kind": "final", "payload": {"item_id": "47f46736541b4e6c82203c3c8b0f93f7", "lane": "ch_1", "speaker": null, "text": "She's moving a little, but she's bleeding from her head.", "min_conf": 0.9995, "item_confidences": [0.9995, 1.0, 1.0, 1.0, 0.9999, 0.9996, 0.9999, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 39.807, "end_s": 43.067}}
+{"t": 44.56606862899207, "kind": "clock", "payload": {"audio_pos_s": 43.5}}
+{"t": 45.04510115098674, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Keep her still"}}
+{"t": 45.07373527099844, "kind": "clock", "payload": {"audio_pos_s": 44.0}}
+{"t": 45.562997582994285, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Keep her still. Don'"}}
+{"t": 45.580344067988335, "kind": "clock", "payload": {"audio_pos_s": 44.5}}
+{"t": 46.02290551598708, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Keep her still. Don't move her"}}
+{"t": 46.08606058599253, "kind": "clock", "payload": {"audio_pos_s": 45.0}}
+{"t": 46.54389588799677, "kind": "final", "payload": {"item_id": "192114889a1a47a29d127287b6f671c5", "lane": "ch_0", "speaker": null, "text": "Keep her still, don't move her.", "min_conf": 0.8017, "item_confidences": [0.9932, 0.9593, 0.9978, 0.8017, 1.0, 0.9999], "attribution": "channel-id", "start_s": 43.167, "end_s": 45.147}}
+{"t": 46.59495852899272, "kind": "clock", "payload": {"audio_pos_s": 45.5}}
+{"t": 47.10731944598956, "kind": "clock", "payload": {"audio_pos_s": 46.0}}
+{"t": 47.148358860999, "kind": "turn", "payload": {"turn_id": "t14", "result": "COMPLETE", "latency_ms": 2693.4, "line_text": "The victim is conscious, moving, and bleeding from her head. Correct?", "line_form": "restatement", "addressed_field": "victim_status", "faults": []}}
+{"t": 47.148829744997784, "kind": "candidate", "payload": {"candidate_id": "t14-c0", "turn_id": "t14", "field": "victim_status", "classification": "writable", "value": "bleeding from head, moving", "readings": [], "conf": [0.9995], "cites": ["47f46736541b4e6c82203c3c8b0f93f7"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 47.149208496994106, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "asked-and-answered", "victim_status": "asked-and-answered", "suspect_description": "asked-and-answered", "caller_name": "asked-and-answered"}}
+{"t": 47.14967402399634, "kind": "open_fields", "payload": []}
+{"t": 47.151269108988345, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Can I get your"}}
+{"t": 47.61776678699243, "kind": "clock", "payload": {"audio_pos_s": 46.5}}
+{"t": 47.66508928498661, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Can I get your name"}}
+{"t": 48.02298950299155, "kind": "final", "payload": {"item_id": "809ee3dd869c4fb59a11d5aefb21b3bd", "lane": "ch_0", "speaker": null, "text": "Can I get your name?", "min_conf": 0.997, "item_confidences": [0.997, 0.9999, 0.9998, 0.9999, 1.0], "attribution": "channel-id", "start_s": 45.247, "end_s": 46.587}}
+{"t": 48.127159072988434, "kind": "clock", "payload": {"audio_pos_s": 47.0}}
+{"t": 48.619698845999665, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My name"}}
+{"t": 48.635802057993715, "kind": "clock", "payload": {"audio_pos_s": 47.5}}
+{"t": 49.1209837179922, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My name is E"}}
+{"t": 49.14270115298859, "kind": "clock", "payload": {"audio_pos_s": 48.0}}
+{"t": 49.621568685994134, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My name is Elena Re"}}
+{"t": 49.65424026599794, "kind": "clock", "payload": {"audio_pos_s": 48.5}}
+{"t": 49.86959698199644, "kind": "turn", "payload": {"turn_id": "t16", "result": "COMPLETE", "latency_ms": 1845.3, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 49.870214522990864, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "asked-and-answered", "victim_status": "asked-and-answered", "suspect_description": "asked-and-answered", "caller_name": "asked-and-answered"}}
+{"t": 49.87060318099975, "kind": "open_fields", "payload": []}
+{"t": 50.14982846198836, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My name is Elena Ruiz"}}
+{"t": 50.16142469199258, "kind": "clock", "payload": {"audio_pos_s": 49.0}}
+{"t": 50.30817323399242, "kind": "final", "payload": {"item_id": "68e8084ca6c7417196e922bf9c88f391", "lane": "ch_1", "speaker": null, "text": "My name is Elena Ruiz.", "min_conf": 0.4459, "item_confidences": [0.9999, 1.0, 1.0, 0.9953, 0.4459], "attribution": "channel-id", "start_s": 46.697, "end_s": 48.927}}
+{"t": 50.668763934998424, "kind": "clock", "payload": {"audio_pos_s": 49.5}}
+{"t": 51.024591715991846, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Thank you"}}
+{"t": 51.176235063991044, "kind": "clock", "payload": {"audio_pos_s": 50.0}}
+{"t": 51.44923184700019, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Thank you, Ele"}}
+{"t": 51.683957089990145, "kind": "clock", "payload": {"audio_pos_s": 50.5}}
+{"t": 51.93456453598628, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Thank you, Elena"}}
+{"t": 52.19341723898833, "kind": "clock", "payload": {"audio_pos_s": 51.0}}
+{"t": 52.46329531799711, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Thank you, Elena, medic"}}
+{"t": 52.664585047998116, "kind": "turn", "payload": {"turn_id": "t17", "result": "COMPLETE", "latency_ms": 2355.8, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 52.66538001698791, "kind": "candidate", "payload": {"candidate_id": "t17-c0", "turn_id": "t17", "field": "caller_name", "classification": "vetoed", "value": "Elena Ruiz", "readings": [], "conf": [0.4459], "cites": ["68e8084ca6c7417196e922bf9c88f391"], "read_back_required": false, "writable": false, "presentation": {"field_id": "caller_name", "classification": "vetoed", "covering_confidences": [0.4459], "source_text": "Elena Ruiz", "readings": [], "read_back_pending": false}}}
+{"t": 52.66713111900026, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "asked-and-answered", "victim_status": "asked-and-answered", "suspect_description": "asked-and-answered", "caller_name": "asked-and-deflected"}}
+{"t": 52.66745410399744, "kind": "open_fields", "payload": ["caller_name"]}
+{"t": 52.70092514499265, "kind": "clock", "payload": {"audio_pos_s": 51.5}}
+{"t": 52.99174200699781, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Thank you, Elena, medics and police"}}
+{"t": 53.20796480799618, "kind": "clock", "payload": {"audio_pos_s": 52.0}}
+{"t": 53.49158293599612, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Thank you, Elena. Medics and police are almost"}}
+{"t": 53.71568366298743, "kind": "clock", "payload": {"audio_pos_s": 52.5}}
+{"t": 53.91605419199914, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Thank you, Elena. Medics and police are almost there"}}
+{"t": 54.222951135991025, "kind": "clock", "payload": {"audio_pos_s": 53.0}}
+{"t": 54.27803046199551, "kind": "final", "payload": {"item_id": "804795c4c5af4011b40b2b6c1cd9b703", "lane": "ch_0", "speaker": null, "text": "Thank you, Elena. Medics and police are almost there.", "min_conf": 0.9961, "item_confidences": [0.9999, 0.9999, 0.9962, 0.9961, 1.0, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 49.007, "end_s": 52.747}}
+{"t": 54.728520983990165, "kind": "clock", "payload": {"audio_pos_s": 53.5}}
+{"t": 54.866665882000234, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK"}}
+{"t": 55.2390883009939, "kind": "clock", "payload": {"audio_pos_s": 54.0}}
+{"t": 55.42149595498631, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK, please"}}
+{"t": 55.74938211598783, "kind": "clock", "payload": {"audio_pos_s": 54.5}}
+{"t": 55.92301882599713, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK, please hurry"}}
+{"t": 56.24394729798951, "kind": "turn", "payload": {"turn_id": "t18", "result": "COMPLETE", "latency_ms": 1965.4, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 56.24486846999207, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "asked-and-answered", "victim_status": "asked-and-answered", "suspect_description": "asked-and-answered", "caller_name": "asked-and-deflected"}}
+{"t": 56.24544001100003, "kind": "open_fields", "payload": ["caller_name"]}
+{"t": 56.260131487986655, "kind": "clock", "payload": {"audio_pos_s": 55.0}}
+{"t": 56.33487590799632, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK, please hurry. There's"}}
+{"t": 56.766974511992885, "kind": "clock", "payload": {"audio_pos_s": 55.5}}
+{"t": 56.842236999000306, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK, please hurry. There's a lot of"}}
+{"t": 57.51376776798861, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "OK, please hurry. There's a lot of blood"}}
+{"t": 57.58887248398969, "kind": "final", "payload": {"item_id": "061663a54c104d66ab82515340f2ff63", "lane": "ch_1", "speaker": null, "text": "OK, please hurry. There's a lot of blood.", "min_conf": 0.9644, "item_confidences": [0.9887, 0.9644, 0.9999, 0.9966, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 52.847, "end_s": 55.852}}
+{"t": 58.82901899199351, "kind": "turn", "payload": {"turn_id": "t19", "result": "COMPLETE", "latency_ms": 1239.5, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 58.829476916987915, "kind": "state", "payload": {"street_name": "asked-and-answered", "plate": "asked-and-answered", "nature": "asked-and-answered", "vehicle": "asked-and-answered", "direction": "asked-and-answered", "victim_status": "asked-and-answered", "suspect_description": "asked-and-answered", "caller_name": "asked-and-deflected"}}
+{"t": 58.82977904099971, "kind": "open_fields", "payload": ["caller_name"]}
+{"t": 58.83329956200032, "kind": "end", "payload": {"finals": 19, "turns": 14, "candidates": 12, "confirms": 0, "error": null}}

@@ -1,0 +1,177 @@
+{
+ "clip": "real_call_02.mp3",
+ "duration_s": 133.9,
+ "model": "faster-whisper small.en int8",
+ "segments": [
+  {
+   "start": 0.37,
+   "end": 4.37,
+   "text": "Westcom 911, what is the address of your emergency?"
+  },
+  {
+   "start": 4.37,
+   "end": 7.37,
+   "text": "It's 15400 Emerald Isle Drive in Clive."
+  },
+  {
+   "start": 7.37,
+   "end": 10.37,
+   "text": "Okay, verify that address for confirmation, please."
+  },
+  {
+   "start": 10.37,
+   "end": 14.37,
+   "text": "Yeah, sure, it's 15400 Emerald Isle Drive in Clive."
+  },
+  {
+   "start": 14.37,
+   "end": 16.37,
+   "text": "Okay, what is your full name?"
+  },
+  {
+   "start": 16.37,
+   "end": 18.37,
+   "text": "Janet Sess."
+  },
+  {
+   "start": 18.37,
+   "end": 19.37,
+   "text": "And a good phone number for you."
+  },
+  {
+   "start": 19.37,
+   "end": 22.37,
+   "text": "641-555-9214."
+  },
+  {
+   "start": 22.37,
+   "end": 24.37,
+   "text": "Okay, tell me exactly what happened."
+  },
+  {
+   "start": 24.37,
+   "end": 28.37,
+   "text": "Oh, I just got home from work, and there's smoke and flames coming out of the side of my house."
+  },
+  {
+   "start": 28.37,
+   "end": 33.37,
+   "text": "My husband's still at work, so I don't know if there's going to be inside the house, but I don't know what's going on."
+  },
+  {
+   "start": 33.37,
+   "end": 39.37,
+   "text": "Okay, I need you to exit the house as quickly as you can. I'm going to work through some questions here while I get the fire department started."
+  },
+  {
+   "start": 39.37,
+   "end": 46.37,
+   "text": "Okay, I'm outside. Oh my gosh, no. My son got dropped off by the bus from school. He's probably inside with the dog. I need to go in and get him."
+  },
+  {
+   "start": 46.37,
+   "end": 53.37,
+   "text": "Okay, Janet, I don't want you to go inside. We're going to let the officers and the responders know that the son might be inside. Do you know where he is?"
+  },
+  {
+   "start": 53.37,
+   "end": 56.37,
+   "text": "He might be in his bedroom. I don't know. They could be down in the basement."
+  },
+  {
+   "start": 56.37,
+   "end": 58.37,
+   "text": "Okay, where is his bedroom?"
+  },
+  {
+   "start": 58.37,
+   "end": 62.37,
+   "text": "His bedroom's up on the top floor. It's in the northeast corner of the house."
+  },
+  {
+   "start": 62.37,
+   "end": 69.65,
+   "text": "I'm going to ask some questions here with you while the fire department gets started. Again, I need you to stay outside, okay?"
+  },
+  {
+   "start": 69.65,
+   "end": 73.99,
+   "text": "Okay, but they need to hurry because I'm really worried about my son."
+  },
+  {
+   "start": 73.99,
+   "end": 76.99,
+   "text": "Okay, they are on the way. How many floors or stories are there?"
+  },
+  {
+   "start": 76.99,
+   "end": 79.99,
+   "text": "It's just a single-family house with a detached garage."
+  },
+  {
+   "start": 79.99,
+   "end": 83.99,
+   "text": "Okay, and what type of building is involved?"
+  },
+  {
+   "start": 83.99,
+   "end": 87.72,
+   "text": "It's just a single-family home."
+  },
+  {
+   "start": 87.72,
+   "end": 89.72,
+   "text": "And like I said, they are on the way, okay?"
+  },
+  {
+   "start": 89.72,
+   "end": 91.72,
+   "text": "Okay, but they need to hurry."
+  },
+  {
+   "start": 91.72,
+   "end": 96.03,
+   "text": "I know, I know. Just a couple more questions here, okay?"
+  },
+  {
+   "start": 96.03,
+   "end": 101.03,
+   "text": "The fire department is being sent. Stay on the line. I need to gather some more information."
+  },
+  {
+   "start": 101.03,
+   "end": 102.03,
+   "text": "Okay."
+  },
+  {
+   "start": 102.03,
+   "end": 106.03,
+   "text": "Do not try to put the fire out. Do not carry out anything that is on fire."
+  },
+  {
+   "start": 106.03,
+   "end": 110.76,
+   "text": "And I need to confirm. Are you out of the building?"
+  },
+  {
+   "start": 110.76,
+   "end": 112.76,
+   "text": "Yeah, I'm standing out in the driveway."
+  },
+  {
+   "start": 112.76,
+   "end": 121.18,
+   "text": "Okay. Again, I'm just getting information here to tell our responders about where your son might be, okay?"
+  },
+  {
+   "start": 121.18,
+   "end": 122.18,
+   "text": "Okay."
+  },
+  {
+   "start": 122.18,
+   "end": 127.18,
+   "text": "Janet, please meet with the first arriving emergency vehicle and inform them if any people or..."
+  }
+ ]
+}

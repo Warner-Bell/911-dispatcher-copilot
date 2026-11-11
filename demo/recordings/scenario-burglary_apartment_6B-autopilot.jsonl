@@ -1,0 +1,290 @@
+{"t": 1.5739933587610722e-06, "kind": "start", "payload": {"clip": "demo/recordings/scenario-burglary_apartment_6B-autopilot.wav", "provenance": "SYNTHETIC", "layout": "stereo", "incident_type": "burglary", "catalog": {"incident_type": "burglary", "fields": [{"field_id": "street_name", "display_name": "Address", "dispatch_priority": 1, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "apartment", "display_name": "Apartment", "dispatch_priority": 2, "alphanumeric_bearing": true, "normalization_profile": "default"}, {"field_id": "nature", "display_name": "Nature", "dispatch_priority": 3, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "suspect_location", "display_name": "Suspect inside?", "dispatch_priority": 4, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "suspect_description", "display_name": "Suspect description", "dispatch_priority": 5, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "weapon", "display_name": "Weapon", "dispatch_priority": 6, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "vehicle", "display_name": "Vehicle", "dispatch_priority": 7, "alphanumeric_bearing": false, "normalization_profile": "default"}, {"field_id": "caller_name", "display_name": "Caller name", "dispatch_priority": 8, "alphanumeric_bearing": false, "normalization_profile": "default"}]}, "config": {"veto_threshold": 0.7, "alphanumeric_bearing": ["apartment"]}, "region": "us-east-1", "session_epoch": "2026-09-16T01:45:05.019238+00:00", "headless": false, "autopilot": true}}
+{"t": 1.916983971997979, "kind": "clock", "payload": {"audio_pos_s": 0.5}}
+{"t": 2.2069991119933547, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "91"}}
+{"t": 2.4254151999994065, "kind": "clock", "payload": {"audio_pos_s": 1.0}}
+{"t": 2.6652035439983592, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911"}}
+{"t": 2.932622258995252, "kind": "clock", "payload": {"audio_pos_s": 1.5}}
+{"t": 3.2128946139928303, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, what is your"}}
+{"t": 3.4373499709981843, "kind": "clock", "payload": {"audio_pos_s": 2.0}}
+{"t": 3.648903863999294, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, what is your emerg"}}
+{"t": 3.946536986994033, "kind": "clock", "payload": {"audio_pos_s": 2.5}}
+{"t": 4.094268303997524, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "911, what is your emergency"}}
+{"t": 4.337625231994025, "kind": "final", "payload": {"item_id": "22403aa46d5d4ef59b8d6e9909740f63", "lane": "ch_0", "speaker": null, "text": "911, what is your emergency?", "min_conf": 0.9968, "item_confidences": [0.9997, 0.9968, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 0.002, "end_s": 2.667}}
+{"t": 4.452339108996966, "kind": "clock", "payload": {"audio_pos_s": 3.0}}
+{"t": 4.959577106994402, "kind": "clock", "payload": {"audio_pos_s": 3.5}}
+{"t": 5.031945398994139, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is"}}
+{"t": 5.415135104994988, "kind": "turn", "payload": {"turn_id": "t1", "result": "COMPLETE", "latency_ms": 1077.3, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 5.415194053995947, "kind": "state", "payload": {"street_name": "never-asked", "apartment": "never-asked", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 5.415227805999166, "kind": "open_fields", "payload": ["street_name", "apartment", "nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 5.465151404998323, "kind": "clock", "payload": {"audio_pos_s": 4.0}}
+{"t": 5.492856671997288, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is breaking"}}
+{"t": 5.971120961999986, "kind": "clock", "payload": {"audio_pos_s": 4.5}}
+{"t": 6.0065835189961945, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is breaking into my home"}}
+{"t": 6.478625991992885, "kind": "clock", "payload": {"audio_pos_s": 5.0}}
+{"t": 6.512733433999529, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is breaking into my home right now"}}
+{"t": 6.964408016996458, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is breaking into my home right now."}}
+{"t": 6.985050054994645, "kind": "clock", "payload": {"audio_pos_s": 5.5}}
+{"t": 7.4268016449932475, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is breaking into my home right now. Please send the"}}
+{"t": 7.4913314409932354, "kind": "clock", "payload": {"audio_pos_s": 6.0}}
+{"t": 7.978200659999857, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is breaking into my home right now. Please send the police"}}
+{"t": 7.997863812997821, "kind": "clock", "payload": {"audio_pos_s": 6.5}}
+{"t": 8.465625667995482, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Someone is breaking into my home right now. Please send the police"}}
+{"t": 8.50540909699339, "kind": "clock", "payload": {"audio_pos_s": 7.0}}
+{"t": 8.609442892993684, "kind": "final", "payload": {"item_id": "fa3abba0761245888dba68ea32c245a5", "lane": "ch_1", "speaker": null, "text": "Someone is breaking into my home right now. Please send the police.", "min_conf": 0.998, "item_confidences": [0.9997, 0.9999, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.998, 0.9999, 1.0, 1.0], "attribution": "channel-id", "start_s": 2.767, "end_s": 6.747}}
+{"t": 8.951449552994745, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Officers"}}
+{"t": 9.01684633599507, "kind": "clock", "payload": {"audio_pos_s": 7.5}}
+{"t": 9.460366753999551, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Officers are on the way"}}
+{"t": 9.5231790359976, "kind": "clock", "payload": {"audio_pos_s": 8.0}}
+{"t": 9.686546263998025, "kind": "turn", "payload": {"turn_id": "t2", "result": "COMPLETE", "latency_ms": 1076.9, "line_text": "What is the street name of the location?", "line_form": "question", "addressed_field": "street_name", "faults": ["unknown-cite:i1", "unknown-cite:i1", "unknown-cite:i1"]}}
+{"t": 9.686761714998283, "kind": "state", "payload": {"street_name": "never-asked", "apartment": "never-asked", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 9.686851269994804, "kind": "open_fields", "payload": ["street_name", "apartment", "nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 10.011110752995592, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Officers are on the way"}}
+{"t": 10.03110182799719, "kind": "clock", "payload": {"audio_pos_s": 8.5}}
+{"t": 10.201834746992972, "kind": "final", "payload": {"item_id": "a64ed2fb21ab4b2f961d288f082d1f54", "lane": "ch_0", "speaker": null, "text": "Officers are on the way.", "min_conf": 0.9991, "item_confidences": [0.9991, 1.0, 1.0, 0.9999, 1.0], "attribution": "channel-id", "start_s": 6.687, "end_s": 8.347}}
+{"t": 10.536312098993221, "kind": "clock", "payload": {"audio_pos_s": 9.0}}
+{"t": 10.703854451996449, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What is the"}}
+{"t": 11.04207258799579, "kind": "clock", "payload": {"audio_pos_s": 9.5}}
+{"t": 11.074873129997286, "kind": "turn", "payload": {"turn_id": "t3", "result": "COMPLETE", "latency_ms": 872.8, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 11.074940544996934, "kind": "state", "payload": {"street_name": "never-asked", "apartment": "never-asked", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 11.074976362993766, "kind": "open_fields", "payload": ["street_name", "apartment", "nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 11.215376543994353, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What is the address"}}
+{"t": 11.384659637995355, "kind": "final", "payload": {"item_id": "120bf4b74c5c440e9413d1ed6928d7e0", "lane": "ch_0", "speaker": null, "text": "What is the address?", "min_conf": 0.998, "item_confidences": [0.998, 0.9996, 0.9998, 0.9997], "attribution": "channel-id", "start_s": 8.367, "end_s": 9.637}}
+{"t": 11.548738923993369, "kind": "clock", "payload": {"audio_pos_s": 10.0}}
+{"t": 12.047150437996606, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm at"}}
+{"t": 12.057895750993339, "kind": "clock", "payload": {"audio_pos_s": 10.5}}
+{"t": 12.196872103995702, "kind": "turn", "payload": {"turn_id": "t4", "result": "COMPLETE", "latency_ms": 812.1, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 12.19693374599592, "kind": "state", "payload": {"street_name": "never-asked", "apartment": "never-asked", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 12.19696100699366, "kind": "open_fields", "payload": ["street_name", "apartment", "nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 12.563116940997133, "kind": "clock", "payload": {"audio_pos_s": 11.0}}
+{"t": 12.643900077993749, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm at 14"}}
+{"t": 13.045567484994535, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm at 1420 Maple"}}
+{"t": 13.070394437992945, "kind": "clock", "payload": {"audio_pos_s": 11.5}}
+{"t": 13.51076899299369, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm at 1420 Maple Street"}}
+{"t": 13.576204903998587, "kind": "clock", "payload": {"audio_pos_s": 12.0}}
+{"t": 14.017008829992847, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm at 1420 Maple Street, apartment"}}
+{"t": 14.082865706994198, "kind": "clock", "payload": {"audio_pos_s": 12.5}}
+{"t": 14.529987855996296, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm at 1420 Maple Street, apartment 6B"}}
+{"t": 14.591356127995823, "kind": "clock", "payload": {"audio_pos_s": 13.0}}
+{"t": 15.04737166799896, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm at 1420 Maple Street, apartment 6B"}}
+{"t": 15.09837348399742, "kind": "clock", "payload": {"audio_pos_s": 13.5}}
+{"t": 15.197713605994068, "kind": "final", "payload": {"item_id": "804ff96bd6bc499c91ab5540130eeee0", "lane": "ch_1", "speaker": null, "text": "I'm at 1420 Maple Street, apartment 6B.", "min_conf": 0.9958, "item_confidences": [0.9992, 0.9999, 0.9958, 0.9999, 0.9999, 0.9962, 0.9989], "attribution": "channel-id", "start_s": 9.727, "end_s": 13.317}}
+{"t": 15.606540084998414, "kind": "clock", "payload": {"audio_pos_s": 14.0}}
+{"t": 15.784716864000075, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Got it"}}
+{"t": 16.088074112994946, "kind": "final", "payload": {"item_id": "0a5ae28e6fcd4e8a8f9f4003dd26d102", "lane": "ch_0", "speaker": null, "text": "Got it.", "min_conf": 0.9985, "item_confidences": [0.9985, 0.9997], "attribution": "channel-id", "start_s": 13.337, "end_s": 14.187}}
+{"t": 16.114549197998713, "kind": "clock", "payload": {"audio_pos_s": 14.5}}
+{"t": 16.41560376099369, "kind": "turn", "payload": {"turn_id": "t5", "result": "COMPLETE", "latency_ms": 1217.5, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 16.415663500993105, "kind": "candidate", "payload": {"candidate_id": "t5-c0", "turn_id": "t5", "field": "street_name", "classification": "writable", "value": "1420", "readings": [], "conf": [0.9958], "cites": ["804ff96bd6bc499c91ab5540130eeee0"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 16.41570330799732, "kind": "candidate", "payload": {"candidate_id": "t5-c1", "turn_id": "t5", "field": "apartment", "classification": "writable", "value": "6B", "readings": [], "conf": [0.9958], "cites": ["804ff96bd6bc499c91ab5540130eeee0"], "read_back_required": true, "writable": false, "presentation": {"field_id": "apartment", "classification": "writable", "covering_confidences": [0.9958], "source_text": "6B", "readings": [], "read_back_pending": true}}}
+{"t": 16.415739904994552, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 16.41576320099557, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 16.6209584659955, "kind": "clock", "payload": {"audio_pos_s": 15.0}}
+{"t": 16.652475061993755, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person"}}
+{"t": 17.101270826999098, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person still"}}
+{"t": 17.127740413998254, "kind": "clock", "payload": {"audio_pos_s": 15.5}}
+{"t": 17.574867067000014, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person still inside right"}}
+{"t": 17.63361892199464, "kind": "clock", "payload": {"audio_pos_s": 16.0}}
+{"t": 18.129248812998412, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is the person still inside right now"}}
+{"t": 18.140766264994454, "kind": "clock", "payload": {"audio_pos_s": 16.5}}
+{"t": 18.416307970997877, "kind": "final", "payload": {"item_id": "869820d324d140fab1d15f3c12a6002c", "lane": "ch_0", "speaker": null, "text": "Is the person still inside right now?", "min_conf": 0.9995, "item_confidences": [0.9995, 0.9999, 1.0, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 14.207, "end_s": 16.527}}
+{"t": 18.647362509997038, "kind": "clock", "payload": {"audio_pos_s": 17.0}}
+{"t": 19.130330838997907, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes"}}
+{"t": 19.15313874299318, "kind": "clock", "payload": {"audio_pos_s": 17.5}}
+{"t": 19.176928780994785, "kind": "confirm", "payload": {"candidate_id": "t5-c0", "confirmation_id": "42b8d52b50244be69dea4a27ee7171a0", "actor": "SIMULATED"}}
+{"t": 19.176986061997013, "kind": "cad_write", "payload": {"attempt_id": "a-42b8d52b50244be69dea4a27ee7171a0", "confirmation_id": "42b8d52b50244be69dea4a27ee7171a0", "field": "street_name", "value": "1420", "outcome": "pending"}}
+{"t": 19.480149289993278, "kind": "turn", "payload": {"turn_id": "t7", "result": "COMPLETE", "latency_ms": 1063.7, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 19.48020801999519, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 19.480220549994556, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 19.52974393799377, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, I think"}}
+{"t": 19.657984688994475, "kind": "clock", "payload": {"audio_pos_s": 18.0}}
+{"t": 20.037359234993346, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, I think he's still"}}
+{"t": 20.163845683993713, "kind": "cad_write", "payload": {"attempt_id": "a-42b8d52b50244be69dea4a27ee7171a0", "confirmation_id": "42b8d52b50244be69dea4a27ee7171a0", "field": "street_name", "value": "1420", "outcome": "written"}}
+{"t": 20.163919187994907, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 20.163956560994848, "kind": "clock", "payload": {"audio_pos_s": 18.5}}
+{"t": 20.543476193997776, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, I think he's still inside"}}
+{"t": 20.672039911994943, "kind": "clock", "payload": {"audio_pos_s": 19.0}}
+{"t": 21.053079137993336, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Yes, I think he's still inside"}}
+{"t": 21.107540216995403, "kind": "final", "payload": {"item_id": "ce8ca752997a4aeb939c2636e2d0e394", "lane": "ch_1", "speaker": null, "text": "Yes, I think he's still inside.", "min_conf": 0.9995, "item_confidences": [0.9999, 1.0, 1.0, 0.9995, 1.0, 1.0], "attribution": "channel-id", "start_s": 16.607, "end_s": 19.147}}
+{"t": 21.11320959599834, "kind": "readback", "payload": {"candidate_id": "t5-c1", "outcome": "caller-confirmed", "actor": "SIMULATED"}}
+{"t": 21.113333292996685, "kind": "candidate", "payload": {"candidate_id": "t5-c1", "turn_id": "t5", "field": "apartment", "classification": "writable", "value": "6B", "readings": [], "conf": [0.9958], "cites": ["804ff96bd6bc499c91ab5540130eeee0"], "read_back_required": true, "writable": true, "presentation": null}}
+{"t": 21.17908074699517, "kind": "clock", "payload": {"audio_pos_s": 19.5}}
+{"t": 21.636262159998296, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm hi"}}
+{"t": 21.687152961996617, "kind": "clock", "payload": {"audio_pos_s": 20.0}}
+{"t": 22.102143690994126, "kind": "turn", "payload": {"turn_id": "t8", "result": "COMPLETE", "latency_ms": 994.3, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 22.102267101996404, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 22.102321481994295, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 22.172806912996748, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm hiding in the bedro"}}
+{"t": 22.192918146996817, "kind": "clock", "payload": {"audio_pos_s": 20.5}}
+{"t": 22.6310810319992, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm hiding in the bedroom close"}}
+{"t": 22.700339758994232, "kind": "clock", "payload": {"audio_pos_s": 21.0}}
+{"t": 23.139338302993565, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I'm hiding in the bedroom closet"}}
+{"t": 23.206834514996444, "kind": "clock", "payload": {"audio_pos_s": 21.5}}
+{"t": 23.386048345993913, "kind": "final", "payload": {"item_id": "ee5b55075eae46c5bb7949614fd5b9e9", "lane": "ch_1", "speaker": null, "text": "I'm hiding in the bedroom closet.", "min_conf": 0.9991, "item_confidences": [0.9991, 1.0, 1.0, 1.0, 0.9999, 1.0], "attribution": "channel-id", "start_s": 19.167, "end_s": 21.387}}
+{"t": 23.713658806998865, "kind": "clock", "payload": {"audio_pos_s": 22.0}}
+{"t": 23.717320182993717, "kind": "confirm", "payload": {"candidate_id": "t5-c1", "confirmation_id": "237c2711b93e414fa28e98de9bc39a42", "actor": "SIMULATED"}}
+{"t": 23.717403760994785, "kind": "cad_write", "payload": {"attempt_id": "a-237c2711b93e414fa28e98de9bc39a42", "confirmation_id": "237c2711b93e414fa28e98de9bc39a42", "field": "apartment", "value": "6B", "outcome": "pending"}}
+{"t": 23.892316144992947, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get"}}
+{"t": 24.220749835993047, "kind": "clock", "payload": {"audio_pos_s": 22.5}}
+{"t": 24.371623210994585, "kind": "turn", "payload": {"turn_id": "t9", "result": "COMPLETE", "latency_ms": 985.0, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 24.37193167499936, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 24.372003707998374, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 24.400966714994865, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you get a look at him"}}
+{"t": 24.72586438599683, "kind": "cad_write", "payload": {"attempt_id": "a-237c2711b93e414fa28e98de9bc39a42", "confirmation_id": "237c2711b93e414fa28e98de9bc39a42", "field": "apartment", "value": "6B", "outcome": "written"}}
+{"t": 24.726035097999556, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 24.726061755995033, "kind": "clock", "payload": {"audio_pos_s": 23.0}}
+{"t": 24.8080961079977, "kind": "final", "payload": {"item_id": "d16305c99b2e4fd9ad3e8f68734a2d05", "lane": "ch_0", "speaker": null, "text": "Did you get a look at him?", "min_conf": 0.9998, "item_confidences": [0.9998, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 21.327, "end_s": 22.827}}
+{"t": 25.232470252994972, "kind": "clock", "payload": {"audio_pos_s": 23.5}}
+{"t": 25.415470091997122, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What does he look"}}
+{"t": 25.738390948994493, "kind": "clock", "payload": {"audio_pos_s": 24.0}}
+{"t": 25.87509216399485, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What does he look like"}}
+{"t": 25.958880254998803, "kind": "turn", "payload": {"turn_id": "t10", "result": "COMPLETE", "latency_ms": 1149.8, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 25.95894014199439, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 25.95896028199786, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 26.084975531994132, "kind": "final", "payload": {"item_id": "361558b1a65c482e928c5776de4de1e1", "lane": "ch_0", "speaker": null, "text": "What does he look like?", "min_conf": 0.9979, "item_confidences": [0.9979, 0.9985, 0.9997, 0.9999, 0.9999], "attribution": "channel-id", "start_s": 22.847, "end_s": 24.107}}
+{"t": 26.24616595599946, "kind": "clock", "payload": {"audio_pos_s": 24.5}}
+{"t": 26.75272560499434, "kind": "clock", "payload": {"audio_pos_s": 25.0}}
+{"t": 26.828622632994666, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall"}}
+{"t": 26.980907848999777, "kind": "turn", "payload": {"turn_id": "t11", "result": "COMPLETE", "latency_ms": 895.6, "line_text": "What does he look like?", "line_form": "question", "addressed_field": "suspect_description", "faults": []}}
+{"t": 26.9809706369997, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 26.980996230995515, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 27.258715815994947, "kind": "clock", "payload": {"audio_pos_s": 25.5}}
+{"t": 27.33300583599339, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man"}}
+{"t": 27.764585917997465, "kind": "clock", "payload": {"audio_pos_s": 26.0}}
+{"t": 27.797921646997565, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe"}}
+{"t": 28.270550856999762, "kind": "clock", "payload": {"audio_pos_s": 26.5}}
+{"t": 28.35277115200006, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe 6 ft"}}
+{"t": 28.77896005099319, "kind": "clock", "payload": {"audio_pos_s": 27.0}}
+{"t": 28.86204844499298, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe 6 ft."}}
+{"t": 29.226397768994502, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe 6 ft, wearing a dark"}}
+{"t": 29.28495371199824, "kind": "clock", "payload": {"audio_pos_s": 27.5}}
+{"t": 29.737995507995947, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe 6 ft, wearing a dark hoodie and"}}
+{"t": 29.79000536199601, "kind": "clock", "payload": {"audio_pos_s": 28.0}}
+{"t": 30.269726754995645, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe 6 ft, wearing a dark hoodie and jeans"}}
+{"t": 30.295627910993062, "kind": "clock", "payload": {"audio_pos_s": 28.5}}
+{"t": 30.733924735999608, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe 6 ft, wearing a dark hoodie and jeans"}}
+{"t": 30.801474496998708, "kind": "clock", "payload": {"audio_pos_s": 29.0}}
+{"t": 30.876454332996218, "kind": "final", "payload": {"item_id": "f1be558add484b2fb79ffe816b321f51", "lane": "ch_1", "speaker": null, "text": "He's a tall man, maybe 6 ft, wearing a dark hoodie and jeans.", "min_conf": 0.998, "item_confidences": [0.998, 0.9999, 0.9999, 1.0, 0.9996, 1.0, 0.9997, 0.9999, 1.0, 1.0, 1.0, 1.0, 0.9999], "attribution": "channel-id", "start_s": 24.287, "end_s": 28.747}}
+{"t": 31.289318766997894, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you see"}}
+{"t": 31.306948318997456, "kind": "clock", "payload": {"audio_pos_s": 29.5}}
+{"t": 31.775988397996116, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you see any weapon"}}
+{"t": 31.8133827559941, "kind": "clock", "payload": {"audio_pos_s": 30.0}}
+{"t": 31.86769745699712, "kind": "turn", "payload": {"turn_id": "t12", "result": "COMPLETE", "latency_ms": 990.8, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 31.867896406998625, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 31.86796497499745, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 32.24790159899567, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Did you see any weapon"}}
+{"t": 32.32025515099667, "kind": "clock", "payload": {"audio_pos_s": 30.5}}
+{"t": 32.37546029799705, "kind": "final", "payload": {"item_id": "784e6679558c4cb5abdccb37516aee67", "lane": "ch_0", "speaker": null, "text": "Did you see any weapon?", "min_conf": 0.9996, "item_confidences": [0.9996, 0.9999, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 28.687, "end_s": 30.267}}
+{"t": 32.82572364299995, "kind": "clock", "payload": {"audio_pos_s": 31.0}}
+{"t": 33.01096795099875, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I think he was"}}
+{"t": 33.33133847899444, "kind": "clock", "payload": {"audio_pos_s": 31.5}}
+{"t": 33.34749681899848, "kind": "turn", "payload": {"turn_id": "t13", "result": "COMPLETE", "latency_ms": 971.9, "line_text": "", "line_form": "none", "addressed_field": null, "faults": []}}
+{"t": 33.34755781299464, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "never-asked", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 33.34758438699646, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "weapon", "vehicle", "caller_name"]}
+{"t": 33.46670849399379, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I think he was holding a"}}
+{"t": 33.8365510109943, "kind": "clock", "payload": {"audio_pos_s": 32.0}}
+{"t": 34.00980996099679, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I think he was holding a crowbar"}}
+{"t": 34.34252777399524, "kind": "clock", "payload": {"audio_pos_s": 32.5}}
+{"t": 34.51871412599576, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I think he was holding a crowbar in his hand"}}
+{"t": 34.84760820599331, "kind": "clock", "payload": {"audio_pos_s": 33.0}}
+{"t": 34.92979290699441, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "I think he was holding a crowbar in his hand"}}
+{"t": 35.09371708299295, "kind": "final", "payload": {"item_id": "6658c5e8382d4200a15f1635027fdfb8", "lane": "ch_1", "speaker": null, "text": "I think he was holding a crowbar in his hand.", "min_conf": 0.9993, "item_confidences": [0.9997, 0.9999, 0.9999, 1.0, 1.0, 1.0, 0.9993, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 30.367, "end_s": 32.987}}
+{"t": 35.35435908099316, "kind": "clock", "payload": {"audio_pos_s": 33.5}}
+{"t": 35.74142408499756, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is there a"}}
+{"t": 35.86053874799836, "kind": "clock", "payload": {"audio_pos_s": 34.0}}
+{"t": 36.15082077299303, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is there a vehicle"}}
+{"t": 36.24417450999317, "kind": "turn", "payload": {"turn_id": "t14", "result": "COMPLETE", "latency_ms": 1150.2, "line_text": "What was the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 36.24422974799381, "kind": "candidate", "payload": {"candidate_id": "t14-c0", "turn_id": "t14", "field": "weapon", "classification": "writable", "value": "crowbar", "readings": [], "conf": [0.9993], "cites": ["6658c5e8382d4200a15f1635027fdfb8"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 36.24424821499997, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "asked-and-answered", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 36.24425555999915, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "vehicle", "caller_name"]}
+{"t": 36.36651553199772, "kind": "clock", "payload": {"audio_pos_s": 34.5}}
+{"t": 36.64428927399422, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is there a vehicle outside"}}
+{"t": 36.87188136899931, "kind": "clock", "payload": {"audio_pos_s": 35.0}}
+{"t": 37.146214853994024, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is there a vehicle outside? Anything in"}}
+{"t": 37.377191354993556, "kind": "clock", "payload": {"audio_pos_s": 35.5}}
+{"t": 37.67758091099677, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is there a vehicle outside? Anything in the driveway"}}
+{"t": 37.882695712993154, "kind": "clock", "payload": {"audio_pos_s": 36.0}}
+{"t": 38.130190976997255, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Is there a vehicle outside? Anything in the driveway"}}
+{"t": 38.26634878299956, "kind": "final", "payload": {"item_id": "ab0b23bbdbda496d84c33e4ef9222ca0", "lane": "ch_0", "speaker": null, "text": "Is there a vehicle outside? Anything in the driveway?", "min_conf": 0.9207, "item_confidences": [0.9996, 0.9999, 1.0, 1.0, 1.0, 0.9207, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 33.007, "end_s": 36.107}}
+{"t": 38.38811162899947, "kind": "clock", "payload": {"audio_pos_s": 36.5}}
+{"t": 38.8965484069995, "kind": "clock", "payload": {"audio_pos_s": 37.0}}
+{"t": 38.90012487399508, "kind": "confirm", "payload": {"candidate_id": "t14-c0", "confirmation_id": "dd0d510ef669416c9de5cdb9a5b914ca", "actor": "SIMULATED"}}
+{"t": 38.90025003899791, "kind": "cad_write", "payload": {"attempt_id": "a-dd0d510ef669416c9de5cdb9a5b914ca", "confirmation_id": "dd0d510ef669416c9de5cdb9a5b914ca", "field": "weapon", "value": "crowbar", "outcome": "pending"}}
+{"t": 38.9438326419986, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "There's a black"}}
+{"t": 39.32453850199818, "kind": "turn", "payload": {"turn_id": "t15", "result": "COMPLETE", "latency_ms": 1057.9, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 39.32460519999586, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "asked-and-answered", "vehicle": "never-asked", "caller_name": "never-asked"}}
+{"t": 39.32462213099643, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "vehicle", "caller_name"]}
+{"t": 39.38457741899765, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "There's a black pickup"}}
+{"t": 39.40226173499832, "kind": "clock", "payload": {"audio_pos_s": 37.5}}
+{"t": 39.839341922997846, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "There's a black pickup truck park"}}
+{"t": 39.90727742599847, "kind": "cad_write", "payload": {"attempt_id": "a-dd0d510ef669416c9de5cdb9a5b914ca", "confirmation_id": "dd0d510ef669416c9de5cdb9a5b914ca", "field": "weapon", "value": "crowbar", "outcome": "written"}}
+{"t": 39.90734655899723, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "vehicle", "caller_name"]}
+{"t": 39.90737659599836, "kind": "clock", "payload": {"audio_pos_s": 38.0}}
+{"t": 40.346323001998826, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "There's a black pickup truck parked out front"}}
+{"t": 40.41093832099432, "kind": "clock", "payload": {"audio_pos_s": 38.5}}
+{"t": 40.90251587599778, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "There's a black pickup truck parked out front that isn't"}}
+{"t": 40.9176131849963, "kind": "clock", "payload": {"audio_pos_s": 39.0}}
+{"t": 41.364645868998196, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "There's a black pickup truck parked out front that isn't ours"}}
+{"t": 41.42286611599411, "kind": "clock", "payload": {"audio_pos_s": 39.5}}
+{"t": 41.81258310799603, "kind": "final", "payload": {"item_id": "7f2757771b9b489c94240a2892022647", "lane": "ch_1", "speaker": null, "text": "There's a black pickup truck parked out front that isn't ours.", "min_conf": 0.9918, "item_confidences": [0.9918, 0.9996, 0.9999, 0.997, 0.9998, 0.9985, 0.9996, 0.9996, 0.9998, 0.9921, 0.9986], "attribution": "channel-id", "start_s": 36.207, "end_s": 39.627}}
+{"t": 41.928548582000076, "kind": "clock", "payload": {"audio_pos_s": 40.0}}
+{"t": 42.26504472099623, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What is your"}}
+{"t": 42.43324317399674, "kind": "clock", "payload": {"audio_pos_s": 40.5}}
+{"t": 42.77501734999532, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "What is your name"}}
+{"t": 42.93897083399497, "kind": "clock", "payload": {"audio_pos_s": 41.0}}
+{"t": 43.01182133099792, "kind": "final", "payload": {"item_id": "8f5cde0b275c49ef9503f8341b319f1b", "lane": "ch_0", "speaker": null, "text": "What is your name?", "min_conf": 0.9989, "item_confidences": [0.9989, 0.9998, 0.9998, 1.0], "attribution": "channel-id", "start_s": 39.577, "end_s": 40.827}}
+{"t": 43.22321613299573, "kind": "turn", "payload": {"turn_id": "t16", "result": "COMPLETE", "latency_ms": 1410.4, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 43.223271611997916, "kind": "candidate", "payload": {"candidate_id": "t16-c0", "turn_id": "t16", "field": "vehicle", "classification": "writable", "value": "black", "readings": [], "conf": [0.9918], "cites": ["7f2757771b9b489c94240a2892022647"], "read_back_required": false, "writable": true, "presentation": null}}
+{"t": 43.22338721999404, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "asked-and-answered", "vehicle": "asked-and-answered", "caller_name": "never-asked"}}
+{"t": 43.22341557999607, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "caller_name"]}
+{"t": 43.448024249999435, "kind": "clock", "payload": {"audio_pos_s": 41.5}}
+{"t": 43.83366779299831, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My name is"}}
+{"t": 43.95296512099594, "kind": "clock", "payload": {"audio_pos_s": 42.0}}
+{"t": 44.19096036899282, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My name is Sarah"}}
+{"t": 44.457577199995285, "kind": "clock", "payload": {"audio_pos_s": 42.5}}
+{"t": 44.74061626299954, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "My name is Sarah Coleman"}}
+{"t": 44.9629401639977, "kind": "clock", "payload": {"audio_pos_s": 43.0}}
+{"t": 45.14589886599424, "kind": "final", "payload": {"item_id": "1b5f57c3edb4413ba1911fd9e3ea32df", "lane": "ch_1", "speaker": null, "text": "My name is Sarah Coleman.", "min_conf": 0.9996, "item_confidences": [0.9999, 1.0, 1.0, 0.9996, 0.9997], "attribution": "channel-id", "start_s": 41.007, "end_s": 42.907}}
+{"t": 45.469344585995714, "kind": "clock", "payload": {"audio_pos_s": 43.5}}
+{"t": 45.75622605099488, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay qui"}}
+{"t": 45.974167577995104, "kind": "clock", "payload": {"audio_pos_s": 44.0}}
+{"t": 45.976861165996525, "kind": "confirm", "payload": {"candidate_id": "t16-c0", "confirmation_id": "536d7962fc5642f997c066111baa5ec6", "actor": "SIMULATED"}}
+{"t": 45.97697511699516, "kind": "cad_write", "payload": {"attempt_id": "a-536d7962fc5642f997c066111baa5ec6", "confirmation_id": "536d7962fc5642f997c066111baa5ec6", "field": "vehicle", "value": "black", "outcome": "pending"}}
+{"t": 46.153957852999156, "kind": "turn", "payload": {"turn_id": "t18", "result": "COMPLETE", "latency_ms": 1007.9, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 46.15409808899858, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "asked-and-answered", "vehicle": "asked-and-answered", "caller_name": "never-asked"}}
+{"t": 46.15415518899681, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "caller_name"]}
+{"t": 46.1979779119938, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay"}}
+{"t": 46.47962825599825, "kind": "clock", "payload": {"audio_pos_s": 44.5}}
+{"t": 46.62401950999629, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line"}}
+{"t": 46.98658913599502, "kind": "cad_write", "payload": {"attempt_id": "a-536d7962fc5642f997c066111baa5ec6", "confirmation_id": "536d7962fc5642f997c066111baa5ec6", "field": "vehicle", "value": "black", "outcome": "written"}}
+{"t": 46.98665937399346, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "caller_name"]}
+{"t": 46.9866885129959, "kind": "clock", "payload": {"audio_pos_s": 45.0}}
+{"t": 47.15664909399493, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line with me"}}
+{"t": 47.49269018199993, "kind": "clock", "payload": {"audio_pos_s": 45.5}}
+{"t": 47.67404384899419, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line with me, Sara"}}
+{"t": 47.998646353997174, "kind": "clock", "payload": {"audio_pos_s": 46.0}}
+{"t": 48.175163467996754, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line with me, Sarah"}}
+{"t": 48.50920153099287, "kind": "clock", "payload": {"audio_pos_s": 46.5}}
+{"t": 48.7375931449933, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line with me, Sarah, office"}}
+{"t": 49.01526628599822, "kind": "clock", "payload": {"audio_pos_s": 47.0}}
+{"t": 49.083485739000025, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line with me, Sarah. Officers are almost"}}
+{"t": 49.52067007999722, "kind": "clock", "payload": {"audio_pos_s": 47.5}}
+{"t": 49.58749879199604, "kind": "partial", "payload": {"lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line with me, Sarah. Officers are almost there"}}
+{"t": 50.029320209992875, "kind": "clock", "payload": {"audio_pos_s": 48.0}}
+{"t": 50.103504771999724, "kind": "final", "payload": {"item_id": "deb43963afd049ee940ba9f03ae0347a", "lane": "ch_0", "speaker": null, "text": "Stay quiet and stay on the line with me, Sarah. Officers are almost there.", "min_conf": 0.6784, "item_confidences": [0.9998, 0.9999, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9958, 0.6784, 1.0, 1.0, 1.0], "attribution": "channel-id", "start_s": 42.927, "end_s": 47.787}}
+{"t": 50.53777948399511, "kind": "clock", "payload": {"audio_pos_s": 48.5}}
+{"t": 50.7078163719998, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please hur"}}
+{"t": 51.04284424099751, "kind": "clock", "payload": {"audio_pos_s": 49.0}}
+{"t": 51.135399059996416, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please hurry"}}
+{"t": 51.364791813997726, "kind": "turn", "payload": {"turn_id": "t19", "result": "COMPLETE", "latency_ms": 1261.1, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 51.36499047999678, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "asked-and-answered", "vehicle": "asked-and-answered", "caller_name": "never-asked"}}
+{"t": 51.365290997993725, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "caller_name"]}
+{"t": 51.55007259499689, "kind": "clock", "payload": {"audio_pos_s": 49.5}}
+{"t": 51.57812185699731, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please hurry. I can hear"}}
+{"t": 52.05691478699737, "kind": "clock", "payload": {"audio_pos_s": 50.0}}
+{"t": 52.14153487299336, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please hurry. I can hear him moving"}}
+{"t": 52.56320891899668, "kind": "clock", "payload": {"audio_pos_s": 50.5}}
+{"t": 52.650756995994016, "kind": "partial", "payload": {"lane": "ch_1", "speaker": null, "text": "Please hurry. I can hear him moving down the hall"}}
+{"t": 53.14639018199523, "kind": "final", "payload": {"item_id": "57d0b927b1b74bcd8069bbb2a5180477", "lane": "ch_1", "speaker": null, "text": "Please hurry. I can hear him moving down the hallway.", "min_conf": 0.9999, "item_confidences": [0.9999, 0.9999, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9999], "attribution": "channel-id", "start_s": 47.807, "end_s": 50.715}}
+{"t": 54.4486538889978, "kind": "turn", "payload": {"turn_id": "t20", "result": "COMPLETE", "latency_ms": 1301.9, "line_text": "What is the nature of the incident?", "line_form": "question", "addressed_field": "nature", "faults": []}}
+{"t": 54.44871702799719, "kind": "state", "payload": {"street_name": "asked-and-answered", "apartment": "asked-and-answered", "nature": "never-asked", "suspect_location": "never-asked", "suspect_description": "never-asked", "weapon": "asked-and-answered", "vehicle": "asked-and-answered", "caller_name": "never-asked"}}
+{"t": 54.448749168994254, "kind": "open_fields", "payload": ["nature", "suspect_location", "suspect_description", "caller_name"]}
+{"t": 54.454027778992895, "kind": "end", "payload": {"finals": 20, "turns": 18, "candidates": 4, "confirms": 4, "error": null}}
