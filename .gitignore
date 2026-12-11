@@ -21,6 +21,7 @@ tests/fixtures/**
 !tests/fixtures/real/*.whisper.json
 !tests/fixtures/real/registry.py
 !tests/fixtures/real/_whisper_reference.py
+!tests/fixtures/real/PROVENANCE.md
 
 
 # Test/build output logs; a careless `git add -A` would sweep these (review 2026-09-16).
